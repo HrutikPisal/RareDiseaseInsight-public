@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ink: #101826;
+  --ink-soft: #1c2636;
+  --paper: #faf8f3;
+  --paper-dim: #f1eee6;
+  --line: #e2ddd0;
+  --surface: #ffffff;
+  --accent: #0f7a6c;
+  --accent-soft: #0f7a6c1a;
+  --amber: #b8842a;
+  --amber-soft: #b8842a1a;
+  --red: #b3452f;
+  --red-soft: #b3452f14;
+  --slate: #5c6478;
+  --slate-soft: #8991a3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  background-image: linear-gradient(var(--line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--line) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: -1px -1px;
+  background-attachment: fixed;
+}
+
+::selection {
+  background: var(--accent-soft);
+  color: var(--ink);
+}
+
+.blink-caret {
+  display: inline-block;
+  width: 8px;
+  height: 15px;
+  background: var(--accent);
+  margin-left: 2px;
+  animation: blink 1s steps(1) infinite;
+  vertical-align: text-bottom;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.view-enter {
+  animation: rise 0.35s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .view-enter {
+    animation: none;
+  }
+}
+
+.cite-tag {
+  font-family: var(--font-mono), monospace;
+  font-size: 10.5px;
+  color: var(--amber);
+  background: var(--amber-soft);
+  padding: 1px 6px;
+  border-radius: 4px;
+  border: 1px solid #b8842a3d;
+  white-space: nowrap;
+  position: relative;
+  top: -1px;
+}

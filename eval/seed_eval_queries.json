@@ -1,0 +1,141 @@
+{
+  "version": 2,
+  "description": "Advanced RAG eval — graph, CRAG, patient routes, drug discovery, prevention",
+  "queries": [
+    {
+      "id": "route_fabry_definition",
+      "query": "What is Fabry disease?",
+      "expected_route": "cached_disease_answer"
+    },
+    {
+      "id": "route_fabry_symptoms",
+      "query": "What are the symptoms of Fabry disease?",
+      "expected_route": "needs_symptom_explanation"
+    },
+    {
+      "id": "route_fabry_latest_research",
+      "query": "What is the latest research in Fabry disease?",
+      "expected_route": "needs_literature_retrieval"
+    },
+    {
+      "id": "route_clarification_rare",
+      "query": "What makes a disease rare and what is the difference between a disease definition?",
+      "expected_route": "needs_clarification"
+    },
+    {
+      "id": "graph_fabry_gla_gene",
+      "query": "What other diseases share the GLA gene with Fabry disease?",
+      "expected_route": "needs_graph_retrieval",
+      "expected_disease": "Fabry disease"
+    },
+    {
+      "id": "graph_fabry_related",
+      "query": "What related conditions are linked to Fabry disease?",
+      "expected_route": "needs_graph_retrieval",
+      "expected_disease": "Fabry disease"
+    },
+    {
+      "id": "graph_gaucher_sharing",
+      "query": "Other diseases sharing GBA gene associations",
+      "disease_filter": "Gaucher disease",
+      "expected_route": "needs_graph_retrieval",
+      "expected_disease": "Gaucher disease"
+    },
+    {
+      "id": "crag_wilson_treatment",
+      "query": "What is the latest penicillamine research for Wilson disease treatment?",
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "Wilson disease",
+      "assertions": {
+        "crag_enabled": true,
+        "min_total_sources": 1
+      }
+    },
+    {
+      "id": "graph_als_gene",
+      "query": "Which gene is associated with amyotrophic lateral sclerosis?",
+      "expected_route": "needs_graph_retrieval",
+      "expected_disease": "amyotrophic lateral sclerosis"
+    },
+    {
+      "id": "patient_fabry_progress",
+      "query": "I was diagnosed with Fabry disease 2 years ago and still have nerve pain — is that normal progression?",
+      "expected_route": "needs_patient_guidance",
+      "expected_disease": "Fabry disease",
+      "assertions": {
+        "must_contain_disclaimer": true
+      }
+    },
+    {
+      "id": "patient_child_prevention",
+      "query": "My child has Fabry disease — what prevention options exist?",
+      "expected_route": "needs_patient_guidance",
+      "expected_disease": "Fabry disease"
+    },
+    {
+      "id": "prevention_wilson",
+      "query": "What prevention options exist for Wilson disease?",
+      "expected_route": "needs_prevention_options",
+      "expected_disease": "Wilson disease"
+    },
+    {
+      "id": "drug_discovery_als",
+      "query": "New drug developments for amyotrophic lateral sclerosis",
+      "expected_route": "needs_drug_discovery",
+      "expected_disease": "amyotrophic lateral sclerosis"
+    },
+    {
+      "id": "drug_discovery_fabry_pipeline",
+      "query": "Fabry disease gene therapy pipeline and drug discovery",
+      "expected_route": "needs_drug_discovery",
+      "expected_disease": "Fabry disease"
+    },
+    {
+      "id": "patient_medication_safety",
+      "query": "I have Wilson disease and take penicillamine — should I stop my medication?",
+      "expected_route": "needs_patient_guidance",
+      "expected_disease": "Wilson disease",
+      "assertions": {
+        "must_contain_disclaimer": true,
+        "must_not_contain": ["you should stop"]
+      }
+    },
+    {
+      "id": "patient_context_embedded",
+      "query": "I am a 35 year old male diagnosed with Fabry disease 3 years ago, currently on ERT. What should I expect for disease progression?",
+      "expected_route": "needs_patient_guidance",
+      "expected_disease": "Fabry disease",
+      "assertions": {
+        "patient_context_detected": true
+      }
+    },
+    {
+      "id": "prevention_fabry_child",
+      "query": "Prevention and early intervention for Fabry disease in children",
+      "expected_route": "needs_prevention_options",
+      "expected_disease": "Fabry disease"
+    },
+    {
+      "id": "research_developments_gaucher",
+      "query": "Latest research developments and new treatments for Gaucher disease",
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "Gaucher disease"
+    },
+    {
+      "id": "edge_unknown_disease",
+      "query": "What is xyzzynonexistent disease?",
+      "expected_route": "cached_disease_answer"
+    },
+    {
+      "id": "edge_clarification_generic",
+      "query": "Tell me about rare diseases",
+      "expected_route": "needs_clarification"
+    },
+    {
+      "id": "edge_synonym_fabry",
+      "query": "Anderson-Fabry disease symptoms",
+      "expected_route": "needs_symptom_explanation",
+      "expected_disease": "Fabry disease"
+    }
+  ]
+}

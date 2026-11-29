@@ -1,0 +1,7470 @@
+{
+"version": 1,
+"count": 525,
+"diseases": [
+{
+"canonical_name": "Fabry disease",
+"orpha_code": "ORPHA:324",
+"synonyms": [
+"Anderson-Fabry disease",
+"alpha-galactosidase A deficiency"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Gaucher disease",
+"orpha_code": "ORPHA:355",
+"synonyms": [
+"GD",
+"glucocerebrosidase deficiency"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Wilson disease",
+"orpha_code": "ORPHA:905",
+"synonyms": [
+"hepatolenticular degeneration",
+"WD"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Pompe disease",
+"orpha_code": "ORPHA:365",
+"synonyms": [
+"GSD type II",
+"glycogen storage disease type 2"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Niemann-Pick disease type C",
+"orpha_code": "ORPHA:646",
+"synonyms": [
+"NPC",
+"Niemann-Pick type C"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Farber lipogranulomatosis",
+"orpha_code": "ORPHA:369",
+"synonyms": [
+"Farber disease",
+"ceramidase deficiency"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Wolman disease",
+"orpha_code": "ORPHA:752",
+"synonyms": [
+"LIPA deficiency",
+"lysosomal acid lipase deficiency"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Huntington disease",
+"orpha_code": "ORPHA:399",
+"synonyms": [
+"Huntington's disease",
+"HD"
+],
+"category": "neurological",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "amyotrophic lateral sclerosis",
+"orpha_code": "ORPHA:803",
+"synonyms": [
+"ALS",
+"Lou Gehrig disease"
+],
+"category": "neurological",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "spinal muscular atrophy",
+"orpha_code": "ORPHA:70",
+"synonyms": [
+"SMA",
+"5q spinal muscular atrophy"
+],
+"category": "neurological",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Friedreich ataxia",
+"orpha_code": "ORPHA:95",
+"synonyms": [
+"FRDA",
+"FA"
+],
+"category": "neurological",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Rett syndrome",
+"orpha_code": "ORPHA:778",
+"synonyms": [
+"RTT"
+],
+"category": "neurological",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "medullary thyroid carcinoma",
+"orpha_code": "ORPHA:1332",
+"synonyms": [
+"MTC"
+],
+"category": "oncological",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "gastrointestinal stromal tumor",
+"orpha_code": "ORPHA:44890",
+"synonyms": [
+"GIST"
+],
+"category": "oncological",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "pemphigus vulgaris",
+"orpha_code": "ORPHA:88644",
+"synonyms": [
+"PV"
+],
+"category": "autoimmune",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "myasthenia gravis",
+"orpha_code": "ORPHA:589",
+"synonyms": [
+"MG",
+"autoimmune myasthenia gravis"
+],
+"category": "autoimmune",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "cystic fibrosis",
+"orpha_code": "ORPHA:586",
+"synonyms": [
+"CF",
+"mucoviscidosis"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Duchenne muscular dystrophy",
+"orpha_code": "ORPHA:988",
+"synonyms": [
+"DMD",
+"Duchenne syndrome"
+],
+"category": "neurological",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "hemophilia A",
+"orpha_code": "ORPHA:98878",
+"synonyms": [
+"factor VIII deficiency"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "sickle cell disease",
+"orpha_code": "ORPHA:232",
+"synonyms": [
+"SCD",
+"sickle cell anemia"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Marfan syndrome",
+"orpha_code": "ORPHA:558",
+"synonyms": [
+"MFS"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Ehlers-Danlos syndrome",
+"orpha_code": "ORPHA:98249",
+"synonyms": [
+"EDS"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "primary pulmonary hypertension",
+"orpha_code": "ORPHA:182090",
+"synonyms": [
+"pulmonary arterial hypertension",
+"PAH"
+],
+"category": "genetic_metabolic",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "Gorlin syndrome",
+"orpha_code": "ORPHA:377",
+"synonyms": [
+"nevoid basal cell carcinoma syndrome",
+"NBCCS"
+],
+"category": "oncological",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "spinocerebellar ataxia type 3",
+"orpha_code": "ORPHA:98755",
+"synonyms": [
+"Machado-Joseph disease",
+"SCA3"
+],
+"category": "neurological",
+"is_featured": true,
+"source": "seed"
+},
+{
+"canonical_name": "10q22.3q23.3 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"dup(10)(q22.3q23.3)",
+"trisomy 10q22.3q23.3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "11p15.4 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"dup(11)p(15.4)",
+"trisomy 11p15.4"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "11q22.2q22.3 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"11q22.2-q22.3 deletion syndrome",
+"Del(11)(q22.2q22.3)",
+"monosomy 11q22.2-q22.3",
+"monosomy 11q22.2q22.3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "12p12.1 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(12)(p12.1)",
+"monosomy 12p12.1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "12q14 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(12)(q14)",
+"deletion 12q14",
+"monosomy 12q14",
+"osteopoikilosis-short stature-intellectual disability syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "12q15q21.1 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(12)(q15)(q21.1)",
+"deletion 12q15q21.1",
+"monosomy 12q15q21.1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "13q12.3 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(13)(q12.3)",
+"monosomy 13q12.3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "14q11.2 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"dup(14)(q11.2)",
+"trisomy 14q11.2"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "14q12 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(14)(q12)",
+"monosomy 14q12"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "14q24.1q24.3 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(14)(q24.1q24.3)",
+"monosomy 14q24.1q24.3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "14q32 duplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"chromosome 14q32 DUPLICATION syndrome, 700-KB",
+"dup(14)q(32)",
+"myeloproliferative neoplasms, familial, susceptibility to",
+"predisposition to adult-onset myeloproliferative neoplasm due to 14q32 duplication",
+"trisomy 14q32"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "15q overgrowth syndrome",
+"orpha_code": null,
+"synonyms": [
+"15q26 overgrowth syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "15q11q13 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"15q11-q13 duplication syndrome",
+"15q11-q13 microduplication syndrome",
+"15q11q13 duplication syndrome",
+"Duplication 15Q11-q13 syndrome",
+"autism susceptibility 4",
+"autism, susceptibility to, 4",
+"chromosome 15Q11.2 Duplication syndrome",
+"chromosome 15q11-q13 DUPLICATION syndrome",
+"dup(15)(q11q13)",
+"trisomy 15q11-q13",
+"trisomy 15q11q13"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "15q14 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(15)(q14)",
+"chromosome 15q14 deletion syndrome",
+"monosomy 15q14"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "16p11.2p12.2 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"16p11.2 microduplication syndrome",
+"16p11.2-p12.2 microduplication syndrome",
+"dup(16)(p11.2p12.2)",
+"trisomy 16p11.2p12.2"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "16p12.1p12.3 triplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"tetrasomy 16p12.1-p12.3",
+"tetrasomy 16p12.1p12.3",
+"trip(16)(p12.1p12.3)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "16p13.11 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"16p13.11 recurrent microdeletion (neurocognitive disorder susceptibility locus)",
+"Del(16)(p13.11)",
+"monosomy 16p13.11"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "16p13.11 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"16p13.11 recurrent microduplication (neurocognitive disorder susceptibility locus)",
+"dup(16)(p13.11)",
+"trisomy 16p13.11"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "16q24.1 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(16)(q24.1)",
+"monosomy 16q24.1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "16q24.3 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(16)(q24.3)",
+"chromosome 16q24.3 microdeletion syndrome",
+"monosomy 16q24.3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "17q11.2 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"Grisart-Destree syndrome",
+"Grisart-Destr\u00e9e syndrome",
+"Nf1 Microduplication Syndrome",
+"chromosome 17q11.2 duplication syndrome, 1.4-mb",
+"dup(17)(q11.2)",
+"trisomy 17q11.2"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "17q24.2 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(17)(q24)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "19p13.12 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Chromosome19p13.12 microdeletion",
+"Del(19)(p13.12)",
+"monosomy 19p13.12"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "19p13.3 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"dup(19)(p13.13)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "1p21.3 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(1)p(21.3)",
+"monosomy 1p21.3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "1p35.2 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(1)(p35.2)",
+"deletion 1p35.2",
+"monosomy 1p35.2"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "1q44 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(1)(q44)",
+"chromosome 1q44 microdeletion syndrome",
+"monosomy 1q44"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "2-aminoadipic 2-oxoadipic aciduria",
+"orpha_code": null,
+"synonyms": [
+"AMOXAD",
+"Ketoadipicaciduria",
+"alpha-aminoadipic aciduria",
+"alpha-aminoadipic and alpha-ketoadipic aciduria"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "2-hydroxyglutaric aciduria",
+"orpha_code": null,
+"synonyms": [
+"2-HGA",
+"2-hydroxyglutaric acidemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "2-methylbutyryl-CoA dehydrogenase deficiency",
+"orpha_code": null,
+"synonyms": [
+"2-methylbutyric aciduria",
+"2-methylbutyryl Glycinuria",
+"2-methylbutyrylglycinuria",
+"SBCAD deficiency",
+"butyryl-CoA dehydrogenase deficiency",
+"developmental delay due to 2-methylbutyryl-CoA dehydrogenase deficiency",
+"short branched-chain acyl-CoA dehydrogenase deficiency",
+"short/branched-chain acyl-Coa dehydrogenase deficiency"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "20p12.3 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(20)(p12.3)",
+"monosomy 20p12.3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "20p13 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"20p subtelomeric deletion syndrome",
+"Del(20)(p13)",
+"monosomy 20p13"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "20q11.2 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(20)(q11.2)",
+"monosomy 20q11"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "20q11.2 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"dup(20)(q11.2)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "20q13.33 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(20)(q13.33)",
+"monosomy 20q13.33"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "21q22.11q22.12 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"21q22.11-q22.12 microdeletion syndrome",
+"Del(21)(q22.11q22.12)",
+"monosomy 21q22.11-q22.12",
+"monosomy 21q22.11q22.12"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "22q11.2 deletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"22q11DS",
+"Cayler cardiofacial syndrome",
+"DiGeorge sequence",
+"DiGeorge syndrome",
+"Sedlackova syndrome",
+"Shprintzen syndrome",
+"Takao syndrome",
+"VCFS",
+"catch 22",
+"conotruncal anomaly face syndrome",
+"microdeletion 22q11.2",
+"monosomy 22q11",
+"velocardiofacial syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "2p13.2 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(2)(p13.2)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "2p21 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"2p21 deletion syndrome",
+"Del(2)(p21)",
+"monosomy 2p21"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "2p21 microdeletion syndrome without cystinuria",
+"orpha_code": null,
+"synonyms": [
+"Del(2)(p21) without cystinuria"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "2q23.1 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(2)(q23.1)",
+"chromosome 2q23.1 microdeletion syndrome",
+"monosomy 2q23.1",
+"pseudo-Angelman syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "2q23.1 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"dup(2)(q23.1)",
+"trisomy 2q23.1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "2q24 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"2q24 deletion",
+"Del(2)(q24)",
+"chromosome 2q24 microdeletion syndrome",
+"deletion 2q24",
+"monosomy 2q24"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "2q31.1 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(2)(q31.1)",
+"monosomy 2q31.1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "2q33.1 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(2)(q33.1)",
+"monosomy 2q33.1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "2q37 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"2q37 deletion syndrome",
+"2q37 monosomy",
+"Albright hereditary osteodystrophy type 3",
+"Albright hereditary osteodystrophy-like syndrome",
+"BDMR",
+"Del(2)(q37)",
+"brachydactyly intellectual disability syndrome",
+"brachydactyly mental retardation syndrome",
+"brachydactyly-intellectual disability syndrome",
+"brachydactyly-mental retardation syndrome",
+"chromosome 2q37 deletion syndrome",
+"deletion 2q37",
+"deletion 2q37-qter",
+"monosomy 2q37-qter"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-hydroxy-3-methylglutaric aciduria",
+"orpha_code": null,
+"synonyms": [
+"3-OH 3-Methyl glutaric aciduria",
+"3-hydroxy-3-methylglutaryl-CoA lyase deficiency",
+"HL deficiency",
+"HMG CoA lyase deficiency",
+"HMG-CoA lyase deficiency",
+"HMGCLD",
+"Hmgcl deficiency",
+"Hydroxymethylglutaric aciduria",
+"defect in leucine metabolism",
+"deficiency of hydroxymethylglutaryl-CoA lyase",
+"hydroxymethylglutaryl-CoA lyase deficiency"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-hydroxy-3-methylglutaryl-CoA synthase deficiency",
+"orpha_code": null,
+"synonyms": [
+"3-hydroxy-3-methylglutaryl-CoA synthase-2 deficiency",
+"HMG CoA synthetase deficiency",
+"HMG-CoA synthase deficiency",
+"HMG-CoA synthase-2 deficiency",
+"HMGCS2D",
+"Hmgcs2 deficiency",
+"mitochondrial HMG-Coa synthase deficiency"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-hydroxyisobutyric aciduria",
+"orpha_code": null,
+"synonyms": [
+"disorder of valine metabolism"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-hydroxyisobutyryl-CoA hydrolase deficiency",
+"orpha_code": null,
+"synonyms": [
+"3-hydroxyisobutryl-CoA hydrolase deficiency",
+"Beta-hydroxyisobutyryl-CoA deacylase deficiency",
+"HIBCH deficiency",
+"HIBCHD",
+"beta-hydroxyisobutyryl Coa deacylase deficiency",
+"methacrylic acid toxicity",
+"methacrylic aciduria",
+"neurodegeneration due to 3-hydroxyisobutyryl-CoA hydrolase deficiency",
+"valine metabolic defect"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-M syndrome",
+"orpha_code": null,
+"synonyms": [
+"3-MSBN",
+"3M syndrome",
+"3M1",
+"Dolichospondylic dysplasia",
+"Le Merrer syndrome",
+"Miller-McKusick-Malvaux syndrome",
+"Three M Syndrome",
+"Yakut short stature syndrome",
+"dwarfism with tall vertebrae",
+"gloomy face syndrome",
+"gloomy face syndrome Yakut short stature syndrome, included",
+"three M syndrome 1",
+"three-M slender-boned nanism"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-methylcrotonyl-CoA carboxylase deficiency",
+"orpha_code": null,
+"synonyms": [
+"3-MCC deficiency",
+"3-methylcrotonylglycinuria",
+"3MCC deficiency",
+"BMCC deficiency",
+"MCC deficiency",
+"MCCD",
+"Methylcrotonyl-CoA carboxylase deficiency",
+"methylcrotonylglycinuria"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-methylglutaconic aciduria type 1",
+"orpha_code": null,
+"synonyms": [
+"3 alpha methylglutaconic aciduria type I",
+"3 methylglutaconic aciduria type 1",
+"3 methylglutaconyl CoA hydratase deficiency",
+"3-METHYLGLUTACONIC aciduria, type I",
+"3-MGCA type I (3-MGCA-1)",
+"3-Methylglutaconic aciduria, type 1",
+"3-Mg-Coa-hydratase deficiency",
+"3-methylglutaconic aciduria caused by mutation in AUH",
+"3-methylglutaconic aciduria type I",
+"3-methylglutaconyl-CoA hydratase deficiency",
+"3-methylglutaconyl-CoA hydratase deficiency (auh defect)",
+"3MG CoA hydratase deficiency",
+"3MG-CoA hydratase deficiency",
+"AUH 3-methylglutaconic aciduria",
+"MGA type I",
+"MGA1",
+"MGCA1",
+"Mga, type 1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-methylglutaconic aciduria type 3",
+"orpha_code": null,
+"synonyms": [
+"3-alpha methylglutaconic aciduria type III",
+"3-methylglutaconic aciduria caused by mutation in OPA3",
+"3-methylglutaconic aciduria type III",
+"3-methylglutaconic aciduria, type 3",
+"3-methylglutaconic aciduria, type III",
+"Costeff optic atrophy syndrome",
+"Costeff syndrome",
+"Iraqi Jewish optic atrophy plus",
+"Iraqi-Jewish 'optic atrophy plus'",
+"Iraqi-Jewish optic atrophy plus",
+"MGA type III",
+"MGA, type 3",
+"MGA3",
+"MGCA3",
+"OPA3 3-methylglutaconic aciduria",
+"OPA3 defect",
+"OPA3, autosomal recessive",
+"autosomal recessive optic atrophy plus syndrome",
+"autosomal recessive optic atrophy type 3",
+"infantile optic atrophy with chorea and spastic paraplegia",
+"optic atrophy 3, autosomal recessive",
+"optic atrophy infantile with chorea and spastic paraplegia",
+"optic atrophy plus syndrome",
+"optic atrophy, infantile, with chorea and spastic paraplegia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-methylglutaconic aciduria type 4",
+"orpha_code": null,
+"synonyms": [
+"3 alpha methylglutaconic aciduria type IV",
+"3 methylglutaconic aciduria type IV",
+"3-METHYLGLUTACONIC aciduria, type IV",
+"3-Methylglutaconic aciduria, type 4",
+"3-methylglutaconic aciduria type IV",
+"MGA type IV",
+"MGA4",
+"MGCA4",
+"Mga, type 4",
+"Not otherwise specified 3-MGA-Uria type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-methylglutaconic aciduria type 5",
+"orpha_code": null,
+"synonyms": [
+"3 alpha methylglutaconic aciduria type V",
+"3 methylglutaconic aciduria type V",
+"3-METHYLGLUTACONIC aciduria, type V",
+"3-Methylglutaconic aciduria, type 5",
+"3-methylglutaconic aciduria caused by mutation in DNAJC19",
+"3-methylglutaconic aciduria type V",
+"DCMA",
+"DCMA syndrome",
+"DNAJC19 3-methylglutaconic aciduria",
+"MGA 5",
+"MGA V",
+"MGA5",
+"MGCA5",
+"Mga, type 5",
+"cardiomyopathy, dilated, with ataxia",
+"dilated cardiomyopathy with ataxia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-methylglutaconic aciduria type 9",
+"orpha_code": null,
+"synonyms": [
+"3-METHYLGLUTACONIC aciduria, type IX",
+"3-Methylglutaconic aciduria, type 9",
+"3-methylglutaconic aciduria-epilepsy-spasticity-severe intellectual disability syndrome",
+"3-methylglutaconic acuduria type IX",
+"3-methylglutaconic acuduria type IX, MGCA9",
+"MGA9",
+"MGCA9"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-methylglutaconic aciduria with deafness, encephalopathy, and Leigh-like syndrome",
+"orpha_code": null,
+"synonyms": [
+"3-MGCA type IV (formerly)",
+"3-MGCA-4 (formerly)",
+"3-Methylglutaconic aciduria with dystonia-deafness, hepatopathy, encephalopathy, and Leigh-like syndrome",
+"3-Methylglutaconic aciduria, type 6",
+"3-methylglutaconic aciduria caused by mutation in SERAC1",
+"3-methylglutaconic aciduria type 6",
+"3-methylglutaconic aciduria type VI",
+"3-methylglutaconic aciduria with deafness-encephalopathy-Leigh-like syndrome",
+"MEGDEL",
+"MEGDEL syndrome",
+"MGCA6",
+"SERAC1 3-methylglutaconic aciduria",
+"SERAC1 defect"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3-methylglutaconic aciduria, type VIIB",
+"orpha_code": null,
+"synonyms": [
+"3-METHYLGLUTACONIC aciduria with cataracts, neurologic involvement, and neutropenia",
+"3-Methylglutaconic aciduria, type 7",
+"3-methylglutaconic aciduria type 7",
+"3-methylglutaconic aciduria type VII",
+"3-methylglutaconic aciduria with cataracts, neurologic involvement and neutropenia",
+"3-methylglutaconic aciduria, type VII, with cataracts, neurologic involvement and neutropenia",
+"3-methylglutaconic aciduria-cataract-neurologic involvement-neutropenia syndrome",
+"CLPB 3-methylglutaconic aciduria",
+"MEGCANN",
+"MGA7",
+"MGCA7"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3M syndrome 1",
+"orpha_code": null,
+"synonyms": [
+"3-M syndrome 1",
+"3-M syndrome caused by mutation in CUL7",
+"3M syndrome",
+"3M1",
+"CUL7 3-M syndrome",
+"Dolichospondylic dysplasia",
+"Le Merrer syndrome",
+"Yakut short stature syndrome",
+"gloomy face syndrome",
+"three M syndrome 1",
+"three M syndrome type 1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3M syndrome 2",
+"orpha_code": null,
+"synonyms": [
+"3-M syndrome 2",
+"3-M syndrome caused by mutation in OBSL1",
+"3M2",
+"OBSL1 3-M syndrome",
+"three M syndrome 2",
+"three M syndrome type 2"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3M syndrome 3",
+"orpha_code": null,
+"synonyms": [
+"3-M syndrome 3",
+"3-M syndrome caused by mutation in CCDC8",
+"3M3",
+"CCDC8 3-M syndrome",
+"three M syndrome 3",
+"three M syndrome type 3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3MC syndrome",
+"orpha_code": null,
+"synonyms": [
+"Malpuech-Michels-Mingarelli-Carnevale syndrome",
+"craniofacial-ulnar-renal syndrome",
+"oculopalatoskeletal syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3MC syndrome 1",
+"orpha_code": null,
+"synonyms": [
+"3MC syndrome caused by mutation in MASP1",
+"3MC syndrome type 1",
+"3MC1",
+"MASP1 3MC syndrome",
+"Michels syndrome",
+"Michels syndrome, formerly",
+"craniosynostosis with 51D anomalies",
+"oculopalatoskeletal syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3MC syndrome 2",
+"orpha_code": null,
+"synonyms": [
+"3MC syndrome caused by mutation in COLEC11",
+"3MC syndrome type 2",
+"3MC2",
+"COLEC11 3MC syndrome",
+"Carnevale syndrome",
+"Carnevale syndrome, formerly",
+"Osa syndrome",
+"oculo-skeletal-abdominal syndrome",
+"ptosis of eyelids with diastasis recti and hip dysplasia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3MC syndrome 3",
+"orpha_code": null,
+"synonyms": [
+"3MC syndrome caused by mutation in COLEC10",
+"3MC syndrome type 3",
+"3MC3",
+"COLEC10 3MC syndrome",
+"Malpuech Facial clefting syndrome",
+"Malpuech Facial clefting syndrome, formerly",
+"facial clefting syndrome, Gypsy type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3p- syndrome",
+"orpha_code": null,
+"synonyms": [
+"3p deletion",
+"3p monosomy",
+"Chromosome 3, Monosomy 3p",
+"Del(3p) syndrome",
+"chromosome 3, monosomy 3p25",
+"chromosome 3p deletion",
+"chromosome 3p- syndrome",
+"chromosome 3pter-p25 deletion syndrome",
+"del(3p25)",
+"deletion 3p",
+"deletion 3p25",
+"distal 3p deletion",
+"distal monosomy 3p",
+"distal monosomy type 3p",
+"monosomy 3p",
+"monosomy 3pter",
+"partial monosomy 3p",
+"telomeric monosomy 3p"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3p25.3 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(3)p(25.3)",
+"intellectual disability-epilepsy-stereotypic hand movement syndrome",
+"monosomy 3p25.3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3q26 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"Cornelia de Lange-like syndrome",
+"dup(3)(q26)",
+"dup(3q) syndrome",
+"trisomy 3q26"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3q26q27 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"3q26-q27microdeletion syndrome",
+"Del(3)(q26q27)",
+"monosomy 3q26-q27",
+"monosomy 3q26q27"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "3q27.3 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(3)(q27.3)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "45,X/46,XY mixed gonadal dysgenesis",
+"orpha_code": null,
+"synonyms": [
+"45,X/46,XY MGD",
+"45,X/46,XY disorder of Sex development",
+"45,X/46,XY gonadal dysgenesis",
+"45,X0/46,XY MGD",
+"45,X0/46,XY mixed gonadal dysgenesis",
+"Mixed gonadal dysgenesis",
+"XY/X0"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46 XX gonadal dysgenesis",
+"orpha_code": null,
+"synonyms": [
+"46,XX complete gonadal dysgenesis",
+"46,XX gonadal dysgenesis",
+"46,XX ovarian dysgenesis",
+"46,XX pure gonadal dysgenesis",
+"FSH-RO",
+"XX female gonadal dysgenesis",
+"XX gonadal dysgenesis",
+"XX-GD",
+"follicular stimulating hormone-resistant ovaries",
+"hypergonadotropic ovarian dysgenesis",
+"ovarian dysgenesis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XX disorder of sex development-anorectal anomalies syndrome",
+"orpha_code": null,
+"synonyms": [
+"female pseudohermaphroditism-anorectal anomalies syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XX ovarian dysgenesis-short stature syndrome",
+"orpha_code": null,
+"synonyms": [
+"ODG4",
+"ovarian dysgenesis 4",
+"ovarian dysgenesis type 4"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XX sex reversal 1",
+"orpha_code": null,
+"synonyms": [
+"46,XX Sex reversal type 1",
+"46,XX Sex reversal, SRY-positive",
+"46,XX gonadal dysgenesis, complete, SRY-positive",
+"46,XX true hermaphroditism, SRY-positive",
+"46XX sex reversal 1, X-linked dominant",
+"SRXX1",
+"ovotesticular DSD",
+"ovotesticular disorder of sex development"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XX sex reversal 2",
+"orpha_code": null,
+"synonyms": [
+"46,XX Sex reversal type 2",
+"46XX sex reversal 2",
+"SRXX2",
+"chromosome 17Q24 Duplication syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XX sex reversal 3",
+"orpha_code": null,
+"synonyms": [
+"46,XX Sex reversal type 3",
+"46,XX Sex reversal, Sox3-related",
+"46XX sex reversal 3, X-linked dominant",
+"SRXX3",
+"chromosome Xq26 Duplication syndrome",
+"chromosome Xq26 deletion syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XX sex reversal 4",
+"orpha_code": null,
+"synonyms": [
+"46, XX sex reversal 4",
+"46,XX Sex reversal, Sry-Negative",
+"SRXX4"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XX testicular disorder of sex development",
+"orpha_code": null,
+"synonyms": [
+"46, XX gonadal sex reversal",
+"46,XX testicular DSD",
+"46,XX testicular differences of sex development",
+"46,XX testicular disorders of Sex development",
+"De la Chapelle syndrome",
+"XX Male, Sry-positive",
+"XX male syndrome",
+"XX sex reversal",
+"XX, male syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY complete gonadal dysgenesis",
+"orpha_code": null,
+"synonyms": [
+"46 XY gonadal dysgenesis",
+"46, XY CGD",
+"46, XY complete gonadal dysgenesis",
+"46, XY pure gonadal dysgenesis",
+"46,XY CGD",
+"46,XY SEX reversal",
+"46,XY gonadal dysgenesis",
+"46,XY pure gonadal dysgenesis",
+"Swyer syndrome",
+"gonadal dysgenesis, XY female type",
+"pure gonadal dysgenesis 46,XY",
+"sex-reversing locus on X",
+"sex-reversing locus on X, formerly",
+"testis-determining Factor, X-chromosomal"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY disorder of sex development due to 17-beta-hydroxysteroid dehydrogenase 3 deficiency",
+"orpha_code": null,
+"synonyms": [
+"17 Beta HSD3 deficiency",
+"17 alpha KSR deficiency",
+"17 alpha ketosteroid reductase deficiency of testis",
+"17 beta hydroxysteroid dehydrogenase III deficiency",
+"17-BETA hydroxysteroid dehydrogenase III deficiency",
+"17-Beta hydroxysteroid dehydrogenase 3 deficiency",
+"17-KSR deficiency",
+"17-beta-hydroxysteroid dehydrogenase 3 deficiency",
+"17-ketoreductase deficiency",
+"17-ketosteroid reductase deficiency of testis",
+"17-ketosteroidreductase deficiency",
+"Male pseudoherma-phroditism with gynecomastia",
+"Male pseudohermaphroditism due to 17-beta-hydroxysteroid dehydrogenase 3 deficiency",
+"neutral 17 beta hydroxysteroid oxidoreductase deficiency",
+"neutral 17-Beta-hydroxysteroid oxidoreductase deficiency",
+"polycystic ovarian disease due to 17-ketosteroid reductase deficiency",
+"polycystic ovary syndrome due to 17-ketosteroid reductase deficiency",
+"pseudohermaphroditism, Male, with gynecomastia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY disorder of sex development due to 5-alpha-reductase 2 deficiency",
+"orpha_code": null,
+"synonyms": [
+"3-oxo-5 Alpha-steroid Delta 4-dehydrogenase deficiency",
+"46,XY DSD due to 5-alpha-reductase 2 deficiency",
+"5 Alpha steroid reductase 2 deficiency",
+"5-alpha reductase deficiency",
+"Male pseudohermaphroditism due to 5-Alpha-reductase deficiency",
+"Male pseudohermaphroditism due to 5-alpha-reductase 2 deficiency",
+"PPSH",
+"familial incomplete Male pseudohermaphroditism, type 2",
+"micropenis",
+"pseudovaginal perineoscrotal hypospadias",
+"steroid 5-alpha-reductase deficiency"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY disorder of sex development due to testicular 17,20-desmolase deficiency",
+"orpha_code": null,
+"synonyms": [
+"46,XY sex reversal 8",
+"46,XY sex reversal type 8",
+"46XY sex reversal 8",
+"46XY sex reversal 8, modifier of",
+"SRXY8",
+"male pseudohermaphroditism due to deficiency of testicular 17,20-desmolase"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY gonadal dysgenesis-motor and sensory neuropathy syndrome",
+"orpha_code": null,
+"synonyms": [
+"46,XY gonadal dysgenesis, partial, with MINIFASCICULAR neuropathy",
+"46XY gonadal dysgenesis with minifascicular neuropathy"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY ovotesticular disorder of sex development",
+"orpha_code": null,
+"synonyms": [
+"46,XY ovotesticular DSD"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY partial gonadal dysgenesis",
+"orpha_code": null,
+"synonyms": [
+"46,XY PGD",
+"46,XY partial testicular dysgenesis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY sex reversal 1",
+"orpha_code": null,
+"synonyms": [
+"46,XY gonadal dysgenesis, complete, SRY-related",
+"46,XY sex reversal type 1",
+"46,XY sex reversal, SRY-related",
+"46,XY true hermaphroditism, SRY-related",
+"46XY sex reversal 1, Y-linked",
+"SRXY1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY sex reversal 10",
+"orpha_code": null,
+"synonyms": [
+"46,XY Sex reversal type 10",
+"46XY sex reversal 10",
+"SRXY10",
+"chromosome 17Q24 deletion syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY sex reversal 11",
+"orpha_code": null,
+"synonyms": [
+"46, XY sex reversal 11",
+"ETRS",
+"SRXY11",
+"TRS",
+"XY gonadal agenesis syndrome",
+"anorchia, familial",
+"embryonic testicular regression syndrome",
+"testicular regression syndrome",
+"testicular regression, embryonic",
+"vanishing testes syndrome",
+"vanishing testis syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY sex reversal 2",
+"orpha_code": null,
+"synonyms": [
+"46,XY Sex reversal type 2",
+"46,XY Sex reversal, Dax1-related",
+"46XY sex reversal 2, dosage-sensitive",
+"SRXY2",
+"dosage-sensitive Sex reversal"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY sex reversal 3",
+"orpha_code": null,
+"synonyms": [
+"46,XY Sex reversal type 3",
+"46,XY Sex reversal, partial or complete, Nr5A1-related",
+"46,XY gonadal dysgenesis, partial or complete, with or without adrenal failure",
+"46XY sex reversal 3",
+"SRXY3",
+"Sex reversal, XY, with or without adrenal failure",
+"disorder of Sex development, 46,XY, Nr5A1-related"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY sex reversal 4",
+"orpha_code": null,
+"synonyms": [
+"46,XY Sex reversal type 4",
+"46,XY gonadal dysgenesis, partial or complete, with 9P24.3 deletion",
+"46XY sex reversal 4, Isolated cases",
+"SRXY4",
+"chromosome 9P24.3 deletion syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY sex reversal 5",
+"orpha_code": null,
+"synonyms": [
+"46,XY Sex reversal type 5",
+"46,XY Sex reversal, Cbx2-related",
+"46,XY gonadal dysgenesis, complete, Cbx2-related",
+"46XY sex reversal 5",
+"SRXY5",
+"Sex reversal, XY, Cbx2-related",
+"disorder of Sex development, 46,XY, Cbx2-related"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY sex reversal 6",
+"orpha_code": null,
+"synonyms": [
+"46,XY Sex reversal type 6",
+"46,XY Sex reversal, partial or complete, Map3K1-related",
+"46,XY gonadal dysgenesis, partial or complete, Map3K1-related",
+"46XY sex reversal 6",
+"SRXY6"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY sex reversal 7",
+"orpha_code": null,
+"synonyms": [
+"46,XY Sex reversal type 7",
+"46,XY Sex reversal, partial or complete, Dhh-related",
+"46,XY gonadal dysgenesis, partial or complete, Dhh-related",
+"46XY sex reversal 7",
+"SRXY7",
+"gonadal dysgenesis, XY, Male-limited"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "46,XY sex reversal 9",
+"orpha_code": null,
+"synonyms": [
+"46,XY Sex reversal type 9",
+"46,XY Sex reversal, Zfpm2-related",
+"46XY sex reversal 9",
+"SRXY9"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "47, XXX (Trisomy X)",
+"orpha_code": null,
+"synonyms": [
+"47, XXX",
+"47, XXX karyotype",
+"47, XXX syndrome",
+"triple X syndrome",
+"triple X",
+"XXX syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "47, XXY (Klinefelter Syndrome)",
+"orpha_code": null,
+"synonyms": [
+"KS",
+"47,XXY male"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "47,XYY syndrome",
+"orpha_code": null,
+"synonyms": [
+"47, XYY syndrome",
+"47,XYY",
+"Double Y",
+"Double Y syndrome",
+"XYY Syndrome",
+"XYY karyotype",
+"Y disomy",
+"YY syndrome",
+"disomy Y"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "48, XXYY Syndrome",
+"orpha_code": null,
+"synonyms": [
+"XXYY syndrome",
+"48, XXYY variant of Klinefelter syndrome",
+"48, XXYY Klinefelter syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "48,XXXY syndrome",
+"orpha_code": null,
+"synonyms": [
+"48, XXXY syndrome",
+"XXXY syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "48,XXYY syndrome",
+"orpha_code": null,
+"synonyms": [
+"48, XXYY Syndrome",
+"48,XXYY Klinefelter syndrome",
+"48,XXYY variant of Klinefelter's syndrome",
+"XXYY syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "48,XYYY syndrome",
+"orpha_code": null,
+"synonyms": [
+"48,XYYY"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "49,XXXXY syndrome",
+"orpha_code": null,
+"synonyms": [
+"49,XXXXY",
+"XXXXY syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "49,XXXYY syndrome",
+"orpha_code": null,
+"synonyms": [
+"49, XXXYY syndrome",
+"XXXYY syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "49,XYYYY syndrome",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "4p16.3 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"distal duplication 4p",
+"distal trisomy 4p",
+"telomeric duplication 4p",
+"trisomy 4pter"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "4q25 proximal deletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"proximal del(4)(q25)",
+"proximal monosomy 4q25"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "5,10 \u2013 Methenyltetrahydrofolate Synthetase Deficiency",
+"orpha_code": null,
+"synonyms": [
+"neurodevelopmental disorder with microcephaly, epilepsy and hypomyelination",
+"NEDMEHM",
+"MTHFS-related developmental delay-microcephaly-short stature-epilepsy syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "5-fluorouracil poisoning",
+"orpha_code": null,
+"synonyms": [
+"5-fluorouracil intoxication"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "5-oxoprolinase deficiency",
+"orpha_code": null,
+"synonyms": [
+"5-alpha-oxoprolinase deficiency",
+"5-oxoprolinase deficiency (disease)",
+"OPLAHD",
+"inborn 5-oxoprolinase (ATP-hydrolyzing) activity disorder",
+"inborn error of 5-oxoprolinase (ATP-hydrolyzing) activity",
+"oxoprolinuria due to 5-oxoprolinase deficiency",
+"oxoprolinuria due to oxoprolinase deficiency",
+"rare inborn error of 5-oxoprolinase (ATP-hydrolyzing) activity"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "5q14.3 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"5q14.3 deletion syndrome",
+"Del(5)(q14.3)",
+"autosomal dominant intellectual disability 20",
+"chromosome 5q14.3 deletion syndrome",
+"monosomy 5q14.3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "5q35 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"dup(5)(q35)",
+"trisomy 5q35"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "6-phosphogluconate dehydrogenase deficiency",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "6p22 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(6)(p22)",
+"monosomy 6p22"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "6q terminal deletion syndrome",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "6q16 deletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(6)(q16)",
+"Prader-Willi-like syndrome due to deletion 6q16",
+"monosomy 6q16"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "7p22.1 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"dup(7)(p22.1)",
+"trisomy 7p22.1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "7q11.23 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"7q11.23 duplication syndrome",
+"Somerville-Van Der Aa syndrome",
+"Wbs Duplication syndrome",
+"Wbs triplication syndrome",
+"Williams-Beuren region DUPLICATION syndrome",
+"chromosome 7Q11.23 Duplication syndrome",
+"chromosome 7Q11.23 triplication syndrome",
+"dup(7)(q11.23)",
+"trisomy 7q11.23"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "7q31 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(7)(q31)",
+"monosomy 7q31"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "8p inverted duplication/deletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Invdupdel(8p)",
+"inverted 8p duplication/deletion syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "8p11.2 deletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(8)(p11.2)",
+"monosomy 8p11.2"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "8p23.1 duplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"dup(8)(p23.1p23.1)",
+"trisomy 8p23.1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "8p23.1 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"8p23.1 deletion",
+"Del(8)(p23.1)",
+"chromosome 8p23.1 deletion",
+"deletion 8p23.1",
+"monosomy 8p23.1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "8q12 microduplication syndrome",
+"orpha_code": null,
+"synonyms": [
+"chromosome 8q12 microduplication syndrome",
+"dup(8)(q12)",
+"trisomy 8q12"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "8q22.1 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"NABLUS mask-like facial syndrome",
+"NMLFS",
+"chromosome 8Q22.1 deletion syndrome",
+"monosomy 8q22.1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "8q24.3 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"VRJS",
+"Verheij syndrome",
+"chromosome 8Q24.3 deletion syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "9p13 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(9)(p13)",
+"monosomy 9p13"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "9q21.13 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "9q31.1q31.3 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"Del(9)(q31.1q31.3)",
+"monosomy 9q31.1q31.3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "9q33.3q34.11 microdeletion syndrome",
+"orpha_code": null,
+"synonyms": [
+"9q33.3-q34.11 microdeletion syndrome",
+"Del(9)(q33.3q34.11)",
+"deletion 9q33.3q34.11",
+"monosomy 9q33.3-q34.11",
+"monosomy 9q33.3q34.11"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AA amyloidosis",
+"orpha_code": null,
+"synonyms": [
+"amyloid A amyloidosis",
+"amyloidosis AA",
+"inflammatory amyloidosis",
+"reactive amyloidosis",
+"secondary amyloidosis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aagenaes syndrome",
+"orpha_code": null,
+"synonyms": [
+"Chls",
+"LCS",
+"LCS1",
+"cholestasis lymphedema syndrome",
+"cholestasis-edema syndrome, Norwegian type",
+"cholestasis-lymphedema syndrome",
+"lymphedema cholestasis syndrome",
+"lymphedema-cholestasis syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AApoAI amyloidosis",
+"orpha_code": null,
+"synonyms": [
+"apolipoprotein A-I amyloidosis",
+"familial amyloid nephropathy due to apolipoprotein A-I variant",
+"familial renal amyloidosis due to apolipoprotein A-I variant",
+"hereditary amyloid nephropathy due to apolipoprotein A-I variant",
+"hereditary renal amyloidosis due to apolipoprotein A-I variant"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AApoAIV amyloidosis",
+"orpha_code": null,
+"synonyms": [
+"apolipoprotein A-IV amyloidosis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aarskog Syndrome",
+"orpha_code": null,
+"synonyms": [
+"Aarskog disease",
+"Aarskog-Scott syndrome",
+"AAS",
+"faciodigitogenital syndrome",
+"faciogenital dysplasia",
+"FGDY",
+"Scott Aarskog syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aarskog-Scott syndrome, X-linked",
+"orpha_code": null,
+"synonyms": [
+"AAS",
+"Aarskog Scott syndrome",
+"Aarskog disease",
+"Aarskog syndrome",
+"Aarskog syndrome, X-linked",
+"Aarskog-Scott syndrome",
+"Aarskog-Scott syndrome, X-linked recessive",
+"Aarskog-like syndrome",
+"FGD",
+"FGDY",
+"MRXS16, included",
+"Scott Aarskog syndrome",
+"facio-digito-genital dysplasia",
+"faciodigitogenital syndrome",
+"faciodigitogenital syndrome, recessive",
+"faciogenital dysplasia",
+"faciogenital dysplasia with attention Deficit-hyperactivity disorder",
+"mental retardation, X-linked syndromic 16, X-linked recessive",
+"mental retardation, X-linked, syndromic 16",
+"mental retardation, X-linked, syndromic 16, included"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aase-Smith syndrome",
+"orpha_code": null,
+"synonyms": [
+"Aase-Smith I syndrome",
+"Aase-Smith syndrome 1",
+"Aase-Smith syndrome I",
+"Aase-Smith syndrome type 1",
+"Joint contractures with Other abnormalities",
+"hydrocephalus-cleft palate-joint contractures syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ABeta amyloidosis, Arctic type",
+"orpha_code": null,
+"synonyms": [
+"ABetaE22G amyloidosis",
+"HCHWA, Arctic type",
+"cerebral amyloid angiopathy, APP-related, Arctic variant",
+"hereditary cerebral haemorrhage with amyloidosis, Arctic type",
+"hereditary cerebral hemorrhage with amyloidosis, Arctic type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ABeta amyloidosis, dutch type",
+"orpha_code": null,
+"synonyms": [
+"ABetaE22Q amyloidosis",
+"HCHWA, Dutch type",
+"HCHWA-D",
+"cerebral amyloid angiopathy, APP-related, Dutch variant",
+"hereditary cerebral haemorrhage with amyloidosis, Dutch type",
+"hereditary cerebral hemorrhage with amyloidosis, Dutch type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ABeta amyloidosis, Iowa type",
+"orpha_code": null,
+"synonyms": [
+"ABetaD23N amyloidosis",
+"HCHWA, Iowa type",
+"cerebral amyloid angiopathy, APP-related, Iowa variant",
+"hereditary cerebral haemorrhage with amyloidosis, Iowa type",
+"hereditary cerebral hemorrhage with amyloidosis, Iowa type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ABeta amyloidosis, Italian type",
+"orpha_code": null,
+"synonyms": [
+"ABetaE22K amyloidosis",
+"HCHWA, Italian type",
+"cerebral amyloid angiopathy, APP-related, Italian variant",
+"hereditary cerebral haemorrhage with amyloidosis, Italian type",
+"hereditary cerebral hemorrhage with amyloidosis, Italian type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ABetaA21G amyloidosis",
+"orpha_code": null,
+"synonyms": [
+"ABeta amyloidosis, Flemish type",
+"ABetaA21G-related amyloidosis",
+"HCHWA, Flemish type",
+"cerebral amyloid angiopathy, APP-related, Flemish variant",
+"hereditary cerebral haemorrhage with amyloidosis, Flemish type",
+"hereditary cerebral hemorrhage with amyloidosis, Flemish type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ABetaL34V amyloidosis",
+"orpha_code": null,
+"synonyms": [
+"ABeta amyloidosis, Piedmont type",
+"ABetaL34V-related amyloidosis",
+"HCHWA, Piedmont type",
+"hereditary cerebral haemorrhage with amyloidosis, Piedmont type",
+"hereditary cerebral hemorrhage with amyloidosis, Piedmont type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "abetalipoproteinemia",
+"orpha_code": null,
+"synonyms": [
+"ABL",
+"Bassen Kornzweig syndrome",
+"Bassen-Kornzweig disease",
+"Bassen-Kornzweig syndrome",
+"Betalipoprotein deficiency disease",
+"MTP deficiency",
+"abetalipoproteinemia neuropathy",
+"acanthocytosis",
+"apolipoprotein B deficiency",
+"congenital betalipoprotein deficiency syndrome",
+"familial hypobetalipoproteinemia",
+"homozygous familial hypobetalipoproteinemia",
+"microsomal triglyceride transfer Protein deficiency",
+"microsomal triglyceride transfer protein deficiency disease",
+"low density lipoprotein deficiency",
+"microsomal triglyceride transfer protein deficiency",
+"familial hypobetalipoproteinemia due to secretion defect 1 (FHBL-SD1)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ablepharon macrostomia syndrome",
+"orpha_code": null,
+"synonyms": [
+"AMS",
+"Ablepharon-Macrostomia Syndrome",
+"congenital ablepharon, absent eyelashes/eyebrows, macrostomia, auricular, nasal, genital and other systemic anomalies"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Ablepharon-Macrostomia Syndrome",
+"orpha_code": null,
+"synonyms": [
+"AMS"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "abnormal number of coronary ostia",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ABri amyloidosis",
+"orpha_code": null,
+"synonyms": [
+"Bri amyloidosis",
+"FBD",
+"ITM2B-related cerebral amyloid angiopathy 1",
+"cerebral amyloid angiopathy, British type",
+"cerebral amyloid angiopathy, ITM2B-RELATED, 1",
+"cerebral amyloid angiopathy, ITM2B-related, type 1",
+"dementia familial British",
+"dementia, familial British",
+"familial British dementia",
+"familial dementia, British type",
+"presenile dementia with spastic ataxia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Abruzzo-Erickson syndrome",
+"orpha_code": null,
+"synonyms": [
+"ABERS",
+"CHARGE like syndrome X-linked",
+"CHARGE-like syndrome",
+"CHARGE-like syndrome, X-linked",
+"cleft palate-coloboma-deafness syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "absence of fingerprints-congenital milia syndrome",
+"orpha_code": null,
+"synonyms": [
+"Baird syndrome",
+"Basan syndrome",
+"absence of dermatoglyphics congenital milia",
+"absence of dermatoglyphics-congenital milia syndrome",
+"absence of fingerprints congenital milia",
+"adermatoglyphia with congenital facial milia and acral blisters, digital contractures, and nail abnormalities",
+"ectodermal dysplasia, absent dermatoglyphic pattern, changes in nails, and Simian Crease"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "absence of innominate vein",
+"orpha_code": null,
+"synonyms": [
+"absence of brachiocephalic vein"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "absence of the pulmonary artery",
+"orpha_code": null,
+"synonyms": [
+"UAPA",
+"agenesis of pulmonary artery",
+"aplasia of pulmonary artery",
+"congenital absence of pulmonary artery",
+"pulmonary artery absent",
+"pulmonary artery agenesis",
+"unilateral pulmonary artery absence",
+"unilateral pulmonary artery agenesis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acalvaria",
+"orpha_code": null,
+"synonyms": [
+"Acrania",
+"primary acalvaria"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acanthamoeba keratitis",
+"orpha_code": null,
+"synonyms": [
+"Acanthamoeba caused keratitis",
+"keratitis, Acanthamoeba"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acanthocheilonemiasis",
+"orpha_code": null,
+"synonyms": [
+"Acanthocheilonemiasis perstans",
+"Dipetalonema perstans",
+"Dipetalonemiasis",
+"Mansonella perstans"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acanthokeratolytic verrucous nevus",
+"orpha_code": null,
+"synonyms": [
+"verrucous nevus acanthokeratolytic"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acanthosis nigricans-insulin resistance-muscle cramps-acral enlargement syndrome",
+"orpha_code": null,
+"synonyms": [
+"acanthosis nigricans muscle cramps acral enlargement",
+"acanthosis nigricans with muscle cramps and acral enlargement",
+"familial insulin resistance with acanthosis nigricans, acral hypertrophy and muscle cramps"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "accessory pancreas",
+"orpha_code": null,
+"synonyms": [
+"pancreas accessorium"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "accessory tricuspid valve tissue",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "aceruloplasminemia",
+"orpha_code": null,
+"synonyms": [
+"cerebellar ataxia",
+"ceruloplasmin deficiency",
+"familial apoceruloplasmin deficiency",
+"hemosiderosis, systemic, due to aceruloplasminemia",
+"hereditary ceruloplasmin deficiency",
+"hypoceruloplasminemia",
+"hypoceruloplasminemia, hereditary",
+"systemic hemosiderosis due to aceruloplasminemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acetazolamide-responsive myotonia",
+"orpha_code": null,
+"synonyms": [
+"ACZ-responsive congenital myotonia",
+"ACZ-responsive myotonia",
+"Acetazolamide-responsive congenital myotonia",
+"myotonia-painful contractions syndrome",
+"painful congenital myotonia",
+"painful myotonia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Achalasia",
+"orpha_code": null,
+"synonyms": [
+"cardiospasm",
+"dyssynergia esophagus",
+"esophageal aperistalsis",
+"megaesophagus"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "achalasia microcephaly syndrome",
+"orpha_code": null,
+"synonyms": [
+"achalasia microcephaly",
+"achalasia-microcephaly syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Achard Thiers Syndrome",
+"orpha_code": null,
+"synonyms": [
+"Diabetic Bearded Woman Syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acheiria",
+"orpha_code": null,
+"synonyms": [
+"congenital absence of hand"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acheiria, bilateral",
+"orpha_code": null,
+"synonyms": [
+"congenital absence of hand, bilateral"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acheiropody",
+"orpha_code": null,
+"synonyms": [
+"ACHP",
+"acheiropodia",
+"acheiropody, Brazilian type",
+"horn-Kolb syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "achondrogenesis",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "achondrogenesis type IA",
+"orpha_code": null,
+"synonyms": [
+"ACG1A",
+"Houston-Harris achondrogenesis",
+"achondrogenesis Houston-Harris type",
+"achondrogenesis type 1A",
+"achondrogenesis, Houston-Harris type",
+"achondrogenesis, type 1A",
+"achondrogenesis, type IA"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "achondrogenesis type IB",
+"orpha_code": null,
+"synonyms": [
+"ACG1B",
+"Fraccaro achondrogenesis",
+"achondrogenesis Fraccaro type",
+"achondrogenesis Ib",
+"achondrogenesis type 1B",
+"achondrogenesis, Fraccaro type",
+"achondrogenesis, Parenti-Fraccaro type",
+"achondrogenesis, type 1B",
+"achondrogenesis, type IB"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "achondrogenesis type II",
+"orpha_code": null,
+"synonyms": [
+"ACG2",
+"achondrogenesis type 2",
+"achondrogenesis, Langer-Saldino type",
+"achondrogenesis, type 2",
+"achondrogenesis, type IB",
+"achondrogenesis, type IB, formerly",
+"achondrogenesis, type II",
+"achondrogenesis, type II or hypochondrogenesis",
+"chondrogenesis imperfecta",
+"hypochondrogenesis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Achondroplasia",
+"orpha_code": null,
+"synonyms": [
+"ACH",
+"Achondroplastic dwarfism",
+"Achondroplastic physique",
+"chondrodystrophia",
+"achondroplastic dwarfism",
+"dwarf, achondroplastic"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "achromatopsia",
+"orpha_code": null,
+"synonyms": [
+"ACHM",
+"Pingelapese blindness",
+"Rod monochromacy",
+"Rod monochromatism",
+"complete or incomplete color blindness",
+"complete or incomplete colour blindness",
+"monochromatism",
+"total color blindness",
+"total colour blindness"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "achromatopsia 2",
+"orpha_code": null,
+"synonyms": [
+"ACHM2",
+"CNGA3 achromatopsia",
+"RMCH2",
+"Rod monochromacy 2",
+"Rod monochromatism 2",
+"achromatopsia caused by mutation in CNGA3",
+"achromatopsia type 2",
+"colorblindness, total"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "achromatopsia 5",
+"orpha_code": null,
+"synonyms": [
+"ACHM5"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "achromatopsia 7",
+"orpha_code": null,
+"synonyms": [
+"ACHM7",
+"ATF6 achromatopsia",
+"achromatopsia caused by mutation in ATF6",
+"achromatopsia type 7"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acid Sphingomyelinase Deficiency",
+"orpha_code": null,
+"synonyms": [
+"ASMD",
+"ASM deficiency",
+"acid sphingomyelinase-deficient Niemann-Pick disease",
+"ASM-deficient Niemann-Pick disease"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acinar dysplasia",
+"orpha_code": null,
+"synonyms": [
+"AcDys"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acitretin/etretinate embryopathy",
+"orpha_code": null,
+"synonyms": [
+"Acitretine embryofetopathy",
+"acitretin embryofetopathy",
+"acitretin embryopathy",
+"fetal acitretin syndrome",
+"fetal acitretin/etretinate syndrome",
+"foetal acitretin syndrome",
+"foetal acitretin/etretinate syndrome",
+"retinoid embryopathy"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Ackerman syndrome",
+"orpha_code": null,
+"synonyms": [
+"Ackerman fused molar rooth syndrome",
+"glaucoma, juvenile, with unusual upper lip and dental roots",
+"juvenile glaucoma with unusual upper lip and dental roots",
+"molar roots, pyramidal, with juvenile glaucoma and unusual upper lip",
+"pyramidal molar-glaucoma-upper abnormal lip syndrome",
+"pyramidal molars, glaucoma, abnormal upper lip"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acoustic neuroma",
+"orpha_code": null,
+"synonyms": [
+"acoustic neurilemmoma",
+"acoustic neurilemoma",
+"acoustic neurinoma",
+"acoustic schwannoma",
+"acoustic tumor",
+"acoustic tumour",
+"neurilemoma, acoustic",
+"neurinoma of the acoustic nerve",
+"neuroma, acoustic",
+"vestibular neurilemmoma",
+"vestibular schwannoma",
+"vestibular schwannoma (disease)",
+"fibroblastoma, perineural",
+"neurofibroma of the acoustic nerve",
+"schwannoma of the acoustic nerve"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired adult-onset immunodeficiency",
+"orpha_code": null,
+"synonyms": [
+"acquired immunodeficiency of adults",
+"adult acquired immunodeficiency",
+"adult onset immunodeficiency syndrome",
+"adult-onset immunodeficiency due to anti-interferon-gamma autoantibody",
+"adult-onset immunodeficiency with acquired Anti-interferon-gamma autoantibodies",
+"adult-onset immunodeficiency with anti-interferon-gamma autoantibodies",
+"anti-IFN-gamma autoantibody syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired agranulocytosis",
+"orpha_code": null,
+"synonyms": [
+"Agranulocytosis, Acquired",
+"agranulocytic angina",
+"granulocytopenia, primary",
+"neutropenia, malignant"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired aneurysmal subarachnoid hemorrhage",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired angioedema",
+"orpha_code": null,
+"synonyms": [
+"AAE",
+"acquired C1 inhibitor deficiency",
+"acquired angioneurotic edema",
+"acquired angioneurotic oedema",
+"acquired bradykinine-induced angioedema",
+"acquired non histamine-induced angioedema",
+"angioedema, acquired"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired angioedema type 1",
+"orpha_code": null,
+"synonyms": [
+"acquired angioneurotic edema type 1",
+"acquired angioneurotic oedema type 1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired angioedema type 2",
+"orpha_code": null,
+"synonyms": [
+"AAE 2",
+"AAE II",
+"acquired angioneurotic edema type 2",
+"acquired angioneurotic oedema type 2"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired angioedema with C1Inh deficiency",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acquired Aplastic Anemia",
+"orpha_code": null,
+"synonyms": [
+"idiopathic aplastic anemia",
+"immune aplastic anemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired central diabetes insipidus",
+"orpha_code": null,
+"synonyms": [
+"acquired CDI",
+"acquired neurogenic diabetes insipidus"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired Creutzfeldt-Jakob disease",
+"orpha_code": null,
+"synonyms": [
+"acquired CJD",
+"acquired Creutzfeldt Jacob disease",
+"sporadic CJD"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired cutis laxa",
+"orpha_code": null,
+"synonyms": [
+"cutis laxa acquisita"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired cystic disease-associated renal cell carcinoma",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired epidermolysis bullosa",
+"orpha_code": null,
+"synonyms": [
+"EB acquisita",
+"EBA",
+"epidermolysis bullosa Aquisita",
+"epidermolysis bullosa acquisita"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired factor V deficiency",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired factor VII deficiency",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired factor X deficiency",
+"orpha_code": null,
+"synonyms": [
+"aFX"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired factor XI deficiency",
+"orpha_code": null,
+"synonyms": [
+"aFXI"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired factor XIII deficiency",
+"orpha_code": null,
+"synonyms": [
+"aFXIII"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired generalized lipodystrophy",
+"orpha_code": null,
+"synonyms": [
+"Lawrence syndrome",
+"Lawrence-Seip syndrome",
+"acquired lipoatrophic diabetes"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired hemophagocytic lymphohistiocytosis associated with malignant disease",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acquired Hemophilia",
+"orpha_code": null,
+"synonyms": [
+"acquired hemophilia A (AHA)",
+"acquired hemophilia B (AHB)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired hemophilia A",
+"orpha_code": null,
+"synonyms": [
+"AHA"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired hemophilia B",
+"orpha_code": null,
+"synonyms": [
+"AHB"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired human prion disease",
+"orpha_code": null,
+"synonyms": [
+"infectious human prion disease"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired hypertrichosis lanuginosa",
+"orpha_code": null,
+"synonyms": [
+"hypertrichosis lanuginosa, acquired"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired ichthyosis",
+"orpha_code": null,
+"synonyms": [
+"acquired ichthyosis (disease)",
+"fish scale disease, acquired",
+"ichthyosis acquisita",
+"ichthyosis, acquired"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired kinky hair syndrome",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acquired Lipodystrophy",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acquired Neuromyotonia",
+"orpha_code": null,
+"synonyms": [
+"Isaacs-Merten syndrome",
+"Isaacs' syndrome",
+"continuous muscle fiber activity syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired partial lipodystrophy",
+"orpha_code": null,
+"synonyms": [
+"APLD",
+"APLD, susceptibility to",
+"Barraquer-Simons syndrome",
+"lipodystophy partial progressive",
+"lipodystrophy cephalothoracic type",
+"lipodystrophy partial acquired",
+"lipodystrophy, cephalothoracic type",
+"lipodystrophy, partial, acquired, susceptibility to",
+"lipodystrophy, partial, progressive",
+"partial acquired lipodystrophy",
+"progressive cephalothoracic lipodystrophy",
+"susceptibility to partial acquired lipodystrophy"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired peripheral neuropathy",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired polycythemia",
+"orpha_code": null,
+"synonyms": [
+"acquired polycythemia (disease)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired polycythemia vera",
+"orpha_code": null,
+"synonyms": [
+"Osler-Vaquez disease",
+"Osler-Vaquez syndrome",
+"PRV",
+"PV",
+"Vaquez disease",
+"acquired primary erythrocytosis",
+"polycythaemia rubra vera",
+"polycythemia rubra vera",
+"polycythemia vera",
+"polycythemia vera, somatic",
+"primary polycythemia",
+"proliferative polycythaemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired porencephaly",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired prothrombin deficiency",
+"orpha_code": null,
+"synonyms": [
+"acquired factor II deficiency",
+"acquired hypoprothrombinemia",
+"hypoprothrombinemia, acquired"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired pseudoxanthoma elasticum",
+"orpha_code": null,
+"synonyms": [
+"acquired Gronblad-Strandberg-Touraine syndrome",
+"acquired PXE",
+"acquired pseudoxanthoma elasticum (inherited or acquired)",
+"localised acquired cutaneous pseudoxanthoma elasticum",
+"localized acquired cutaneous pseudoxanthoma elasticum"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired purpura fulminans",
+"orpha_code": null,
+"synonyms": [
+"acquired PF"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired schizencephaly",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired thrombotic thrombocytopenic purpura",
+"orpha_code": null,
+"synonyms": [
+"Moschowitz syndrome",
+"TTP",
+"acquired ADAMTS13 deficiency",
+"acquired TTP",
+"autoimmune thrombotic thrombocytopenic purpura",
+"idiopathic thrombotic thrombocytopenic purpura",
+"purpura, thrombotic thrombocytopenic"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acquired von willebrand syndrome",
+"orpha_code": null,
+"synonyms": [
+"AVWS",
+"Willebrand disease, acquired",
+"acquired von Willebrand disease",
+"acquired von Willebrand disease (hereditary or acquired)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acral dystrophic epidermolysis bullosa",
+"orpha_code": null,
+"synonyms": [
+"DEB, acral",
+"DEB-ac"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acral peeling skin syndrome",
+"orpha_code": null,
+"synonyms": [
+"PSS2",
+"acral PSS",
+"acral deciduous skin",
+"localised PSS",
+"localised deciduous skin",
+"localized PSS",
+"localized deciduous skin",
+"peeling skin syndrome 2",
+"peeling skin syndrome type 2",
+"peeling skin syndrome, acral type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acral persistent papular mucinosis",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acral self-healing collodion baby",
+"orpha_code": null,
+"synonyms": [
+"acral SHCB"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acro-renal-mandibular syndrome",
+"orpha_code": null,
+"synonyms": [
+"acro-renal-uterine-mandibular syndrome",
+"acrorenal mandibular syndrome",
+"acrorenal-mandibular syndrome",
+"acrorenal-uterine-mandibular syndrome",
+"split hand split foot mandibular hypoplasia",
+"split hand/split foot-mandibular hypoplasia syndrome",
+"split-hand and split-foot with mandibular hypoplasia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrocallosal syndrome",
+"orpha_code": null,
+"synonyms": [
+"ACLS",
+"ACS",
+"Joubert syndrome 12",
+"Joubert syndrome 12/15, digenic",
+"Schinzel acrocallosal syndrome",
+"Schinzel syndrome 1",
+"absence of corpus callosum with unusual facial appearance, mental deficiency, duplication of the halluces and polydactyly",
+"acrocallosal syndrome, Schinzel type",
+"hallux Duplication, postaxial polydactyly, and absence of corpus callosum"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acrocallosal Syndrome, Schinzel Type",
+"orpha_code": null,
+"synonyms": [
+"Absence of Corpus Callosum, Schinzel Type",
+"ACLS",
+"ACS",
+"Hallux Duplication, Postaxial Polydactyly, and Absence of Corpus Callosum",
+"Schinzel Acrocallosal Syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrocapitofemoral dysplasia",
+"orpha_code": null,
+"synonyms": [
+"ACFD"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrocardiofacial syndrome",
+"orpha_code": null,
+"synonyms": [
+"ACFS",
+"CCGE",
+"CCGE syndrome",
+"cleft palate, CARDIAC defect, genital anomalies, and ectrodactyly",
+"cleft palate-cardiac defect-genital anomalies-ectrodactyly syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrocephalopolydactyly",
+"orpha_code": null,
+"synonyms": [
+"Elejalde syndrome",
+"acrocephalopolydactylous dysplasia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrodermatitis enteropathica",
+"orpha_code": null,
+"synonyms": [
+"AEZ",
+"Brandt syndrome",
+"Danbolt-Cross syndrome",
+"acrodermatitis enteropathica zinc deficiency type",
+"acrodermatitis enteropathica, zinc deficiency type",
+"acrodermatitis enteropathica, zinc-deficiency type",
+"ae",
+"enteropathica",
+"inherited zinc deficiency",
+"AE",
+"zinc deficiency, congenital"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrodysostosis",
+"orpha_code": null,
+"synonyms": [
+"Arkless-Graham syndrome",
+"Maroteaux-Malamut syndrome",
+"acrodysplasia",
+"nasal hypoplasia-peripheral dysostosis-intellectual disability syndrome",
+"peripheral dysostosis-nasal hypoplasia-intellectual disability (PNM) syndrome",
+"acrodysostosis with or without hormone resistance"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acrodysostosis 1 with or without hormone resistance",
+"orpha_code": null,
+"synonyms": [
+"ACRDYS1",
+"ADOHR",
+"Acrodysostosis 1",
+"Acrodysostosis 1, with or without hormone resistance"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrodysostosis 2 with or without hormone resistance",
+"orpha_code": null,
+"synonyms": [
+"ACRDYS2",
+"PDE4D acrodysostosis",
+"acrodysostosis 2, with or without hormone resistance",
+"acrodysostosis caused by mutation in PDE4D"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrofacial dysostosis Cincinnati type",
+"orpha_code": null,
+"synonyms": [
+"AFDCIN",
+"POLR1A acrofacial dysostosis",
+"acrofacial dysostosis caused by mutation in POLR1A",
+"acrofacial dysostosis, Cincinnati type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrofacial dysostosis Rodriguez type",
+"orpha_code": null,
+"synonyms": [
+"Rodriguez lethal acrofacial dysostosis syndrome",
+"acrofacial dysostosis syndrome of Rodriguez",
+"acrofacial dysostosis, Rodr\u00edguez type",
+"acrofacial dysostosis, syndrome of Rodriguez"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrofacial dysostosis, Catania type",
+"orpha_code": null,
+"synonyms": [
+"AFD Catania type",
+"Afd, Catania type",
+"Opitz Mollica Sorge syndrome",
+"Opitz-Caltabiano syndrome",
+"acrofacial dysostosis Catania type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrofacial dysostosis, Kennedy-Teebi type",
+"orpha_code": null,
+"synonyms": [
+"Kennedy-Teebi syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrofacial dysostosis, Weyers type",
+"orpha_code": null,
+"synonyms": [
+"Weyers acrodental dysostosis",
+"Weyers acrofacial dysostosis",
+"acrodental dysostosis of Weyers",
+"acrofacial dysostosis of Weyers",
+"curry Hall syndrome",
+"curry-Hall syndrome",
+"wad"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrofrontofacionasal dysostosis",
+"orpha_code": null,
+"synonyms": [
+"AFFN dysostosis",
+"Affn dysostosis 1",
+"Richieri-Costa-Colletto syndrome",
+"acro fronto facio nasal dysostosis",
+"acrofrontofacionasal dysostosis 1",
+"acrofrontofacionasal dysostosis syndrome",
+"acrofrontofacionasal dysostosis type 1",
+"cleft Lip/palate with frontonasal dysostosis and postaxial polysyndactyly",
+"polysyndactyly, postaxial, frontonasal dysostosis and cleft lip/palate",
+"polysyndactyly, postaxial, frontonasal dysostosis, and cleft Lip/palate"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrofrontofacionasal dysostosis 1",
+"orpha_code": null,
+"synonyms": [
+"AFFN dysostosis 1",
+"acrofrontofacionasal dysostosis type 1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrofrontofacionasal dysostosis 2",
+"orpha_code": null,
+"synonyms": [
+"AFFN dysostosis 2",
+"Naguib syndrome",
+"Naguib-Richieri-Costa syndrome",
+"acrofrontofacionasal dysostosis type 2",
+"acrofrontofacionasal dysostosis with genitourinary anomalies",
+"acrofrontofacionasal dysostosis, severe",
+"acrofrontofacionasal syndrome type 2",
+"hypertelorism hypospadias polysyndactyly syndrome",
+"hypertelorism, hypospadias, and polysyndactyly syndrome",
+"hypertelorism-hypospadias-polysyndactyly syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrogeria",
+"orpha_code": null,
+"synonyms": [
+"Gottron Syndrome",
+"Metageria",
+"acrogeria, Gottron type",
+"acrometageria",
+"familial acrogeria"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acrokeratosis verruciformis",
+"orpha_code": null,
+"synonyms": [
+"AKV",
+"AKV of Hopf",
+"Hopf disease",
+"acrokeratosis verruciformis of Hopf"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acromegaly",
+"orpha_code": null,
+"synonyms": [
+"Growth hormone excess",
+"pituitary giant",
+"somatotroph adenoma"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acromelanosis",
+"orpha_code": null,
+"synonyms": [
+"progressive acromelanosis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acromelic dysplasia",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acromelic frontonasal dysostosis",
+"orpha_code": null,
+"synonyms": [
+"AFND",
+"Toriello syndrome",
+"acromelic frontonasal dysplasia",
+"frontonasal dysplasia acromelic"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acromesomelic dysplasia",
+"orpha_code": null,
+"synonyms": [
+"acromesomelic dwarfism"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acromesomelic dysplasia 1, Maroteaux type",
+"orpha_code": null,
+"synonyms": [
+"AMDM",
+"St. Helena dysplasia",
+"acromesomelic dwarfism Maroteux type",
+"acromesomelic dysplasia Maroteaux type",
+"acromesomelic dysplasia, Maroteaux type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acromesomelic dysplasia 2A",
+"orpha_code": null,
+"synonyms": [
+"AMDG",
+"Brazilian achondrogenesis",
+"GREBE chondrodysplasia",
+"Grebe dysplasia",
+"Grebe syndrome",
+"Langer-Saldino achondrogenesis",
+"achondrogenesis type II (formerly)",
+"achondrogenesis, Brazilian",
+"achondrogenesis, type II",
+"achondrogenesis, type II, formerly",
+"acromesomelic dysplasia, Grebe type",
+"chondrodysplasia, Grebe type",
+"hypochondrogenesis",
+"type II achondrogenesis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acromesomelic dysplasia 2B",
+"orpha_code": null,
+"synonyms": [
+"Du Pan syndrome",
+"fibular aplasia-complex brachydactyly syndrome",
+"fibular hypoplasia and complex brachydactyly"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acromesomelic dysplasia 2C, Hunter-Thompson type",
+"orpha_code": null,
+"synonyms": [
+"AMDH",
+"acromesomelic dwarfism",
+"acromesomelic dysplasia Hunter Thompson type",
+"acromesomelic dysplasia, Hunter-Thompson type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acromesomelic dysplasia 3",
+"orpha_code": null,
+"synonyms": [
+"AMDD",
+"acromesomelic dysplasia, Demirhan type",
+"chondrodysplasia acromesomelic with genital anomalies",
+"chondrodysplasia, acromesomelic, with or without genital anomalies"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acromesomelic dysplasia 4",
+"orpha_code": null,
+"synonyms": [
+"AMD4"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acromesomelic dysplasia, Campailla Martinelli type",
+"orpha_code": null,
+"synonyms": [
+"acromesomelic dysplasia Campailla Martinelli type",
+"mesomelic dwarfism Campailla-Martinelli type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acromicric dysplasia",
+"orpha_code": null,
+"synonyms": [
+"ACMICD",
+"Acromicric skeletal dysplasia",
+"Acromicric Skeletal Dysplasia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acroosteolysis",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acroosteolysis dominant type",
+"orpha_code": null,
+"synonyms": [
+"Arthrodentoosteodysplasia",
+"Cheney syndrome",
+"HJCYS",
+"Hajdu Cheney Syndrome",
+"Hajdu-Cheney syndrome",
+"acrodentoosteodysplasia",
+"acroosteolysis with osteoporosis and changes in skull and mandible",
+"serpentine fibula polycystic kidney syndrome",
+"serpentine fibula-polycystic kidney syndrome",
+"serpentine fibula-polycystic kidneys syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acroosteolysis-keloid-like lesions-premature aging syndrome",
+"orpha_code": null,
+"synonyms": [
+"PENTT",
+"Penttinen-aula syndrome",
+"premature ageing syndrome Penttinen type",
+"premature ageing syndrome, Penttinen type",
+"premature aging syndrome Penttinen type",
+"premature aging syndrome, Penttinen type",
+"prematurely aged appearance, delayed bone maturation, acro-osteolysis, and brachydactyly",
+"progeroid syndrome, Penttinen type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acrootoocular syndrome",
+"orpha_code": null,
+"synonyms": [
+"Aoo syndrome",
+"pseudopapilledema, ocular hypotelorism, blepharophimosis, and hand anomalies",
+"pseudopapilledema-blepharophimosis-hand anomalies syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acropectoral syndrome",
+"orpha_code": null,
+"synonyms": [
+"ACRP syndrome",
+"ACRPS",
+"Dundar Acropectoral syndrome",
+"acro-pectoral syndrome",
+"syndactyly, preaxial polydactyly and sternal deformity",
+"syndactyly, preaxial polydactyly, and sternal deformity",
+"syndactyly-preaxial polydactyly-sternal deformity syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acropectorovertebral dysplasia",
+"orpha_code": null,
+"synonyms": [
+"ACRPV",
+"Acropectorovertebral dysplasia F form",
+"F syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ACTB-associated syndromic thrombocytopenia",
+"orpha_code": null,
+"synonyms": [
+"ACTB-AST",
+"thrombocytopenia 8, with dysmorphic features and developmental delay"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ACTH Deficiency",
+"orpha_code": null,
+"synonyms": [
+"adrenocorticotropic hormone deficiency, isolated"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ACTH-independent macronodular adrenal hyperplasia 1",
+"orpha_code": null,
+"synonyms": [
+"ACTH-independent macronodular adrenal hyperplasia",
+"ACTH-independent macronodular adrenal hyperplasia, Somatic mutation",
+"ACTH-independent macronodular adrenocortical hyperplasia",
+"AIMAH1",
+"Cushing syndrome, adrenal, due to AIMAH",
+"adrenocorticotropic hormone-independent macronodular adrenal hyperplasia",
+"corticotropin-independent macronodular adrenal hyperplasia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ACTH-independent macronodular adrenal hyperplasia 2",
+"orpha_code": null,
+"synonyms": [
+"ACTH-independent macronodular adrenal hyperplasia 2, autosomal dominant, somatic mutation",
+"ACTH-independent macronodular adrenal hyperplasia type 2",
+"AIMAH2",
+"ARMC5 Cushing syndrome due to macronodular adrenal hyperplasia",
+"Cushing syndrome due to macronodular adrenal hyperplasia caused by mutation in ARMC5",
+"primary macronodular adrenal hyperplasia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ACTH-producing pituitary gland adenoma",
+"orpha_code": null,
+"synonyms": [
+"ACTH producing pituitary gland adenoma",
+"ACTH secreting adenoma of pituitary",
+"ACTH secreting adenoma of the pituitary",
+"ACTH-producing pituitary adenoma",
+"ACTH-secreting adenoma of pituitary",
+"ACTH-secreting adenoma of pituitary gland",
+"ACTH-secreting adenoma of the pituitary",
+"ACTH-secreting adenoma of the pituitary gland",
+"ACTHoma",
+"Corticotropinoma",
+"adrenocorticotropin producing adenoma of pituitary",
+"adrenocorticotropin producing adenoma of pituitary gland",
+"adrenocorticotropin producing adenoma of the pituitary",
+"adrenocorticotropin producing adenoma of the pituitary gland",
+"adrenocorticotropin producing pituitary adenoma",
+"adrenocorticotropin producing pituitary gland adenoma",
+"adrenocorticotropin secreting adenoma of pituitary",
+"adrenocorticotropin secreting adenoma of pituitary gland",
+"adrenocorticotropin secreting adenoma of the pituitary",
+"adrenocorticotropin secreting adenoma of the pituitary gland",
+"adrenocorticotropin secreting pituitary adenoma",
+"adrenocorticotropin secreting pituitary gland adenoma",
+"corticotroph adenoma",
+"corticotropic adenoma",
+"corticotropin secreting adenoma of the pituitary",
+"corticotropin secreting pituitary gland adenoma",
+"pituitary ACTH secreting adenoma",
+"pituitary ACTH-secreting adenoma",
+"pituitary corticotropin secreting adenoma",
+"pituitary gland ACTH-secreting adenoma"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "actinic lichen planus",
+"orpha_code": null,
+"synonyms": [
+"actinic LP",
+"lichen planus actinus",
+"lichen planus subtropicus",
+"lichen planus tropicus",
+"lichenoid melanodermatitis",
+"summertime actinic lichenoid eruption"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "actinic prurigo",
+"orpha_code": null,
+"synonyms": [
+"Hutchinson summer prurigo",
+"familial polymorphous light eruption of American Indians",
+"hereditary polymorphous light eruption of American Indians",
+"hydroa aestivale",
+"juvenile Spring eruption of ears",
+"polymorphic Light eruption, hereditary"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "actinomycosis",
+"orpha_code": null,
+"synonyms": [
+"Actinomyces infection",
+"Actinomyces israeli",
+"Actinomycetes",
+"Keratoactinomycosis",
+"Madura foot due to Actinomadura",
+"actinomycetoma",
+"actinomycotic madura foot",
+"actinomycotic mycetema",
+"actinomycotic mycetoma of foot",
+"anaerobic Actinomyces infection",
+"boil",
+"canaliculitis",
+"infections, Actinomyces"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "action myoclonus-renal failure syndrome",
+"orpha_code": null,
+"synonyms": [
+"AMRF",
+"EPM4",
+"epilepsy, progressive myoclonic 4, with or without renal failure",
+"epilepsy, progressive myoclonic, 4, with or without renal failure",
+"myoclonus-nephropathy syndrome",
+"progressive myoclonic epilepsy type 4"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Activated Phosphoinositide 3-Kinase Delta Syndrome (APDS)",
+"orpha_code": null,
+"synonyms": [
+"p110-delta-activating mutation causing senescent T cells, lymphadenopathy, and immunodeficiency (PASLI)",
+"Immunodeficiency 14",
+"PI3K- delta syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "activated PI3K-delta syndrome",
+"orpha_code": null,
+"synonyms": [
+"APDS",
+"senescent T-cells-lymphadenopathy-immunodeficiency syndrome due to p110delta-activating mutation"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute ackee fruit intoxication",
+"orpha_code": null,
+"synonyms": [
+"Jamaican vomiting sickness",
+"Jamaican vomiting syndrome",
+"ackee poisoning",
+"acute intoxication by Blighia sapida"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute adrenal insufficiency",
+"orpha_code": null,
+"synonyms": [
+"Addisonian crisis",
+"acute adrenal failure",
+"acute adrenocortical insufficiency",
+"adrenal crisis",
+"adrenocortical crisis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute annular outer retinopathy",
+"orpha_code": null,
+"synonyms": [
+"AAOR"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute basophilic leukemia",
+"orpha_code": null,
+"synonyms": [
+"basophilic leukaemia",
+"basophilic leukemia",
+"leukaemia basophilic",
+"leukemia basophilic"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute bilirubin encephalopathy",
+"orpha_code": null,
+"synonyms": [
+"ABE",
+"Acute kernicterus"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute biphenotypic leukemia",
+"orpha_code": null,
+"synonyms": [
+"B- and T-cell mixed leukaemia",
+"B- and T-cell mixed leukemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acute Cholecystitis",
+"orpha_code": null,
+"synonyms": [
+"acute acalculous cholecystitis (AAC)",
+"acute calculous cholecystitis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute diffuse glomerulonephritis",
+"orpha_code": null,
+"synonyms": [
+"acute diffuse nephritis",
+"diffuse glomerulonephritis, acute"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute disseminated encephalomyelitis",
+"orpha_code": null,
+"synonyms": [
+"ADE",
+"ADEM",
+"acute disseminated encephalitis",
+"post-infectious encephalomyelitis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute disseminated encephalomyelitis with anti-MOG antibodies",
+"orpha_code": null,
+"synonyms": [
+"ADEM with anti-MOG antibodies",
+"Acute disseminated encephalomyelitis with anti-myelin oligodendrocyte glycoprotein antibodies"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute disseminated encephalomyelitis without anti-MOG antibodies",
+"orpha_code": null,
+"synonyms": [
+"Acute disseminated encephalomyelitis without anti-myelin oligodendrocyte glycoprotein antibodies"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute encephalopathy with biphasic seizures and late reduced diffusion",
+"orpha_code": null,
+"synonyms": [
+"AESD",
+"AIEF",
+"acute infantile encephalopathy predominantly affecting the frontal lobes"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute endophthalmitis",
+"orpha_code": null,
+"synonyms": [
+"endophthalmitis, acute"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acute Eosinophilic Pneumonia",
+"orpha_code": null,
+"synonyms": [
+"AEP",
+"IAEP",
+"idiopathic acute eosinophilic pneumonia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute erythroid leukemia",
+"orpha_code": null,
+"synonyms": [
+"AEL",
+"AML M6",
+"AML-M6",
+"Di Guglielmo syndrome",
+"Di Guglielmo's syndrome",
+"Erythroleukemia",
+"FAB M6",
+"M6 acute myeloid leukaemia",
+"M6 acute myeloid leukemia",
+"acute erythroblastic leukaemia",
+"acute erythroblastic leukemia",
+"acute erythroleukemia",
+"acute erythroleukemia M6a subtype",
+"acute erythroleukemia M6b subtype",
+"acute myeloid leukaemia FAB-M6",
+"acute myeloid leukaemia M6",
+"acute myeloid leukemia FAB-M6",
+"acute myeloid leukemia M6",
+"erythroblastic leukaemia",
+"erythroblastic leukemia",
+"leukemia, erythroid, malignant"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute fatty liver of pregnancy",
+"orpha_code": null,
+"synonyms": [
+"AFLP",
+"acute fatty liver, gestational"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute generalized exanthematous pustulosis",
+"orpha_code": null,
+"synonyms": [
+"AGEP",
+"pustular drug eruption",
+"toxic pustuloderma"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute graft versus host disease",
+"orpha_code": null,
+"synonyms": [
+"GVHD, acute",
+"acute GVHD",
+"acute graft vs. host disease",
+"fulminant graft versus host disease",
+"graft versus host disease, acute"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute hemorrhagic leukoencephalitis",
+"orpha_code": null,
+"synonyms": [
+"AHL",
+"AHLE",
+"Weston-Hurst syndrome",
+"acute haemorrhagic leucoencephalitis of Weston Hurst",
+"acute hemorrhagic encephalomyelitis",
+"acute necrotizing hemorrhagic leukoencephalitis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute infantile liver failure due to synthesis defect of mtDNA-encoded proteins",
+"orpha_code": null,
+"synonyms": [
+"LFIT",
+"TRMU infantile liver failure",
+"acute infantile liver failure",
+"acute infantile liver failure due to synthesis defect of mitochondrial DNA-encoded proteins",
+"infantile liver failure caused by mutation in TRMU",
+"liver failure, infantile, transient",
+"liver failure, transient infantile",
+"transient infantile liver failure"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute infantile liver failure-cerebellar ataxia-peripheral sensory motor neuropathy syndrome",
+"orpha_code": null,
+"synonyms": [
+"SCAR21",
+"autosomal recessive spinocerebellar ataxia 21",
+"autosomal recessive spinocerebellar ataxia 21 with hepatopathy",
+"autosomal recessive spinocerebellar ataxia type 21",
+"spinocerebellar ataxia, autosomal recessive 21",
+"spinocerebellar ataxia, autosomal recessive 21, with hepatopathy",
+"spinocerebellar ataxia, autosomal recessive type 21"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute inflammatory demyelinating polyradiculoneuropathy",
+"orpha_code": null,
+"synonyms": [
+"AIDP",
+"GBS, acute inflammatory demyelinating polyradiculoneuropathic form",
+"Guillain-Barre syndrome, acute inflammatory demyelinating polyradiculoneuropathic form",
+"Guillain-Barr\u00e9 syndrome, acute inflammatory demyelinating polyradiculoneuropathic form",
+"acute idiopathic demyelinating polyneuropathy",
+"acute inflammatory demyelinating polyradiculopathy",
+"acute inflammatory polyneuropathy"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute intermittent porphyria",
+"orpha_code": null,
+"synonyms": [
+"AIP",
+"AIP - acute intermittent porphyria",
+"HMBS deficiency",
+"PBGD deficiency",
+"UPS deficiency",
+"hydroxymethylbilane synthase deficiency",
+"porphobilinogen deaminase deficiency",
+"porphyria intermittent acute",
+"porphyria, Chester type",
+"porphyria, Swedish type",
+"porphyria, acute intermittent",
+"porphyria, acute intermittent, Nonerythroid variant",
+"pyrroloporphyria",
+"uroporphyrinogen synthase deficiency",
+"Swedish Porphyria"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute interstitial pneumonia",
+"orpha_code": null,
+"synonyms": [
+"AIP",
+"Hamman-rich disease",
+"Hamman-rich syndrome",
+"accelerated interstitial pneumonia",
+"acute interstitial pneumonitis",
+"idiopathic pulmonary fibrosis, acute fatal form"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute leukemia",
+"orpha_code": null,
+"synonyms": [
+"acute leukaemia (disease)",
+"acute leukemia (disease)",
+"leukemia, acute, X-linked",
+"stem cell leukaemia",
+"stem cell leukaemia (disease)",
+"stem cell leukemia",
+"stem cell leukemia (disease)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute leukemia of ambiguous lineage",
+"orpha_code": null,
+"synonyms": [
+"ALL with myeloid markers",
+"AML with lymphoid markers",
+"BAL",
+"acute leukaemia of indeterminate lineage",
+"acute leukaemia of undetermined lineage",
+"acute leukemia of indeterminate lineage",
+"acute leukemia of undetermined lineage",
+"biphenotypic acute leukaemia",
+"biphenotypic acute leukemia",
+"hybrid acute leukaemia",
+"hybrid acute leukemia",
+"mixed lineage acute leukaemia",
+"mixed lineage acute leukemia",
+"mixed phenotype acute leukaemia",
+"mixed phenotype acute leukemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute liver failure",
+"orpha_code": null,
+"synonyms": [
+"acute hepatic failure",
+"fulminant hepatic failure"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute lymphoblastic leukemia",
+"orpha_code": null,
+"synonyms": [
+"ALL",
+"ALL - acute lymphocytic leukaemia",
+"ALL - acute lymphocytic leukemia",
+"acute lymphoblastic leukaemia (ALL)",
+"acute lymphoblastic leukaemia (disease)",
+"acute lymphoblastic leukemia (ALL)",
+"acute lymphoblastic leukemia (disease)",
+"acute lymphoblastic leukemia/lymphoma",
+"acute lymphocytic leukaemia",
+"acute lymphocytic leukemia",
+"acute lymphocytic leukemias",
+"acute lymphogenous leukaemia",
+"acute lymphogenous leukemia",
+"acute lymphoid leukaemia",
+"acute lymphoid leukemia",
+"leukemia, lymphoblastic, malignant",
+"lymphoblastic leukaemia",
+"lymphoblastic leukemia",
+"lymphoblastic leukemia, acute",
+"precursor Lymphoblasic leukaemia",
+"precursor Lymphoblasic leukemia",
+"precursor cell lymphoblastic leukaemia",
+"precursor cell lymphoblastic leukemia",
+"precursor lymphoblastic leukaemia",
+"precursor lymphoblastic leukemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute macular neuroretinopathy",
+"orpha_code": null,
+"synonyms": [
+"AMNR"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute mast cell leukemia",
+"orpha_code": null,
+"synonyms": [
+"Acute MCL"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute megakaryoblastic leukemia",
+"orpha_code": null,
+"synonyms": [
+"AMKL",
+"AML M7",
+"FAB M7",
+"acute M7 myeloid leukaemia",
+"acute M7 myeloid leukemia",
+"acute megakaryoblastic leukaemia (FAB type M7)",
+"acute megakaryoblastic leukemia (FAB type M7)",
+"acute megakaryoblastic leukemia, FAB M7",
+"acute megakaryocytic leukaemia",
+"acute megakaryocytic leukemia",
+"acute megakaryocytic leukemias",
+"acute myeloblastic leukaemia type 7",
+"acute myeloblastic leukemia type 7",
+"acute myeloid leukaemia M7",
+"acute myeloid leukemia M7",
+"leukemia, megakaryocytic, malignant",
+"megakaryocytic leukaemia",
+"megakaryocytic leukemia",
+"megakaryocytic myelosis",
+"thrombocytic leukaemia",
+"thrombocytic leukemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute megakaryoblastic leukemia in down syndrome",
+"orpha_code": null,
+"synonyms": [
+"DS-AMKL"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute megakaryoblastic leukemia without down syndrome",
+"orpha_code": null,
+"synonyms": [
+"non-DS-AMKL"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute monocytic leukemia",
+"orpha_code": null,
+"synonyms": [
+"AML M5",
+"AML-M5",
+"acute monoblastic leukaemia",
+"acute monoblastic leukaemia and acute monocytic leukaemia",
+"acute monoblastic leukemia",
+"acute monoblastic leukemia and acute monocytic leukemia",
+"acute monoblastic/monocytic leukaemia",
+"acute monoblastic/monocytic leukemia",
+"acute monocytic leukaemia (FAB M5B)",
+"acute monocytic leukaemia without mention of remission",
+"acute monocytic leukemia (FAB M5B)",
+"acute monocytic leukemia without mention of remission",
+"acute monocytic leukemia, FAB M5",
+"acute monocytic leukemia, morphology",
+"acute monocytic leukemia, morphology (morphologic abnormality)",
+"acute myeloblastic leukaemia type 5",
+"acute myeloblastic leukemia type 5",
+"leukemia, acute monocytic",
+"leukemia, monocytic, malignant",
+"monocytic leukaemia",
+"monocytic leukemia",
+"monocytic leukemia, acute"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute motor and sensory axonal neuropathy",
+"orpha_code": null,
+"synonyms": [
+"AMSAN",
+"acute motor-sensory axonal GBS",
+"acute motor-sensory axonal Guillain-Barre syndrome",
+"acute motor-sensory axonal Guillain-Barr\u00e9 syndrome",
+"acute motor-sensory axonal neuropathy"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute motor axonal neuropathy",
+"orpha_code": null,
+"synonyms": [
+"AMAN",
+"acute pure motor GBS",
+"acute pure motor Guillain-Barre syndrome",
+"acute pure motor Guillain-Barr\u00e9 syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloblastic leukemia with maturation",
+"orpha_code": null,
+"synonyms": [
+"AM",
+"AML M2",
+"AML with maturation",
+"FAB M2",
+"LAM M2",
+"M2 acute granulocytic leukaemia",
+"M2 acute granulocytic leukemia",
+"M2 acute myeloblastic leukaemia",
+"M2 acute myeloblastic leukaemia with maturation",
+"M2 acute myeloblastic leukemia",
+"M2 acute myeloblastic leukemia with maturation",
+"M2 acute myelocytic leukaemia with maturation",
+"M2 acute myelocytic leukemia with maturation",
+"M2 acute myelogenous leukaemia",
+"M2 acute myelogenous leukaemia with maturation",
+"M2 acute myelogenous leukemia",
+"M2 acute myelogenous leukemia with maturation",
+"M2 acute myeloid leukaemia",
+"M2 acute myeloid leukaemia with maturation",
+"M2 acute myeloid leukemia",
+"M2 acute myeloid leukemia with maturation",
+"acute M2 myeloid leukaemia",
+"acute M2 myeloid leukemia",
+"acute myeloblastic leukaemia M2",
+"acute myeloblastic leukaemia type 2",
+"acute myeloblastic leukemia M2",
+"acute myeloblastic leukemia type 2",
+"acute myelocytic leukaemia with maturation",
+"acute myelocytic leukemia with maturation",
+"acute myelogenous leukaemia with maturation",
+"acute myelogenous leukemia with maturation",
+"acute myeloid leukaemia (AML-M2)",
+"acute myeloid leukaemia with maturation",
+"acute myeloid leukemia (AML-M2)",
+"acute myeloid leukemia with maturation"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloblastic leukemia without maturation",
+"orpha_code": null,
+"synonyms": [
+"AML M1",
+"AML without maturation",
+"AWM",
+"FAB M1",
+"M1 acute granulocytic leukaemia",
+"M1 acute granulocytic leukaemia without maturation",
+"M1 acute granulocytic leukemia",
+"M1 acute granulocytic leukemia without maturation",
+"M1 acute myeloblastic leukaemia",
+"M1 acute myeloblastic leukaemia without maturation",
+"M1 acute myeloblastic leukemia",
+"M1 acute myeloblastic leukemia without maturation",
+"M1 acute myelocytic leukaemia",
+"M1 acute myelocytic leukaemia without maturation",
+"M1 acute myelocytic leukemia",
+"M1 acute myelocytic leukemia without maturation",
+"M1 acute myelogenous leukaemia",
+"M1 acute myelogenous leukaemia without maturation",
+"M1 acute myelogenous leukemia",
+"M1 acute myelogenous leukemia without maturation",
+"M1 acute myeloid leukaemia",
+"M1 acute myeloid leukaemia without maturation",
+"M1 acute myeloid leukemia",
+"M1 acute myeloid leukemia without maturation",
+"acute M1 myeloid leukaemia",
+"acute M1 myeloid leukemia",
+"acute granulocytic leukaemia without maturation",
+"acute granulocytic leukemia without maturation",
+"acute myeloblastic leukaemia M1",
+"acute myeloblastic leukaemia type 1",
+"acute myeloblastic leukemia M1",
+"acute myeloblastic leukemia type 1",
+"acute myelocytic leukaemia without maturation",
+"acute myelocytic leukemia without maturation",
+"acute myelogenous leukaemia without maturation",
+"acute myelogenous leukemia without maturation",
+"acute myeloid leukaemia without maturation",
+"acute myeloid leukaemia without maturation (FAB M1)",
+"acute myeloid leukemia without maturation",
+"acute myeloid leukemia without maturation (FAB M1)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia",
+"orpha_code": null,
+"synonyms": [
+"AML",
+"AML - acute myeloid leukaemia",
+"AML - acute myeloid leukemia",
+"ANLL",
+"acute Nonlymphocytic leukaemia",
+"acute Nonlymphocytic leukemia",
+"acute granulocytic leukaemia",
+"acute granulocytic leukemia",
+"acute myeloblastic leukaemia",
+"acute myeloblastic leukemia",
+"acute myelocytic leukaemia",
+"acute myelocytic leukemia",
+"acute myelogenous leukaemia",
+"acute myelogenous leukemia",
+"acute myelogenous leukemias",
+"acute myeloid leukaemia (AML)",
+"acute myeloid leukemia (AML)",
+"acute myeloid leukemia, somatic",
+"acute non lymphoblastic leukaemia",
+"acute non lymphoblastic leukemia",
+"hematopoeitic - acute Myleogenous leukaemia (AML)",
+"hematopoeitic - acute Myleogenous leukemia (AML)",
+"leukemia, acute myelogenous",
+"leukemia, acute myeloid",
+"leukemia, acute myeloid, autosomal dominant, somatic mutation",
+"leukemia, acute myeloid, reduced survival in, somatic",
+"leukemia, acute myeloid, somatic",
+"leukemia, acute myeloid, susceptibility to",
+"leukemia, acute myeloid, susceptibility to, autosomal dominant, somatic mutation",
+"leukemia, myelocytic, acute",
+"myeloid leukemia, acute",
+"myeloid leukemia, acute, M4/M4Eo subtype, somatic",
+"acute nonlymphocytic leukemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia and myelodysplastic syndromes related to alkylating agent",
+"orpha_code": null,
+"synonyms": [
+"AML and myelodysplastic syndromes related to alkylating agent"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia and myelodysplastic syndromes related to radiation",
+"orpha_code": null,
+"synonyms": [
+"AML and myelodysplastic syndromes related to radiation"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia and myelodysplastic syndromes related to topoisomerase type 2 inhibitor",
+"orpha_code": null,
+"synonyms": [
+"AML and myelodysplastic syndromes related to topoisomerase type 2 inhibitor"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with 11q23 abnormalities",
+"orpha_code": null,
+"synonyms": [
+"AML with 11q23 abnormalities",
+"AML with t(9",
+"11)(p22",
+"q23)",
+"MLLT3-MLL",
+"acute myeloid Leukaemia with t(9",
+"11)(p21.3",
+"q23.3)",
+"MLLT3-KMT2A",
+"acute myeloid Leukemia with t(9",
+"11)(p21.3",
+"q23.3)",
+"MLLT3-KMT2A",
+"acute myeloid leukaemia with 11q23 (MLL) abnormalities",
+"acute myeloid leukaemia with MLL abnormalities",
+"acute myeloid leukaemia with t(9",
+"11)(p22.3",
+"q23.3)",
+"MLLT3-KMT2A",
+"acute myeloid leukaemia with t(9",
+"11)(p22",
+"q23)",
+"MLLT3-MLL",
+"acute myeloid leukemia with 11q23 (MLL) abnormalities",
+"acute myeloid leukemia with MLL abnormalities",
+"acute myeloid leukemia with t(9",
+"11)(p22.3",
+"q23.3)",
+"MLLT3-KMT2A",
+"acute myeloid leukemia with t(9",
+"11)(p22",
+"q23)",
+"MLLT3-MLL"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with abnormal bone marrow eosinophils inv(16)(p13q22) or t(16;16)(p13;q22)",
+"orpha_code": null,
+"synonyms": [
+"AML with abnormal bone marrow eosinophils inv(16)(p13q22) or t(16",
+"16)(p13",
+"q22)",
+"AML with inv(16)(p13.1q22) or t(16",
+"16)(p13.1",
+"q22)",
+"CBFB-MYH11",
+"acute myelomonocytic leukaemia",
+"acute myelomonocytic leukemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with BCR-ABL1",
+"orpha_code": null,
+"synonyms": [
+"AML with BCR-ABL1",
+"AML with t(9",
+"22)(q34.1",
+"q11.2)",
+"acute myeloid leukaemia with t(9",
+"22)(q34.1",
+"q11.2)",
+"acute myeloid leukemia with t(9",
+"22)(q34.1",
+"q11.2)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with CEBPA somatic mutations",
+"orpha_code": null,
+"synonyms": [
+"AML with CEBPA somatic mutations",
+"AML with mutated CEBPA",
+"acute myeloid Leukaemia with mutated CEBPA",
+"acute myeloid Leukaemia with non-germline mutated CEBPA",
+"acute myeloid Leukemia with mutated CEBPA",
+"acute myeloid Leukemia with non-germline mutated CEBPA",
+"non-familial acute myeloid leukaemia with mutated CEBPA",
+"non-familial acute myeloid leukemia with mutated CEBPA"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with inv3(p21;q26.2) or t(3;3)(p21;q26.2)",
+"orpha_code": null,
+"synonyms": [
+"AML with inv3(p21",
+"q26.2) or t(3",
+"3)(p21",
+"q26.2)",
+"AML with inv3(q21",
+"q26.2) or t(3",
+"3)(q21",
+"q26.2)",
+"acute myeloid leukaemia with inv3(q21",
+"q26.2) or t(3",
+"3)(q21",
+"q26.2)",
+"acute myeloid leukemia with inv3(q21",
+"q26.2) or t(3",
+"3)(q21",
+"q26.2)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with minimal differentiation",
+"orpha_code": null,
+"synonyms": [
+"AML M0",
+"AML with minimal differentiation",
+"AMLMD",
+"M0 acute granulocytic leukaemia",
+"M0 acute granulocytic leukaemia with minimal differentiation",
+"M0 acute granulocytic leukemia",
+"M0 acute granulocytic leukemia with minimal differentiation",
+"M0 acute myeloblastic leukaemia",
+"M0 acute myeloblastic leukemia",
+"M0 acute myelocytic leukaemia",
+"M0 acute myelocytic leukemia",
+"M0 acute myelogenous leukaemia",
+"M0 acute myelogenous leukaemia with minimal differentiation",
+"M0 acute myelogenous leukemia",
+"M0 acute myelogenous leukemia with minimal differentiation",
+"M0 myeloid leukaemia",
+"M0 myeloid leukaemia with minimal differentiation",
+"M0 myeloid leukemia",
+"M0 myeloid leukemia with minimal differentiation",
+"acute myeloblastic leukaemia with minimal differentiation",
+"acute myeloblastic leukemia with minimal differentiation",
+"acute myeloblastic leukemia, minimally differentiated",
+"acute myelocytic leukaemia with minimal differentiation",
+"acute myelocytic leukemia with minimal differentiation",
+"acute myelogenous leukaemia with minimal differentiation",
+"acute myelogenous leukemia with minimal differentiation",
+"acute myeloid leukaemia with minimal differentiation (MO)",
+"acute myeloid leukemia with minimal differentiation (MO)",
+"acute myeloid leukemia, minimally differentiated",
+"minimally differentiated acute myeloblastic leukaemia",
+"minimally differentiated acute myeloblastic leukemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with multilineage dysplasia",
+"orpha_code": null,
+"synonyms": [
+"AML with multilineage dysplasia",
+"AML with myelodysplasia-related features",
+"De novo acute myeloid leukaemia with multilineage dysplasia",
+"De novo acute myeloid leukemia with multilineage dysplasia",
+"acute myeloid leukaemia with myelodysplasia-related features",
+"acute myeloid leukemia with myelodysplasia-related features"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with mutated NPM1",
+"orpha_code": null,
+"synonyms": [
+"AML with mutated NPM1",
+"AML, Mutation of the Nucleophosmin Gene",
+"AML, NPM1 Mutation",
+"AML, NPM1 gene mutation",
+"AML, Nucleophosmin Gene Mutation",
+"NPMc+ AML",
+"acute myeloid leukaemia with cytoplasmic nucleophosmin",
+"acute myeloid leukemia with cytoplasmic nucleophosmin",
+"acute myeloid leukemia, NPM1 gene mutation"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with NPM1 somatic mutations",
+"orpha_code": null,
+"synonyms": [
+"AML with NPM1 somatic mutations"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with t(6;9)(p23;q34)",
+"orpha_code": null,
+"synonyms": [
+"AML with t(6",
+"9)(p23",
+"q34)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with t(8;16)(p11;p13) translocation",
+"orpha_code": null,
+"synonyms": [
+"AML with t(8",
+"16)(p11",
+"p13) translocation"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with t(8;21)(q22;q22) translocation",
+"orpha_code": null,
+"synonyms": [
+"AML with t(8",
+"21)(q22",
+"q22) translocation"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia with t(9;11)(p22;q23)",
+"orpha_code": null,
+"synonyms": [
+"AML with t(9",
+"11)(p22",
+"q23)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia, CEBPA gene mutation",
+"orpha_code": null,
+"synonyms": [
+"AML, C/EBP-Alpha Gene Mutation",
+"AML, C/EBPalpha Mutation",
+"AML, CCAAT Enhancer Binding Protein Alpha Gene Mutation",
+"AML, CCAAT/Enhancer Binding Protein, Alpha Gene Mutation",
+"AML, CEBP Gene Mutation",
+"AML, CEBPA Mutation",
+"AML, CEBPA gene mutation"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia, loss of chromosome 17p",
+"orpha_code": null,
+"synonyms": [
+"AML, del(17p)",
+"AML, loss of chromosome 17p"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia, monoallelic CEBPA gene mutation",
+"orpha_code": null,
+"synonyms": [
+"AML, C/EBP-Alpha Monoallelic Gene Mutation",
+"AML, C/EBPalpha Monoallelic Gene Mutation",
+"AML, CCAAT Enhancer Binding Protein Alpha Monoallelic Gene Mutation",
+"AML, CCAAT/Enhancer Binding Protein Alpha Monoallelic Gene Mutation",
+"AML, CCAAT/Enhancer Binding Protein, Alpha Monoallelic Gene Mutation",
+"AML, CEBP Monoallelic Gene Mutation",
+"AML, CEBPA Monoallelic Gene Mutation",
+"AML, CEBPA Monoallelic Mutation",
+"AML, moCEBPA",
+"AML, monoallelic CEBPA gene mutation"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia, t(10;11)(p11.2;q23)",
+"orpha_code": null,
+"synonyms": [
+"AML, t(10",
+"11)(p11.2",
+"q23)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia, t(1;11)(q21;q23)",
+"orpha_code": null,
+"synonyms": [
+"AML, t(1",
+"11)(q21",
+"q23)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia, t(5;11)(q35;p15)",
+"orpha_code": null,
+"synonyms": [
+"AML, t(5",
+"11)(q35",
+"p15)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myeloid leukemia, t(v;11q23.3)",
+"orpha_code": null,
+"synonyms": [
+"AML, 11q23.3 Translocation",
+"AML, t(11",
+"v)(q23.3",
+"v)",
+"AML, t(11",
+"v)(q23",
+"v)",
+"AML, t(V",
+"11)(v",
+"q23)",
+"AML, t(V",
+"11)(v",
+"q23.3)",
+"AML, t(v",
+"11q23.3)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myelomonocytic leukemia M4",
+"orpha_code": null,
+"synonyms": [
+"AML M4",
+"AML-M4",
+"AMML",
+"AMMoL",
+"acute M4 myeloid leukaemia",
+"acute M4 myeloid leukemia",
+"acute myeloblastic leukaemia type 4",
+"acute myeloblastic leukemia type 4",
+"acute myelomonocytic leukaemia",
+"acute myelomonocytic leukaemia (FAB type M4)",
+"acute myelomonocytic leukemia",
+"acute myelomonocytic leukemia (FAB type M4)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute myocarditis",
+"orpha_code": null,
+"synonyms": [
+"myocarditis, acute"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute necrotizing encephalitis",
+"orpha_code": null,
+"synonyms": [
+"ANE",
+"acute necrotizing encephalopathy"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute necrotizing encephalopathy of childhood",
+"orpha_code": null,
+"synonyms": [
+"ANEC",
+"isolated ANE",
+"isolated acute necrotizing encephalopathy"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute neonatal citrullinemia type I",
+"orpha_code": null,
+"synonyms": [
+"acute neonatal citrullinemia type 1",
+"classic citrullinemia type 1",
+"classic citrullinemia type I"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute opioid poisoning",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute panmyelosis with myelofibrosis",
+"orpha_code": null,
+"synonyms": [
+"APMF",
+"acute (malignant) myelofibrosis",
+"acute (malignant) myelosclerosis",
+"acute myelodysplasia with myelofibrosis",
+"acute myelofibrosis",
+"acute myelosclerosis",
+"acute panmyelosis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute poisoning by drugs with membrane-stabilizing effect",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute posterior multifocal placoid pigment epitheliopathy",
+"orpha_code": null,
+"synonyms": [
+"AMPPE",
+"APMPPE",
+"Epitheliopathy, Acute Posterior Multifocal Placoid Pigment",
+"acute multifocal placoid pigment epitheliopathy",
+"acute placoid pigment epitheliopathy",
+"amppe - acute multifocal placoid pigment epitheliopathy",
+"multifocal placoid pigment epitheliopathy",
+"pigment epitheliopathy, disseminated retinitis and retinochoroiditis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute poststreptococcal glomerulonephritis",
+"orpha_code": null,
+"synonyms": [
+"post-streptococcal glomerulonephritis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute promyelocytic leukemia",
+"orpha_code": null,
+"synonyms": [
+"AML M3",
+"AML with t(15",
+"17)(q22",
+"q12)",
+"AML with t(15",
+"17)(q22",
+"q12)",
+"(PML/RARalpha) and variants",
+"APL",
+"APML",
+"APML - acute promyelocytic leukaemia",
+"APML - acute promyelocytic leukemia",
+"FAB M3",
+"acute myeloblastic leukaemia 3",
+"acute myeloblastic leukaemia type 3",
+"acute myeloblastic leukemia 3",
+"acute myeloblastic leukemia type 3",
+"acute myeloid leukaemia M3",
+"acute myeloid leukaemia with t(15",
+"17)(q22",
+"q12)",
+"(PML/RARalpha) and variants",
+"acute myeloid leukemia M3",
+"acute myeloid leukemia with t(15",
+"17)(q22",
+"q12)",
+"(PML/RARalpha) and variants",
+"acute promyelocytic leukaemia with PML-rara",
+"acute promyelocytic leukaemia with t(15",
+"17)(q22",
+"q12)",
+"PML-rara",
+"acute promyelocytic leukaemia with t(15",
+"17)(q22",
+"q12)",
+"PML/rara",
+"acute promyelocytic leukemia with PML-rara",
+"acute promyelocytic leukemia with t(15",
+"17)(q22",
+"q12)",
+"PML-rara",
+"acute promyelocytic leukemia with t(15",
+"17)(q22",
+"q12)",
+"PML/rara",
+"leukemia, acute promyelocytic",
+"leukemia, acute promyelocytic, somatic",
+"promyelocytic leukaemia",
+"promyelocytic leukemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute pure sensory neuropathy",
+"orpha_code": null,
+"synonyms": [
+"acute pure sensory GBS",
+"acute pure sensory Guillain-Barre syndrome",
+"acute pure sensory Guillain-Barr\u00e9 syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute radiation syndrome",
+"orpha_code": null,
+"synonyms": [
+"Acute radiation sickness"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Acute Respiratory Distress Syndrome",
+"orpha_code": null,
+"synonyms": [
+"acute lung injury",
+"adult respiratory distress syndrome",
+"ARDS",
+"noncardiogenic pulmonary edema",
+"increased-permeability pulmonary edema"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute sensory ataxic neuropathy",
+"orpha_code": null,
+"synonyms": [
+"ASAN",
+"acute sensory ataxic GBS",
+"acute sensory ataxic Guillain-Barre syndrome",
+"acute sensory ataxic Guillain-Barr\u00e9 syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute transverse myelitis",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute transverse myelitis with anti-MOG antibodies",
+"orpha_code": null,
+"synonyms": [
+"Acute transverse myelitis with anti-myelin oligodendrocyte glycoprotein antibodies"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute tricyclic antidepressant poisoning",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute undifferentiated leukemia",
+"orpha_code": null,
+"synonyms": [
+"AUL",
+"acute leukaemia not otherwise specified",
+"acute myeloid leukemia, minimal differentiation, FAB M0",
+"leukaemia stem cell",
+"leukemia stem cell",
+"stem cell acute leukaemia",
+"stem cell acute leukemia",
+"stem cell leukaemia",
+"stem cell leukemia",
+"undifferentiated acute leukaemia",
+"undifferentiated acute leukemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acute zonal occult outer retinopathy",
+"orpha_code": null,
+"synonyms": [
+"AZOOR"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "acyl-CoA dehydrogenase 9 deficiency",
+"orpha_code": null,
+"synonyms": [
+"ACAD9 deficiency",
+"mitochondrial complex I deficiency due to ACAD9 deficiency",
+"mitochondrial complex I deficiency, nuclear type 20"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ACys amyloidosis",
+"orpha_code": null,
+"synonyms": [
+"CST3-related amyloidosis",
+"CST3-related cerebral amyloid angiopathy",
+"HCHWA, Icelandic type",
+"amyloidosis 6",
+"amyloidosis VI",
+"amyloidosis, Cerebroarterial, Icelandic type",
+"cerebral amyloid angiopathy",
+"cerebral amyloid angiopathy, CST3-related",
+"cerebral hemorrhage, hereditary, with amyloidosis",
+"cystatin amyloidosis",
+"hereditary cerebral haemorrhage with amyloidosis",
+"hereditary cerebral haemorrhage with amyloidosis, Icelandic type",
+"hereditary cerebral hemorrhage with amyloidosis",
+"hereditary cerebral hemorrhage with amyloidosis, Icelandic type",
+"hereditary cystatin C amyloid angiopathy"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adactylia, unilateral",
+"orpha_code": null,
+"synonyms": [
+"Adactyly of hand, unilateral",
+"adactylia unilateral",
+"congenital absence/hypoplasia of fingers excluding thumb, unilateral",
+"digits 2-5 hypodactyly, unilateral",
+"digits 2-5 oligodactyly, unilateral",
+"terminal transverse defects of hand, unilateral"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adamantinoma",
+"orpha_code": null,
+"synonyms": [
+"Extragnathic adamantinoma",
+"adamantinoma of long bone",
+"adamantinoma of long bones",
+"adamantinoma of long bones (morphologic abnormality)",
+"adamantinoma, malignant",
+"long bone adamantinoma"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Adams-Oliver syndrome",
+"orpha_code": null,
+"synonyms": [
+"AOS",
+"Adams Oliver syndrome",
+"congenital scalp defects with distal limb anomalies",
+"congenital scalp defects with distal limb reduction anomalies",
+"limb scalp and skull defects",
+"limb, scalp and skull defects",
+"limb, scalp, and skull defects"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Adams-Oliver syndrome 1",
+"orpha_code": null,
+"synonyms": [
+"AOS",
+"AOS1",
+"ARHGAP31 Adams-Oliver syndrome",
+"Adams-Oliver syndrome caused by mutation in ARHGAP31",
+"absence defect of limbs, scalp, and skull",
+"aplasia cutis congenita with terminal transverse limb defects",
+"aplasia cutis congenita, congenital heart defect, and frontonasal cysts",
+"congenital scalp defects with distal limb reduction anomalies"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Adams-Oliver syndrome 2",
+"orpha_code": null,
+"synonyms": [
+"AOS2",
+"Adams-Oliver syndrome caused by mutation in DOCK6",
+"Adams-Oliver syndrome type 2",
+"DOCK6 Adams-Oliver syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Adams-Oliver syndrome 3",
+"orpha_code": null,
+"synonyms": [
+"AOS3",
+"Adams-Oliver syndrome caused by mutation in RBPJ",
+"Adams-Oliver syndrome type 3",
+"RBPJ Adams-Oliver syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Adams-Oliver syndrome 4",
+"orpha_code": null,
+"synonyms": [
+"AOS4",
+"Adams-Oliver syndrome caused by mutation in EOGT",
+"Adams-Oliver syndrome type 4",
+"EOGT Adams-Oliver syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Adams-Oliver syndrome 5",
+"orpha_code": null,
+"synonyms": [
+"AOS5",
+"Adams-Oliver syndrome caused by mutation in NOTCH1",
+"Adams-Oliver syndrome type 5",
+"NOTCH1 Adams-Oliver syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Adams-Oliver syndrome 6",
+"orpha_code": null,
+"synonyms": [
+"AOS6",
+"Adams-Oliver syndrome caused by mutation in DLL4",
+"Adams-Oliver syndrome type 6",
+"DLL4 Adams-Oliver syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ADan amyloidosis",
+"orpha_code": null,
+"synonyms": [
+"FDD",
+"HOOE",
+"Heredopathia Ophthalmootoencephalica",
+"ITM2B-related cerebral amyloid angiopathy 2",
+"cerebellar ataxia, cataract, deafness, and dementia Or psychosis",
+"cerebral amyloid angiopathy, ITM2B-RELATED, 2",
+"cerebral amyloid angiopathy, ITM2B-related, type 2",
+"dementia, familial Danish",
+"familial Danish dementia",
+"familial dementia, Danish type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ADCY5-Related Dyskinesia",
+"orpha_code": null,
+"synonyms": [
+"dyskinesia with orofacial involvement"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Addison&#8217;s Disease",
+"orpha_code": null,
+"synonyms": [
+"chronic adrenocortical insufficiency",
+"primary adrenal insufficiency",
+"primary failure adrenocortical insufficiency"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adducted thumbs-arthrogryposis syndrome, Christian type",
+"orpha_code": null,
+"synonyms": [
+"adducted thumbs syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adenine phosphoribosyltransferase deficiency",
+"orpha_code": null,
+"synonyms": [
+"2,8-dihydroxyadenine urolithiasis",
+"2,8-dihydroxyadeninuria disease",
+"APRT deficiency",
+"APRTD",
+"Dihydroxyadeninuria",
+"nephrolithiasis, Dha",
+"urolithiasis, 2,8-dihydroxyadenine",
+"urolithiasis, Dha"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adenocarcinoma of gallbladder and extrahepatic biliary tract",
+"orpha_code": null,
+"synonyms": [
+"adenocarcinoma of gallbladder and EBT",
+"adenocarcinoma of the gallbladder and EBT",
+"adenocarcinoma of the gallbladder and extrahepatic biliary tract"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adenohypophysitis",
+"orpha_code": null,
+"synonyms": [
+"adenohypophysis inflammation",
+"anterior pituitary hypophysitis",
+"inflammation of adenohypophysis",
+"lymphocytic adenohypophysitis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adenoid cystic carcinoma",
+"orpha_code": null,
+"synonyms": [
+"adenocystic carcinoma",
+"adenoid cystic cancer",
+"cribriform carcinoma",
+"cylindroid adenocarcinoma",
+"cylindroma",
+"ACC"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adenoma of pancreas",
+"orpha_code": null,
+"synonyms": [
+"adenoma of the pancreas",
+"pancreatic adenoma"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adenosine kinase deficiency",
+"orpha_code": null,
+"synonyms": [
+"ADK deficiency",
+"ADK hypermethioninemia",
+"MRT8",
+"autosomal recessive intellectual disability 8",
+"autosomal recessive mental retardation 8",
+"hypermethioninemia due to adenosine kinase deficiency",
+"hypermethioninemia encephalopathy due to ADK deficiency",
+"hypermethioninemia encephalopathy due to adenosine kinase deficiency",
+"mental retardation, autosomal recessive 8",
+"mental retardation, autosomal recessive 8, formerly",
+"mental retardation, autosomal recessive 8",
+"MRT8"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adenosine triphosphatase deficiency, anemia due to",
+"orpha_code": null,
+"synonyms": [
+"adenosine triphosphatase deficiency anaemia",
+"adenosine triphosphatase deficiency anemia",
+"anaemia due to adenosine triphosphatase deficiency",
+"anemia due to adenosine triphosphatase deficiency"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adenylosuccinate lyase deficiency",
+"orpha_code": null,
+"synonyms": [
+"ADSL deficiency",
+"ADSLD",
+"adenylosuccinase deficiency",
+"adenylosuccinase lyase deficiency",
+"inborn (S)-2-(5-amino-1-(5-phospho-D-ribosyl)imidazole-4-carboxamido)succinate AMP-lyase (fumarate-forming) activity disorder",
+"inborn error of (S)-2-(5-amino-1-(5-phospho-D-ribosyl)imidazole-4-carboxamido)succinate AMP-lyase (fumarate-forming) activity",
+"rare inborn error of (S)-2-(5-amino-1-(5-phospho-D-ribosyl)imidazole-4-carboxamido)succinate AMP-lyase (fumarate-forming) activity",
+"succinylpurinemic autism"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Adie Syndrome",
+"orpha_code": null,
+"synonyms": [
+"Adie's Pupil",
+"Adie's Syndrome",
+"Adie's Tonic Pupil",
+"Holmes-Adie Syndrome",
+"tonic pupil syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adiposis dolorosa",
+"orpha_code": null,
+"synonyms": [
+"Adiposalgia",
+"Dercum disease",
+"Dercum's Disease",
+"Neurolipomatosis",
+"adipose tissue rheumatism",
+"lipomatosis dolorosa"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ADNP Syndrome",
+"orpha_code": null,
+"synonyms": [
+"ADNP-related intellectual disability, autism-related spectrum disorder",
+"Helsmoortel-Van Der Aa syndrome (HVDAS)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ADNP-related multiple congenital anomalies &#8211; intellectual disability &#8211; autism spectrum disorder",
+"orpha_code": null,
+"synonyms": [
+"ADNP Syndrome",
+"ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder",
+"HVDAS",
+"Helsmoortel-Van der Aa syndrome",
+"MRD28",
+"autosomal dominant intellectual disability 28",
+"autosomal dominant mental retardation 28",
+"intellectual disability, autosomal dominant 28",
+"mental retardation, autosomal dominant 28"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ADNP-related multiple congenital anomalies \u2013 intellectual disability \u2013 autism spectrum disorder",
+"orpha_code": null,
+"synonyms": [
+"ADNP Syndrome",
+"ADNP-related multiple congenital anomalies - intellectual disability - autism spectrum disorder",
+"HVDAS",
+"Helsmoortel-Van der Aa syndrome",
+"MRD28",
+"autosomal dominant intellectual disability 28",
+"autosomal dominant mental retardation 28",
+"intellectual disability, autosomal dominant 28",
+"mental retardation, autosomal dominant 28ADNP Syndrome",
+"mental retardation, autosomal dominant 28"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adrenal cortex carcinoma",
+"orpha_code": null,
+"synonyms": [
+"ACC",
+"Adenoid Cystic Carcinoma",
+"adenocarcinoma, adrenocortical, malignant",
+"adrenal cortex adenocarcinoma",
+"adrenal cortex cancer",
+"adrenal cortical adenocarcinoma",
+"adrenal cortical carcinoma",
+"adrenal cortical carcinoma (morphologic abnormality)",
+"adrenal cortical tumors",
+"adrenal cortical tumours",
+"adrenocortical cancer",
+"adrenocortical carcinoma",
+"adrenocortical carcinoma (disease)",
+"cancer of the adrenal cortex",
+"carcinoma of adrenal cortex",
+"carcinoma of the adrenal cortex",
+"carcinoma, adrenocortical, malignant",
+"cortical cell carcinoma",
+"malignant adrenocortical tumor",
+"malignant adrenocortical tumour",
+"malignant neoplasm of adrenal cortex",
+"malignant tumor of adrenal cortex",
+"malignant tumour of adrenal cortex"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adrenal gland cancer",
+"orpha_code": null,
+"synonyms": [
+"adrenal cancer",
+"adrenal neoplasm",
+"cancer of adrenal gland",
+"malignant adrenal gland neoplasm",
+"malignant adrenal gland tumor",
+"malignant adrenal gland tumour",
+"malignant adrenal neoplasm",
+"malignant adrenal tumor",
+"malignant adrenal tumour",
+"malignant neoplasm of adrenal gland",
+"malignant neoplasm of the adrenal gland",
+"malignant tumor of adrenal gland",
+"malignant tumor of the adrenal gland",
+"malignant tumour of adrenal gland",
+"malignant tumour of the adrenal gland",
+"tumor of the adrenal gland",
+"tumour of the adrenal gland"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adrenal gland pheochromocytoma",
+"orpha_code": null,
+"synonyms": [
+"Intraadrenal paraganglioma",
+"PCC",
+"adrenal gland Chromaffinoma",
+"adrenal gland chromaffin paraganglioma",
+"adrenal gland paraganglioma",
+"adrenal medullary paraganglioma",
+"adrenal medullary pheochromocytoma",
+"adrenal pheochromocytoma",
+"chromaffin paraganglioma of the adrenal gland",
+"pheochromocytoma",
+"pheochromocytoma (adrenal)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adrenal hypoplasia, cytomegalic type",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adrenocortical carcinoma, hereditary",
+"orpha_code": null,
+"synonyms": [
+"ADCC",
+"adrenocortical carcinoma, paediatric",
+"adrenocortical carcinoma, pediatric",
+"hereditary adrenal cortex carcinoma"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adrenocortical unresponsiveness to ACTH with postreceptor defect",
+"orpha_code": null,
+"synonyms": [
+"familial glucocorticoid deficiency due to defect distal to ACTH receptor"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adrenoleukodystrophy",
+"orpha_code": null,
+"synonyms": [
+"ABCD1 deficiency",
+"ALD",
+"Bronze-Schilder disease",
+"Siemerling-Creutzfeldt disease",
+"X-ALD",
+"X-Linked Adrenoleukodystrophy",
+"X-linked ALD",
+"adrenoleukodystrophy, X-linked",
+"adrenoleukodystrophy, X-linked recessive",
+"adrenomyeloneuropathy, adult",
+"adrenomyeloneuropathy, adult, X-linked recessive",
+"diffuse cerebral sclerosis of Schilder",
+"diffuse sclerosis",
+"encephalitis periaxialis concentrica",
+"encephalitis periaxialis, Schilder's",
+"sudanophilic cerebral sclerosis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adrenomyeloneuropathy",
+"orpha_code": null,
+"synonyms": [
+"AMN"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult acute respiratory distress syndrome",
+"orpha_code": null,
+"synonyms": [
+"ARDS",
+"adult ARDS",
+"adult RDS",
+"adult respiratory distress syndrome",
+"adult respiratory distress syndrome, ARDS",
+"respiratory distress syndrome, adult"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult central nervous system choriocarcinoma",
+"orpha_code": null,
+"synonyms": [
+"adult CNS choriocarcinoma",
+"adult choriocarcinoma of the central nervous system",
+"central nervous system choriocarcinoma",
+"choriocarcinoma of adult CNS",
+"choriocarcinoma of adult central nervous system",
+"choriocarcinoma of the adult CNS",
+"choriocarcinoma of the adult central nervous system",
+"choriocarcinoma of the central nervous system of adults"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult hepatocellular carcinoma",
+"orpha_code": null,
+"synonyms": [
+"adult HCC",
+"adult hepatoma",
+"adult primary carcinoma of liver cell",
+"adult primary carcinoma of the liver cell",
+"adult primary hepatocellular carcinoma",
+"adult primary hepatoma",
+"adult primary liver cell carcinoma",
+"hepatocellular cancer",
+"hepatocellular carcinoma of adults"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult intestinal botulism",
+"orpha_code": null,
+"synonyms": [
+"adult intestinal colonisation botulism",
+"adult intestinal colonization botulism",
+"adult intestinal toxaemia botulism",
+"adult intestinal toxemia botulism",
+"adult intestinal toxin-mediated botulism",
+"infant-like botulism",
+"intestinal botulism of adults"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult Krabbe disease",
+"orpha_code": null,
+"synonyms": [
+"Krabbe disease of adults"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult leptomeningeal melanoma",
+"orpha_code": null,
+"synonyms": [
+"adult meningeal melanoma",
+"melanoma of adult leptomeninges",
+"melanoma of the adult leptomeninges"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult neuronal ceroid lipofuscinosis",
+"orpha_code": null,
+"synonyms": [
+"ANCL",
+"CLN4 disease, adult autosomal dominant",
+"Kuf's disease",
+"Kufs disease",
+"adult NCL",
+"neuronal ceroid lipofuscinosis 4",
+"neuronal ceroid lipofuscinosis of adults",
+"Kufs syndrome",
+"Parry disease",
+"neuronal ceroid lipofuscinosis, adult type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult pineoblastoma",
+"orpha_code": null,
+"synonyms": [
+"pineoblastoma",
+"pineoblastoma of adults"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult polyglucosan body disease",
+"orpha_code": null,
+"synonyms": [
+"APBD",
+"APBN",
+"polyglucosan body disease, adult",
+"polyglucosan body disease, adult form",
+"polyglucosan body neuropathy, adult form"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult progressive spinal muscular atrophy, Aran Duchenne type",
+"orpha_code": null,
+"synonyms": [
+"Aran Duchenne spinal muscular atrophy",
+"adult SMA Aran Duchenne type",
+"adult progressive spinal muscular atrophy Aran Duchenne type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult pure red cell aplasia",
+"orpha_code": null,
+"synonyms": [
+"acquired PRCA",
+"acquired pure red cell aplasia",
+"adult pure red-cell aplasia",
+"idiopathic pure red cell aplasia",
+"pure red-cell aplasia of adults"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult Refsum disease",
+"orpha_code": null,
+"synonyms": [
+"DOC 11 (phytanic acid type)",
+"HMSN 4",
+"HMSN type IV",
+"HSMN IV",
+"RDPA",
+"Refsum Disease",
+"Refsum disease with increased pipecolic acidemia",
+"Refsum disease, adult, 1",
+"Refsum disease, classic",
+"Refsum's disease",
+"adult Refsum disease due to PHYH",
+"classic Refsum disease",
+"disorder of cornification 11 (phytanic acid type)",
+"hereditary motor and sensory neuropathy 4",
+"hereditary motor and sensory neuropathy type 4",
+"hereditary sensory and motor neuropathy type 4",
+"heredopathia atactica polyneuritiformis",
+"hypertrophic neuropathy of Refsum",
+"phytanic acid oxidase deficiency",
+"phytanic-CoA hydroxylase deficiency"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ADULT syndrome",
+"orpha_code": null,
+"synonyms": [
+"acro dermato ungual lacrimal tooth syndrome",
+"acro-dermato-ungual-lacrimal-Tooth syndrome",
+"acrodermatounguallacrimaltooth syndrome",
+"pigment anomaly-ectrodactyly-hypodontia syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult T-cell leukemia/lymphoma",
+"orpha_code": null,
+"synonyms": [
+"ATLL",
+"HTLV-1 associated adult T-cell lymphoma/leukemia",
+"HTLV-I associated adult T-cell leukemia/lymphoma",
+"T-cell leukaemia of adults",
+"T-cell leukemia of adults",
+"adult T cell lymphoma/leukemia",
+"adult T-cell leukaemia",
+"adult T-cell leukemia",
+"adult T-cell leukemia/lymphoma (HTLV-1 positive)",
+"adult T-cell lymphoma",
+"adult T-cell lymphoma/leukemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult type testicular granulosa cell tumor",
+"orpha_code": null,
+"synonyms": [
+"adult testicular granulosa cell tumor",
+"adult testicular granulosa cell tumour"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult-onset autosomal dominant demyelinating leukodystrophy",
+"orpha_code": null,
+"synonyms": [
+"ADLD",
+"Pelizaeus-Merzbacher disease, autosomal dominant or late-onset type",
+"Pelizaeus-Merzbacher disease, autosomal dominant or late-onset type, formerly",
+"adult-onset autosomal dominant leukodystrophy",
+"autosomal dominant adult-onset demyelinating leukodystrophy",
+"autosomal dominant leukodystrophy with autonomic disease",
+"autosomal-dominant or late-onset type Pelizaeus-Merzbacher disease",
+"leukodystrophy, adult-onset, autosomal dominant",
+"leukodystrophy, demyelinating, ADULT-onset, autosomal dominant",
+"multiple sclerosis-like disorder"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult-onset chronic progressive external ophthalmoplegia with mitochondrial myopathy",
+"orpha_code": null,
+"synonyms": [
+"adult-onset CPEO with mitochondrial myopathy"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult-onset citrullinemia type I",
+"orpha_code": null,
+"synonyms": [
+"adult-onset citrullinemia type 1",
+"late-onset citrullinemia type 1",
+"late-onset citrullinemia type I"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult-onset distal myopathy due to VCP mutation",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult-onset foveomacular vitelliform dystrophy",
+"orpha_code": null,
+"synonyms": [
+"AOFMD",
+"AVMD",
+"Gass disease",
+"VMD3",
+"adult-onset foveomacular dystrophy",
+"adult-onset foveomacular dystrophy with choroidal neovascularization",
+"adult-onset vitelliform macular dystrophy",
+"foveomacular dystrophy, adult-onset, with choroidal neovascularization",
+"foveomacular dystrophy, adult-onset",
+"AOFMD",
+"macular dystrophy, vitelliform, 3",
+"macular dystrophy, vitelliform, adult-onset",
+"macular dystrophy, vitelliform, type 3",
+"pseudo-Best disease",
+"pseudo-vitelliform macular dystrophy"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Adult-Onset Leukoencephalopathy with Axonal Spheroids and Pigmented Glia",
+"orpha_code": null,
+"synonyms": [
+"ALSP"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult-onset myasthenia gravis",
+"orpha_code": null,
+"synonyms": [
+"adult-onset acquired myasthenia",
+"adult-onset autoimmune myasthenia gravis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult-onset nemaline myopathy",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult-onset non-insulinoma persistent hyperinsulinemic hypoglycemia",
+"orpha_code": null,
+"synonyms": [
+"NI-PHH"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult-onset proximal spinal muscular atrophy, autosomal dominant",
+"orpha_code": null,
+"synonyms": [
+"Finkel disease",
+"Finkel late-adult type Sma",
+"SMAFK",
+"autosomal dominant adult-onset proximal SMA",
+"autosomal dominant adult-onset proximal spinal muscular atrophy",
+"autosomal dominant late-onset spinal muscular atrophy, Finkel type",
+"spinal muscular atrophy, late-onset, FINKEL type",
+"spinal muscular atrophy, proximal, adult, autosomal dominant"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult-onset Steinert myotonic dystrophy",
+"orpha_code": null,
+"synonyms": [
+"Adult-onset Steinert disease",
+"Adult-onset myotonic dystrophy type 1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "adult-onset Still disease",
+"orpha_code": null,
+"synonyms": [
+"AOSD",
+"Adult-Onset Still's Disease",
+"Still's disease adult onset",
+"Wissler-Fanconi syndrome",
+"adult Still's disease",
+"adult onset Still's disease"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Adult-Onset Still&#8217;s Disease",
+"orpha_code": null,
+"synonyms": [
+"adult Still's disease",
+"AOSD",
+"Wissler-Fanconi syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "advance sleep phase syndrome, familial, 4",
+"orpha_code": null,
+"synonyms": [
+"FASPS4"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "advanced sleep phase syndrome",
+"orpha_code": null,
+"synonyms": [
+"FASPS",
+"advanced sleep phase syndrome, familial",
+"familial advanced sleep phase syndrome",
+"familial advanced sleep-phase syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "advanced sleep phase syndrome 1",
+"orpha_code": null,
+"synonyms": [
+"FASPS1",
+"PER2 advanced sleep phase syndrome",
+"advanced sleep phase syndrome caused by mutation in PER2",
+"advanced sleep phase syndrome type 1",
+"advanced sleep phase syndrome, familial, 1",
+"advanced sleep phase syndrome, familial, type 1",
+"familial advanced sleep phase syndrome 1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "advanced sleep phase syndrome 2",
+"orpha_code": null,
+"synonyms": [
+"CSNK1D advanced sleep phase syndrome",
+"FASPS2",
+"advanced sleep phase syndrome caused by mutation in CSNK1D",
+"advanced sleep phase syndrome type 2",
+"advanced sleep phase syndrome, familial, 2",
+"advanced sleep phase syndrome, familial, type 2",
+"advanced sleep-phase syndrome, familial, 2",
+"familial advanced sleep phase syndrome 2"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "advanced sleep phase syndrome 3",
+"orpha_code": null,
+"synonyms": [
+"FASPS3",
+"PER3 advanced sleep phase syndrome",
+"advanced sleep phase syndrome caused by mutation in PER3",
+"advanced sleep phase syndrome type 3",
+"advanced sleep phase syndrome, familial, 3",
+"advanced sleep phase syndrome, familial, type 3",
+"familial advanced sleep phase syndrome 3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AEC Syndrome",
+"orpha_code": null,
+"synonyms": [
+"ankyloblepharon-ectodermal defects-cleft lip/palate",
+"ankyloblepharon-ectodermal dysplasia-cleft lip/palate syndrome",
+"Hay-Wells syndrome",
+"Rapp-Hodgkin syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AFib amyloidosis",
+"orpha_code": null,
+"synonyms": [
+"familial amyloid nephropathy due to fibrinogen A alpha-chain variant",
+"fibrinogen A alpha-chain amyloidosis",
+"hereditary amyloid nephropathy due to fibrinogen A alpha-chain variant",
+"hereditary renal amyloidosis due to fibrinogen A alpha-chain variant"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "African iron overload",
+"orpha_code": null,
+"synonyms": [
+"Bantu siderosis",
+"hereditary iron overload and African Americans",
+"iron overload in Africa",
+"African siderosis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "African tick-bite fever",
+"orpha_code": null,
+"synonyms": [
+"Rickettsia africae spotted fever",
+"South African tick-bite feverRickettsia africae spotted fever",
+"South African tick-bite fever"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Agammaglobulinemia",
+"orpha_code": null,
+"synonyms": [
+"hypogammaglobulinemia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agammaglobulinemia 10, autosomal dominant",
+"orpha_code": null,
+"synonyms": [
+"AGM10"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agammaglobulinemia 2, autosomal recessive",
+"orpha_code": null,
+"synonyms": [
+"AGM2",
+"IGLL1 autosomal agammaglobulinemia",
+"agammaglobulinemia, autosomal recessive, due to IGLL1 defect",
+"autosomal agammaglobulinemia caused by mutation in IGLL1",
+"lambda 5 deficiency"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agammaglobulinemia 3, autosomal recessive",
+"orpha_code": null,
+"synonyms": [
+"AGM3",
+"CD79A autosomal agammaglobulinemia",
+"agammaglobulinemia, autosomal recessive, due to Cd79A defect",
+"autosomal agammaglobulinemia caused by mutation in CD79A"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agammaglobulinemia 4, autosomal recessive",
+"orpha_code": null,
+"synonyms": [
+"AGM4",
+"B cell linker protein deficiency",
+"B-cell linker protein deficiency",
+"BLNK autosomal agammaglobulinemia",
+"BLNK deficiency",
+"agammaglobulinemia 4",
+"agammaglobulinemia, autosomal recessive, due to Blnk defect",
+"autosomal agammaglobulinemia caused by mutation in BLNK"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agammaglobulinemia 5, autosomal dominant",
+"orpha_code": null,
+"synonyms": [
+"AGM5",
+"LRRC8A autosomal agammaglobulinemia",
+"agammaglobulinemia 5",
+"agammaglobulinemia, autosomal dominant, due to Lrrc8A defect",
+"autosomal agammaglobulinemia caused by mutation in LRRC8A"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agammaglobulinemia 6, autosomal recessive",
+"orpha_code": null,
+"synonyms": [
+"AGM6",
+"CD79B autosomal agammaglobulinemia",
+"agammaglobulinemia, autosomal recessive, due to Cd79B defect",
+"autosomal agammaglobulinemia caused by mutation in CD79B"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agammaglobulinemia 7, autosomal recessive",
+"orpha_code": null,
+"synonyms": [
+"AGM7",
+"PIK3R1 autosomal agammaglobulinemia",
+"agammaglobulinemia, autosomal recessive, due to PIK3R1 defect",
+"autosomal agammaglobulinemia caused by mutation in PIK3R1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agammaglobulinemia 8, autosomal dominant",
+"orpha_code": null,
+"synonyms": [
+"AGM8",
+"TCF3 autosomal agammaglobulinemia",
+"agammaglobulinemia 8, autosomal dominant",
+"AGM8",
+"agammaglobulinemia, autosomal dominant, due to TCF3 defect",
+"autosomal agammaglobulinemia caused by mutation in TCF3"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agammaglobulinemia 9, autosomal recessive",
+"orpha_code": null,
+"synonyms": [
+"AGM9"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agammaglobulinemia, autosomal recessive, due to BOB1 deficiency",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "age related macular degeneration 1",
+"orpha_code": null,
+"synonyms": [
+"ARMD1",
+"age related macular degeneration type 1",
+"age related maculopathy 1",
+"macular Degeneration, age-related, type 1",
+"macular degeneration, age-related",
+"macular degeneration, age-related, 1",
+"macular degeneration, age-related, reduced risk of",
+"maculopathy, age-related, 1"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "age related macular degeneration 10",
+"orpha_code": null,
+"synonyms": [
+"ARMD10",
+"TLR4 age-related macular degeneration",
+"age related macular degeneration type 10",
+"age-related macular degeneration caused by mutation in TLR4",
+"macular Degeneration, age-related, type 10",
+"macular degeneration, age-related, 10"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "age related macular degeneration 11",
+"orpha_code": null,
+"synonyms": [
+"ARMD11",
+"CST3 age-related macular degeneration",
+"age related macular degeneration type 11",
+"age-related macular degeneration caused by mutation in CST3",
+"macular Degeneration, age-related, type 11",
+"macular degeneration, age-related, 11"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "age related macular degeneration 12",
+"orpha_code": null,
+"synonyms": [
+"ARMD12",
+"CX3CR1 age-related macular degeneration",
+"age related macular degeneration type 12",
+"age-related macular degeneration caused by mutation in CX3CR1",
+"macular Degeneration, age-related, type 12",
+"macular degeneration, age-related, 12"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "age related macular degeneration 14",
+"orpha_code": null,
+"synonyms": [
+"ARMD14",
+"age related macular degeneration type 14",
+"macular Degeneration, age-related, reduced risk of",
+"macular Degeneration, age-related, type 14",
+"macular degeneration, age-related, 14",
+"macular degeneration, age-related, 14, reduced risk of, digenic dominant"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "age related macular degeneration 2",
+"orpha_code": null,
+"synonyms": [
+"ARMD2",
+"age related macular degeneration type 2",
+"macular Degeneration, Senile",
+"macular Degeneration, age-related, type 2",
+"macular degeneration, age-related, 2",
+"maculopathy, age-related, 2"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "age related macular degeneration 4",
+"orpha_code": null,
+"synonyms": [
+"ARMD4",
+"CFH age-related macular degeneration",
+"age related macular degeneration type 4",
+"age-related macular degeneration caused by mutation in CFH",
+"macular Degeneration, age-related, type 4",
+"macular degeneration, age-related, 4"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "age related macular degeneration 6",
+"orpha_code": null,
+"synonyms": [
+"ARMD6",
+"RAX2 age-related macular degeneration",
+"age related macular degeneration type 6",
+"age-related macular degeneration caused by mutation in RAX2",
+"macular Degeneration, age-related, type 6",
+"macular degeneration, age-related, 6"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "age related macular degeneration 7",
+"orpha_code": null,
+"synonyms": [
+"ARMD7",
+"HTRA1 age-related macular degeneration",
+"age related macular degeneration type 7",
+"age-related macular degeneration caused by mutation in HTRA1",
+"macular Degeneration, age-related, neovascular type, susceptibility to",
+"macular Degeneration, age-related, type 7",
+"macular Degeneration, age-related, wet type, susceptibility to",
+"macular degeneration, age-related, 7",
+"macular degeneration, age-related, neovascular type"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "age related macular degeneration 8",
+"orpha_code": null,
+"synonyms": [
+"ARMD8",
+"ARMS2 age-related macular degeneration",
+"age related macular degeneration type 8",
+"age-related macular degeneration caused by mutation in ARMS2",
+"macular Degeneration, age-related, type 8",
+"macular degeneration, age-related, 8"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "age related macular degeneration 9",
+"orpha_code": null,
+"synonyms": [
+"ARMD9",
+"C3 age-related macular degeneration",
+"age related macular degeneration type 9",
+"age-related macular degeneration caused by mutation in C3",
+"macular Degeneration, age-related, type 9",
+"macular degeneration, age-related, 9"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agenesis and aplasia of uterine body",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Agenesis of Corpus Callosum",
+"orpha_code": null,
+"synonyms": [
+"ACC",
+"Corpus Callosum, Agenesis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agenesis of the corpus callosum with peripheral neuropathy",
+"orpha_code": null,
+"synonyms": [
+"ACCPN",
+"Andermann syndrome",
+"Charlevoix disease",
+"HMSN/ACC",
+"agenesis of corpus callosum with neuronopathy",
+"agenesis of corpus callosum with peripheral neuropathy",
+"agenesis of corpus callosum with polyneuropathy",
+"corpus callosum agenesis neuronopathy",
+"corpus callosum agenesis-neuronopathy syndrome",
+"corpus callosum, agenesis of, with neuronopathy",
+"hereditary motor and sensory neuropathy with agenesis of the corpus callosum",
+"peripheral neuropathy associated with agenesis of the corpus callosum",
+"polyneuropathy, sensorimotor, with or without agenesis of the corpus callosum"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agenesis of the superior vena cava",
+"orpha_code": null,
+"synonyms": [
+"absence of the SVC",
+"absence of the superior caval vein",
+"absence of the superior vena cava",
+"agenesis of the SVC",
+"agenesis of the superior caval vein"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "aggressive B-cell non-Hodgkin lymphoma",
+"orpha_code": null,
+"synonyms": [
+"aggressive B-cell NHL"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "aggressive NK-cell leukemia",
+"orpha_code": null,
+"synonyms": [
+"ANKCL",
+"ANKL",
+"NK cell leukaemia",
+"NK cell leukemia",
+"NK-cell LGL leukaemia",
+"NK-cell LGL leukemia",
+"NK-cell large granular lymphocyte leukaemia",
+"NK-cell large granular lymphocyte leukemia",
+"NK-cell leukaemia",
+"NK-cell leukemia",
+"aggressive NK cell leukaemia",
+"aggressive NK cell leukemia",
+"aggressive NK-cell leukaemia (morphologic abnormality)",
+"aggressive NK-cell leukemia (morphologic abnormality)",
+"aggressive NK-cell leukemia/lymphoma",
+"aggressive NK-cell lymphoma",
+"aggressive natural killer cell leukaemia",
+"aggressive natural killer cell leukemia",
+"large granular lymphocyte leukemia, NK-cell type",
+"leukaemia (disease) of natural killer cell",
+"leukemia (disease) of natural killer cell",
+"natural Killer cell leukaemia",
+"natural Killer cell leukemia",
+"natural killer cell leukaemia (disease)",
+"natural killer cell leukemia (disease)"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "aggressive systemic mastocytosis",
+"orpha_code": null,
+"synonyms": [
+"ASM",
+"aggressive systemic mastocytosis (morphologic abnormality)",
+"lymphadenopathic mastocytosis with eosinophilia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agnathia-otocephaly complex",
+"orpha_code": null,
+"synonyms": [
+"AGOTC",
+"Dysgnathia Complex agnathia-holoprosencephaly",
+"agnathia-holoprosencephaly",
+"agnathia-holoprosencephaly-situs inversus syndrome",
+"holoprosencephaly-agnathia",
+"otocephaly"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "agranulocytosis",
+"orpha_code": null,
+"synonyms": [
+"Granulocytopenic disorder",
+"Granulopenia",
+"granulocytopenia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Agranulocytosis, Acquired",
+"orpha_code": null,
+"synonyms": [
+"Agranulocytic Angina",
+"Granulocytopenia, Primary",
+"Neutropenia, Malignant"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AH amyloidosis",
+"orpha_code": null,
+"synonyms": [
+"heavy chain amyloidosis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AHDC1-related intellectual disability &#8211; obstructive sleep apnea &#8211; mild dysmorphism syndrome",
+"orpha_code": null,
+"synonyms": [
+"AHDC1-related intellectual disability - obstructive sleep apnea - mild dysmorphism syndrome",
+"MRD25",
+"Xia-Gibbs syndrome",
+"autosomal dominant intellectual disability 25",
+"autosomal dominant mental retardation 25",
+"intellectual disability, autosomal dominant 25",
+"mental retardation, autosomal dominant 25"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AHDC1-related intellectual disability \u2013 obstructive sleep apnea \u2013 mild dysmorphism syndrome",
+"orpha_code": null,
+"synonyms": [
+"AHDC1-related intellectual disability - obstructive sleep apnea - mild dysmorphism syndrome",
+"MRD25",
+"Xia-Gibbs syndrome",
+"autosomal dominant intellectual disability 25",
+"autosomal dominant mental retardation 25",
+"intellectual disability, autosomal dominant 25",
+"mental retardation, autosomal dominant 25AHDC1-related intellectual disability - obstructive sleep apnea - mild dysmorphism syndrome",
+"mental retardation, autosomal dominant 25"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AICA-ribosiduria",
+"orpha_code": null,
+"synonyms": [
+"5-amino-4-imidazole carboxamide ribosiduria",
+"AICA-ribosiduria due to ATIC deficiency",
+"AICAR transformylase/IMP cyclohydrolase deficiency",
+"ATIC deficiency",
+"Aica-Ribosuria due to Atic deficiency"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aicardi syndrome",
+"orpha_code": null,
+"synonyms": [
+"AIC",
+"Aicardi syndrome, X-linked dominant",
+"Aicardi\u2019s syndrome",
+"agenesis of corpus callosum with chorioretinal abnormality",
+"corpus callosum agenesis of with chorioretinal abnormality",
+"corpus callosum, agenesis of, with chorioretinal abnormality",
+"agenesis of corpus callosum with chorioretinitis abnormality",
+"agenesis of corpus callosum with infantile spasms and ocular anomalies",
+"callosal agenesis and ocular abnormalities",
+"chorioretinal anomalies with ACC",
+"corpus callosum, agenesis of chorioretinal abnormality"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aicardi-Goutieres syndrome",
+"orpha_code": null,
+"synonyms": [
+"AGS",
+"Aicardi Goutieres syndrome",
+"Aicardi-Gouti\u00e8res Syndrome",
+"Cree encephalitis",
+"encephalopathy with basal ganglia calcification",
+"encephalopathy with intracranial calcification and chronic lymphocytosis of cerebrospinal fluid",
+"encephalopathy, familial infantile, with calcification of basal ganglia and chronic cerebrospinal fluid lymphocytosis",
+"pseudotoxoplasmosis syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aicardi-Goutieres syndrome 1",
+"orpha_code": null,
+"synonyms": [
+"AGS1",
+"Ags",
+"Aicardi-Goutieres syndrome 1, autosomal dominant",
+"Aicardi-Goutieres syndrome 1, dominant and recessive",
+"Aicardi-Goutieres syndrome caused by mutation in TREX1",
+"Aicardi-Goutieres syndrome type 1",
+"Cree encephalitis",
+"Pseudotoxoplasmosis syndrome",
+"TREX1 Aicardi-Goutieres syndrome",
+"encephalopathy, familial infantile, with intracranial calcification and chronic cerebrospinal fluid lymphocytosis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aicardi-Goutieres syndrome 2",
+"orpha_code": null,
+"synonyms": [
+"AGS2",
+"Aicardi-Goutieres syndrome caused by mutation in RNASEH2B",
+"Aicardi-Goutieres syndrome type 2",
+"RNASEH2B Aicardi-Goutieres syndrome",
+"RNASEH2B-related Aicardi-Goutieres syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aicardi-Goutieres syndrome 3",
+"orpha_code": null,
+"synonyms": [
+"AGS3",
+"Aicardi-Goutieres syndrome caused by mutation in RNASEH2C",
+"Aicardi-Goutieres syndrome type 3",
+"RNASEH2C -related Aicardi-Goutieres syndrome",
+"RNASEH2C Aicardi-Goutieres syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aicardi-Goutieres syndrome 4",
+"orpha_code": null,
+"synonyms": [
+"AGS4",
+"Aicardi-Goutieres syndrome caused by mutation in RNASEH2A",
+"Aicardi-Goutieres syndrome type 4",
+"RNASEH2A Aicardi-Goutieres syndrome",
+"RNASEH2A-related Aicardi-Goutieres syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aicardi-Goutieres syndrome 5",
+"orpha_code": null,
+"synonyms": [
+"AGS5",
+"Aicardi-Goutieres syndrome caused by mutation in SAMHD1",
+"Aicardi-Goutieres syndrome type 5",
+"SAMHD1 Aicardi-Goutieres syndrome",
+"SAMHD1-related Aicardi-Goutieres syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aicardi-Goutieres syndrome 6",
+"orpha_code": null,
+"synonyms": [
+"ADAR Aicardi-Goutieres syndrome",
+"AGS6",
+"Aicardi-Goutieres syndrome caused by mutation in ADAR",
+"Aicardi-Goutieres syndrome type 6"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aicardi-Goutieres syndrome 7",
+"orpha_code": null,
+"synonyms": [
+"AGS7",
+"Aicardi-Goutieres syndrome caused by mutation in IFIH1",
+"Aicardi-Goutieres syndrome type 7",
+"IFIH1 Aicardi-Goutieres syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aicardi-Goutieres syndrome 8",
+"orpha_code": null,
+"synonyms": [
+"AGS8"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aicardi-Goutieres syndrome 9",
+"orpha_code": null,
+"synonyms": [
+"AGS9"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aicardi-Gouti\u00e8res Syndrome",
+"orpha_code": null,
+"synonyms": [
+"AGS"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AIDS dementia complex",
+"orpha_code": null,
+"synonyms": [
+"ADC",
+"ADC - Acquired immune deficiency syndrome dementia complex",
+"AIDS - Acquired immune deficiency syndrome dementia complex",
+"AIDS Dementia",
+"AIDS Encephalopathies",
+"AIDS Encephalopathy",
+"AIDS RELAT DEMENTIA COMPLEX",
+"AIDS related Dementia Complex",
+"AIDS related cognitive impairment",
+"AIDS with dementia (disorder)",
+"AIDS-related Dementia Complex",
+"Acquired immune deficiency syndrome dementia complex",
+"Acquired immune deficiency syndrome-related dementia",
+"Acquired-Immune Deficiency Syndrome Dementia Complex",
+"Complex, AIDS Dementia",
+"Complex, AIDS-related Dementia",
+"DEMENTIA COMPLEX ACQUIRED IMMUNE DEFIC SYNDROME",
+"DEMENTIA COMPLEX AIDS RELAT",
+"Dementia Complex, AIDS",
+"Dementia Complex, AIDS related",
+"Dementia Complex, AIDS-related",
+"Dementia Complex, Acquired Immune Deficiency Syndrome",
+"Dementia associated with AIDS",
+"Dementia associated with acquired immunodeficiency syndrome",
+"Dementia, HIV",
+"Dementias, HIV",
+"Encephalopathies, AIDS",
+"Encephalopathies, HIV",
+"Encephalopathy, AIDS",
+"Encephalopathy, HIV",
+"HIV 1 Associated Cognitive Motor Complex",
+"HIV 1 Cognitive and Motor Complex",
+"HIV ASSOC COGNITIVE MOTOR COMPLEX",
+"HIV Associated Cognitive Motor Complex",
+"HIV Dementia",
+"HIV Dementias",
+"HIV Encephalopathies",
+"HIV Encephalopathy",
+"HIV associated cognitive and motor complex",
+"HIV encephalitis",
+"HIV-1 Cognitive and Motor Complex",
+"HIV-1-Associated Cognitive Motor Complex",
+"HIV-Associated Cognitive Motor Complex",
+"HIV-associated dementia"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AIDS Dysmorphic Syndrome",
+"orpha_code": null,
+"synonyms": [
+"Dysmorphic Acquired Immune Deficiency Syndrome",
+"Dysmorphic AIDS",
+"Fetal Acquired Immune Deficiency Syndrome (AIDS)",
+"Fetal AIDS Infection",
+"Fetal Effects of AIDS",
+"HIV Embryopathy",
+"Perinatal AIDS"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AKT2-related familial partial lipodystrophy",
+"orpha_code": null,
+"synonyms": [
+"AKT2-related FPLD",
+"familial partial lipodystrophy due to AKT2 mutations"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "AL amyloidosis",
+"orpha_code": null,
+"synonyms": [
+"Light chain amyloidosis",
+"Light-chain amyloidosis",
+"amyloidosis AL",
+"amyloidosis primary systemic",
+"primary AL amyloidosis",
+"primary amyloidosis",
+"primary systemic AL amyloidosis",
+"primary systemic amyloidosis",
+"systemic AL amyloidsis"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Al Kaissi syndrome",
+"orpha_code": null,
+"synonyms": [
+"ALKAS",
+"Growth retardation, spine malformation, dysmorphic facies, and developmental delay"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Al-Gazali syndrome",
+"orpha_code": null,
+"synonyms": [
+"Al Gazali Al Talabani syndrome",
+"Al Gazali syndrome",
+"eye defects arachnodactyly cardiopathy"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Al-Raqad syndrome",
+"orpha_code": null,
+"synonyms": [
+"ARS"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "alacrima, achalasia, and intellectual disability syndrome",
+"orpha_code": null,
+"synonyms": [
+"AAMR",
+"GMPPA-CDG",
+"alacrima, achalasia, and mental retardation syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "alacrima, congenital, autosomal dominant",
+"orpha_code": null,
+"synonyms": [
+"alacrima, congenital",
+"alacrimia congenita",
+"alacrimia congenita, autosomal dominant"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "alacrima, congenital, autosomal recessive",
+"orpha_code": null,
+"synonyms": [],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "ALAD Porphyria",
+"orpha_code": null,
+"synonyms": [
+"ADP",
+"ALAD deficiency",
+"ALA-dehydratase deficient porphyria",
+"delta-aminolevulinate dehydratase deficiency",
+"Doss porphyria",
+"porphyria of Doss"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Alagille syndrome",
+"orpha_code": null,
+"synonyms": [
+"Alagille-Watson syndrome",
+"Arteriohepatic dysplasia",
+"Cardiovertebral syndrome",
+"Hepatofacioneurocardiovertebral syndrome",
+"Watson Alagille syndrome",
+"Watson-Miller syndrome",
+"hepatic ductular hypoplasia",
+"paucity of interlobular bile ducts",
+"syndromic bile duct paucity",
+"arteriohepatic dysplasia",
+"cholestasis with peripheral pulmonary stenosis",
+"ALGS"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Alagille syndrome due to 20p12 microdeletion",
+"orpha_code": null,
+"synonyms": [
+"Alagille syndrome due to del(20)(p12)",
+"Alagille syndrome due to monosomy 20p12",
+"Alagille-Watson syndrome due to monosomy 20p12",
+"Arteriohepatic dysplasia due to monosomy 20p12",
+"syndromic bile duct paucity due to monosomy 20p12"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Alagille syndrome due to a JAG1 point mutation",
+"orpha_code": null,
+"synonyms": [
+"ALGS1",
+"Alagille syndrome 1",
+"Alagille syndrome type 1",
+"Alagille-Watson syndrome",
+"Alagille-Watson syndrome due to a JAG1 point mutation",
+"arteriohepatic dysplasia",
+"arteriohepatic dysplasia due to a JAG1 point mutation",
+"cholestasis with peripheral pulmonary stenosis",
+"hepatic ductular hypoplasia, syndromatic",
+"syndromic bile duct paucity due to a JAG1 point mutation"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Alagille syndrome due to a NOTCH2 point mutation",
+"orpha_code": null,
+"synonyms": [
+"ALGS2",
+"Alagille syndrome 2",
+"Alagille syndrome type 2",
+"Alagille-Watson syndrome due to a NOTCH2 point mutation",
+"Arteriohepatic dysplasia due to a NOTCH2 point mutation",
+"syndromic bile duct paucity due to a NOTCH2 point mutation"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Aland island eye disease",
+"orpha_code": null,
+"synonyms": [
+"AIED",
+"FORSIUS-Eriksson type ocular albinism",
+"Forsius Eriksson type ocular albinism",
+"Forsius-Eriksson syndrome",
+"\u00c5land Islands eye disease"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "Alanyl-Transfer RNA (tRNA) Synthetase 2 (AARS2)-Related Disorder (AARS2-RD)",
+"orpha_code": null,
+"synonyms": [
+"AARS2-RD",
+"novel (ovario) leukodystrophy related to AARS2 gene variants",
+"hereditary diffuse leukoencephalopathy with spheroids (HDLS), except some CSF1R-RD families labeled initially as CSF1R-RD, and Swedish HDLS",
+"AARS2 infantile onset cardiomyopathy"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "alar cartilages hypoplasia-coloboma-telecanthus syndrome",
+"orpha_code": null,
+"synonyms": [
+"alar-nasal cartilages, coloboma of, with telecanthus",
+"coloboma of alar-nasal cartilages with telecanthus",
+"frontonasal dysplasia with alar clefts"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "albinism-hearing loss syndrome",
+"orpha_code": null,
+"synonyms": [
+"ADFN",
+"ALDS",
+"Woolf syndrome",
+"Woolf's syndrome",
+"Ziprkowski\u2013Margolis syndrome",
+"albinism deafness syndrome",
+"albinism-deafness syndrome"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+},
+{
+"canonical_name": "alcoholic cardiomyopathy",
+"orpha_code": null,
+"synonyms": [
+"alcohol-induced heart muscle disease",
+"dilated cardiomyopathy secondary to alcohol"
+],
+"category": "",
+"is_featured": false,
+"source": "csv"
+}
+]
+}

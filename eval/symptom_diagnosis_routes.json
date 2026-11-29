@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "SDR01",
+      "query": "What is Wilson disease?",
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "Wilson disease"
+    },
+    {
+      "id": "SDR02",
+      "query": "What are the symptoms of Wilson disease?",
+      "expected_route": "needs_symptom_explanation",
+      "expected_disease": "Wilson disease"
+    },
+    {
+      "id": "SDR03",
+      "query": "How is Wilson disease diagnosed?",
+      "expected_route": "needs_diagnosis_explanation",
+      "expected_disease": "Wilson disease"
+    },
+    {
+      "id": "SDR04",
+      "query": "Tell me about Wilson disease",
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "Wilson disease"
+    },
+    {
+      "id": "SDR05",
+      "query": "What are ceruloplasmin levels in Wilson disease diagnosis?",
+      "expected_route": "needs_diagnosis_explanation",
+      "expected_disease": "Wilson disease"
+    }
+  ]
+}

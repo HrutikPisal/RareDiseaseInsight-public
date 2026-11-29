@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "description": "Infrastructure and component checks for prototype v1 — separates testable from not-yet-implemented",
+  "checks": [
+    {
+      "id": "redis_ping",
+      "component": "redis",
+      "test_method": "redis_store_ping",
+      "expected_status": "pass",
+      "description": "Redis connection via RedisStore.ping()"
+    },
+    {
+      "id": "redis_watchlist",
+      "component": "redis",
+      "test_method": "redis_watchlist_roundtrip",
+      "expected_status": "pass",
+      "description": "Add email to watchlist and read back"
+    },
+    {
+      "id": "redis_html_cache",
+      "component": "redis",
+      "test_method": "redis_html_cache_roundtrip",
+      "expected_status": "pass",
+      "description": "HTML cache set/get round-trip (not on query path in v1)"
+    },
+    {
+      "id": "redis_digest_store",
+      "component": "redis",
+      "test_method": "redis_digest_roundtrip",
+      "expected_status": "pass",
+      "description": "Digest store/get round-trip"
+    },
+    {
+      "id": "celery_queue_depth",
+      "component": "celery",
+      "test_method": "redis_queue_depth",
+      "expected_status": "pass",
+      "description": "Celery queue depth readable from Redis (int >= 0)"
+    },
+    {
+      "id": "celery_ingest_task",
+      "component": "celery",
+      "test_method": "celery_ingest_task",
+      "expected_status": "skip_unless_workers",
+      "description": "Celery worker ping task — requires --with-workers and running worker"
+    },
+    {
+      "id": "api_status",
+      "component": "api",
+      "test_method": "api_status_fields",
+      "expected_status": "pass",
+      "description": "Status fields: chroma, qdrant, seed count (direct import or TestClient)"
+    },
+    {
+      "id": "api_seed_diseases",
+      "component": "api",
+      "test_method": "api_seed_diseases_count",
+      "expected_status": "pass",
+      "expected_count": 25,
+      "description": "Seed disease list returns 25 entries"
+    },
+    {
+      "id": "api_trials_fabry",
+      "component": "api",
+      "test_method": "api_trials_fabry",
+      "expected_status": "pass",
+      "disease": "Fabry disease",
+      "min_trials": 1,
+      "description": "GET /trials/Fabry disease returns trials from local corpus"
+    },
+    {
+      "id": "api_trials_unknown",
+      "component": "api",
+      "test_method": "api_trials_unknown",
+      "expected_status": "pass",
+      "disease": "xyzzynonexistent disease",
+      "description": "Unknown disease returns graceful empty response"
+    },
+    {
+      "id": "postgres_structured_trials",
+      "component": "postgresql",
+      "test_method": "postgres_trials_fabry",
+      "expected_status": "pass",
+      "disease": "Fabry disease",
+      "min_trials": 1,
+      "description": "PostgreSQL clinical_trials table has Fabry trials"
+    },
+    {
+      "id": "postgres_seed_count",
+      "component": "postgresql",
+      "test_method": "postgres_seed_count",
+      "expected_status": "pass",
+      "expected_count": 25,
+      "description": "PostgreSQL seed_diseases table has 25 rows"
+    },
+    {
+      "id": "raw_html_archive",
+      "component": "html_archive",
+      "test_method": "html_archive_service",
+      "expected_status": "pass",
+      "description": "HTML archive directory or postgres html_fetches records exist"
+    },
+    {
+      "id": "scraper_agent",
+      "component": "scraper_agent",
+      "test_method": "scraper_agent_seed",
+      "expected_status": "pass",
+      "disease": "Fabry disease",
+      "min_chunks": 1,
+      "description": "ScraperAgent returns chunks for seed disease (live or corpus fallback)"
+    },
+    {
+      "id": "monitor_agent",
+      "component": "monitor_agent",
+      "test_method": "monitor_agent_deprecated",
+      "expected_status": "deprecated_noop_v1",
+      "description": "MonitorAgent deprecated; digest via Celery scheduler"
+    },
+    {
+      "id": "research_agent",
+      "component": "research_agent",
+      "test_method": "research_agent_seed",
+      "expected_status": "pass",
+      "disease": "Fabry disease",
+      "min_docs": 1,
+      "description": "ResearchAgent returns Qdrant/live/connector docs for seed disease"
+    },
+    {
+      "id": "langfuse_configured",
+      "component": "observability",
+      "test_method": "langfuse_configured",
+      "expected_status": "skip_unless_configured",
+      "description": "Langfuse keys present and observability module loads"
+    },
+    {
+      "id": "postgres_graph_nodes",
+      "component": "postgresql",
+      "test_method": "postgres_graph_node_count",
+      "expected_status": "pass",
+      "min_nodes": 25,
+      "description": "Postgres entity_nodes table populated (run build_disease_graph)"
+    }
+  ]
+}

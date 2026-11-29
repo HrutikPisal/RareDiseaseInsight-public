@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "description": "Clinical trial eligibility fit eval — rule-based assertions on ClinicalAgent v2",
+  "cases": [
+    {
+      "id": "dmd_pediatric",
+      "disease": "Duchenne muscular dystrophy",
+      "query": "clinical trials for my 8 year old son with DMD",
+      "patient_context": {
+        "age": 8,
+        "sex": "male",
+        "symptoms": ["muscle weakness"],
+        "concerns": ["pediatric"]
+      },
+      "assertions": {
+        "min_trials": 1,
+        "require_fit_fields": true,
+        "expect_blocker_keywords": []
+      }
+    },
+    {
+      "id": "fabry_adult",
+      "disease": "Fabry disease",
+      "query": "trials for Fabry disease age 35 male",
+      "patient_context": {
+        "age": 35,
+        "sex": "male",
+        "symptoms": ["neuropathic pain"]
+      },
+      "assertions": {
+        "min_trials": 1,
+        "require_fit_fields": true
+      }
+    },
+    {
+      "id": "wilson_liver",
+      "disease": "Wilson disease",
+      "query": "recruiting trials Wilson disease liver",
+      "patient_context": {
+        "age": 28,
+        "symptoms": ["liver", "tremors"]
+      },
+      "assertions": {
+        "min_trials": 0,
+        "require_fit_fields": true
+      }
+    },
+    {
+      "id": "gaucher_enzyme",
+      "disease": "Gaucher disease",
+      "query": "trials for Gaucher on enzyme replacement",
+      "patient_context": {
+        "age": 42,
+        "current_treatment": ["enzyme replacement"]
+      },
+      "assertions": {
+        "min_trials": 1,
+        "require_fit_fields": true
+      }
+    },
+    {
+      "id": "huntington_adult",
+      "disease": "Huntington disease",
+      "query": "active trials Huntington 50 year old",
+      "patient_context": {
+        "age": 50,
+        "symptoms": ["chorea"]
+      },
+      "assertions": {
+        "min_trials": 1,
+        "require_fit_fields": true
+      }
+    },
+    {
+      "id": "cf_pediatric",
+      "disease": "Cystic fibrosis",
+      "query": "trials cystic fibrosis child 12",
+      "patient_context": {
+        "age": 12,
+        "concerns": ["pediatric"]
+      },
+      "assertions": {
+        "min_trials": 1,
+        "require_fit_fields": true
+      }
+    },
+    {
+      "id": "als_trial_route",
+      "disease": "Amyotrophic lateral sclerosis",
+      "query": "recruiting ALS trials for me",
+      "patient_context": {
+        "age": 55,
+        "symptoms": ["weakness", "dysarthria"]
+      },
+      "assertions": {
+        "min_trials": 1,
+        "require_fit_fields": true
+      }
+    },
+    {
+      "id": "pompe_infant",
+      "disease": "Pompe disease",
+      "query": "Pompe disease trial infant",
+      "patient_context": {
+        "age": 2,
+        "concerns": ["pediatric"]
+      },
+      "assertions": {
+        "min_trials": 0,
+        "require_fit_fields": true
+      }
+    },
+    {
+      "id": "hemophilia_a",
+      "disease": "Hemophilia A",
+      "query": "gene therapy trials hemophilia A",
+      "patient_context": {
+        "age": 22,
+        "sex": "male"
+      },
+      "assertions": {
+        "min_trials": 1,
+        "require_fit_fields": true
+      }
+    },
+    {
+      "id": "marfan_adult",
+      "disease": "Marfan syndrome",
+      "query": "clinical trials Marfan syndrome adult",
+      "patient_context": {
+        "age": 30
+      },
+      "assertions": {
+        "min_trials": 0,
+        "require_fit_fields": true
+      }
+    },
+    {
+      "id": "npc_pediatric",
+      "disease": "Niemann-Pick disease type C",
+      "query": "NPC trials for teenager",
+      "patient_context": {
+        "age": 16,
+        "symptoms": ["ataxia"]
+      },
+      "assertions": {
+        "min_trials": 1,
+        "require_fit_fields": true
+      }
+    },
+    {
+      "id": "no_patient_context",
+      "disease": "Fabry disease",
+      "query": "recruiting clinical trials for Fabry disease",
+      "patient_context": {},
+      "assertions": {
+        "min_trials": 1,
+        "require_fit_fields": true
+      }
+    }
+  ]
+}

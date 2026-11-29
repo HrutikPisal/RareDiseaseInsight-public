@@ -1,0 +1,65 @@
+[
+  {
+    "id": "orphanet_cat_01",
+    "query": "What are symptoms of 12q14 microdeletion syndrome?",
+    "expected_route": "needs_symptom_explanation",
+    "expected_disease": "12q14 microdeletion syndrome",
+    "assertions": { "must_resolve_catalog": true, "must_be_non_featured": true, "min_total_sources": 0 }
+  },
+  {
+    "id": "orphanet_cat_02",
+    "query": "Recent treatment research for 12q14 microdeletion syndrome",
+    "expected_route": "needs_literature_retrieval",
+    "expected_disease": "12q14 microdeletion syndrome",
+    "assertions": { "must_resolve_catalog": true, "must_be_non_featured": true, "min_total_sources": 0 }
+  },
+  {
+    "id": "orphanet_cat_03",
+    "query": "Recruiting clinical trials for 12q14 microdeletion syndrome",
+    "expected_route": "needs_trial_match_v2",
+    "expected_disease": "12q14 microdeletion syndrome",
+    "assertions": { "must_resolve_catalog": true, "must_be_non_featured": true, "min_total_sources": 0 }
+  },
+  {
+    "id": "orphanet_cat_04",
+    "query": "12p12.1 microdeletion syndrome symptoms",
+    "expected_route": "needs_symptom_explanation",
+    "expected_disease": "12p12.1 microdeletion syndrome",
+    "assertions": { "must_resolve_catalog": true, "must_be_non_featured": true, "min_total_sources": 0 }
+  },
+  {
+    "id": "orphanet_cat_05",
+    "query": "Treatment options for 12p12.1 microdeletion syndrome",
+    "expected_route": "needs_literature_retrieval",
+    "expected_disease": "12p12.1 microdeletion syndrome",
+    "assertions": { "must_resolve_catalog": true, "must_be_non_featured": true, "min_total_sources": 0 }
+  },
+  {
+    "id": "orphanet_cat_06",
+    "query": "Clinical trials 12p12.1 microdeletion syndrome",
+    "expected_route": "needs_trial_match_v2",
+    "expected_disease": "12p12.1 microdeletion syndrome",
+    "assertions": { "must_resolve_catalog": true, "must_be_non_featured": true, "min_total_sources": 0 }
+  },
+  {
+    "id": "orphanet_cat_07",
+    "query": "What is 13q12.3 microdeletion syndrome?",
+    "expected_route": "cached_disease_answer",
+    "expected_disease": "13q12.3 microdeletion syndrome",
+    "assertions": { "must_resolve_catalog": true, "must_be_non_featured": true, "min_total_sources": 0 }
+  },
+  {
+    "id": "orphanet_cat_08",
+    "query": "Literature on 13q12.3 microdeletion syndrome genetics",
+    "expected_route": "needs_literature_retrieval",
+    "expected_disease": "13q12.3 microdeletion syndrome",
+    "assertions": { "must_resolve_catalog": true, "must_be_non_featured": true, "min_total_sources": 0 }
+  },
+  {
+    "id": "orphanet_cat_09",
+    "query": "Trials for 13q12.3 microdeletion syndrome",
+    "expected_route": "needs_trial_match_v2",
+    "expected_disease": "13q12.3 microdeletion syndrome",
+    "assertions": { "must_resolve_catalog": true, "must_be_non_featured": true, "min_total_sources": 0 }
+  }
+]

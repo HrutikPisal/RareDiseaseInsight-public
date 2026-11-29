@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "description": "Curated seed list for Qdrant corpus backfill. CSV is reference only — this file drives ingestion.",
+  "diseases": [
+    {
+      "canonical_name": "Fabry disease",
+      "orpha_code": "ORPHA:324",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["Anderson-Fabry disease", "alpha-galactosidase A deficiency"]
+    },
+    {
+      "canonical_name": "Gaucher disease",
+      "orpha_code": "ORPHA:355",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["GD", "glucocerebrosidase deficiency"]
+    },
+    {
+      "canonical_name": "Wilson disease",
+      "orpha_code": "ORPHA:905",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "high",
+      "has_fda_orphan": false,
+      "has_active_trials": true,
+      "synonyms": ["hepatolenticular degeneration", "WD"]
+    },
+    {
+      "canonical_name": "Pompe disease",
+      "orpha_code": "ORPHA:365",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["GSD type II", "glycogen storage disease type 2"]
+    },
+    {
+      "canonical_name": "Niemann-Pick disease type C",
+      "orpha_code": "ORPHA:646",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["NPC", "Niemann-Pick type C"]
+    },
+    {
+      "canonical_name": "Farber lipogranulomatosis",
+      "orpha_code": "ORPHA:369",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "sparse",
+      "has_fda_orphan": false,
+      "has_active_trials": false,
+      "synonyms": ["Farber disease", "ceramidase deficiency"]
+    },
+    {
+      "canonical_name": "Wolman disease",
+      "orpha_code": "ORPHA:752",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "sparse",
+      "has_fda_orphan": false,
+      "has_active_trials": false,
+      "synonyms": ["LIPA deficiency", "lysosomal acid lipase deficiency"]
+    },
+    {
+      "canonical_name": "Huntington disease",
+      "orpha_code": "ORPHA:399",
+      "category": "neurological",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["Huntington's disease", "HD"]
+    },
+    {
+      "canonical_name": "amyotrophic lateral sclerosis",
+      "orpha_code": "ORPHA:803",
+      "category": "neurological",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["ALS", "Lou Gehrig disease"]
+    },
+    {
+      "canonical_name": "spinal muscular atrophy",
+      "orpha_code": "ORPHA:70",
+      "category": "neurological",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["SMA", "5q spinal muscular atrophy"]
+    },
+    {
+      "canonical_name": "Friedreich ataxia",
+      "orpha_code": "ORPHA:95",
+      "category": "neurological",
+      "expected_data_richness": "medium",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["FRDA", "FA"]
+    },
+    {
+      "canonical_name": "Rett syndrome",
+      "orpha_code": "ORPHA:778",
+      "category": "neurological",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["RTT"]
+    },
+    {
+      "canonical_name": "medullary thyroid carcinoma",
+      "orpha_code": "ORPHA:1332",
+      "category": "oncological",
+      "expected_data_richness": "medium",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["MTC"]
+    },
+    {
+      "canonical_name": "gastrointestinal stromal tumor",
+      "orpha_code": "ORPHA:44890",
+      "category": "oncological",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["GIST"]
+    },
+    {
+      "canonical_name": "pemphigus vulgaris",
+      "orpha_code": "ORPHA:88644",
+      "category": "autoimmune",
+      "expected_data_richness": "medium",
+      "has_fda_orphan": false,
+      "has_active_trials": true,
+      "synonyms": ["PV"]
+    },
+    {
+      "canonical_name": "myasthenia gravis",
+      "orpha_code": "ORPHA:589",
+      "category": "autoimmune",
+      "expected_data_richness": "high",
+      "has_fda_orphan": false,
+      "has_active_trials": true,
+      "synonyms": ["MG", "autoimmune myasthenia gravis"]
+    },
+    {
+      "canonical_name": "cystic fibrosis",
+      "orpha_code": "ORPHA:586",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["CF", "mucoviscidosis"]
+    },
+    {
+      "canonical_name": "Duchenne muscular dystrophy",
+      "orpha_code": "ORPHA:988",
+      "category": "neurological",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["DMD", "Duchenne syndrome"]
+    },
+    {
+      "canonical_name": "hemophilia A",
+      "orpha_code": "ORPHA:98878",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["factor VIII deficiency"]
+    },
+    {
+      "canonical_name": "sickle cell disease",
+      "orpha_code": "ORPHA:232",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["SCD", "sickle cell anemia"]
+    },
+    {
+      "canonical_name": "Marfan syndrome",
+      "orpha_code": "ORPHA:558",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "medium",
+      "has_fda_orphan": false,
+      "has_active_trials": true,
+      "synonyms": ["MFS"]
+    },
+    {
+      "canonical_name": "Ehlers-Danlos syndrome",
+      "orpha_code": "ORPHA:98249",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "medium",
+      "has_fda_orphan": false,
+      "has_active_trials": true,
+      "synonyms": ["EDS"]
+    },
+    {
+      "canonical_name": "primary pulmonary hypertension",
+      "orpha_code": "ORPHA:182090",
+      "category": "genetic_metabolic",
+      "expected_data_richness": "high",
+      "has_fda_orphan": true,
+      "has_active_trials": true,
+      "synonyms": ["pulmonary arterial hypertension", "PAH"]
+    },
+    {
+      "canonical_name": "Gorlin syndrome",
+      "orpha_code": "ORPHA:377",
+      "category": "oncological",
+      "expected_data_richness": "medium",
+      "has_fda_orphan": false,
+      "has_active_trials": false,
+      "synonyms": ["nevoid basal cell carcinoma syndrome", "NBCCS"]
+    },
+    {
+      "canonical_name": "spinocerebellar ataxia type 3",
+      "orpha_code": "ORPHA:98755",
+      "category": "neurological",
+      "expected_data_richness": "medium",
+      "has_fda_orphan": false,
+      "has_active_trials": true,
+      "synonyms": ["Machado-Joseph disease", "SCA3"]
+    }
+  ]
+}

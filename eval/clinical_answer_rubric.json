@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "live_cases": [
+    {
+      "id": "RUB_WILSON_SYMPTOMS",
+      "query": "What are the symptoms of Wilson disease?",
+      "expected_route": "needs_symptom_explanation",
+      "expected_synthesis_mode": "symptoms",
+      "required_sections": ["## Major signs", "## Typical age", "## Variability"],
+      "forbidden_unless_cited": [
+        "neurological disease generally responds poorly",
+        "environmental and extragenic"
+      ]
+    }
+  ]
+}

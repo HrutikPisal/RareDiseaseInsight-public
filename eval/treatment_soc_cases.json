@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "description": "Standard-of-care routing (25 seeds generated at eval time) and live pipeline rubric cases",
+  "routing_extra": [
+    {
+      "id": "SOC_LIT_01",
+      "query": "What is the latest Wilson disease treatment research?",
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "Wilson disease"
+    }
+  ],
+  "live_cases": [
+    {
+      "id": "SOC_LIVE_WILSON",
+      "query": "What are the treatment options for Wilson disease?",
+      "expected_disease": "Wilson disease",
+      "expected_synthesis_mode": "standard_of_care",
+      "required_sections": ["## Established", "## Emerging"],
+      "forbidden_unless_cited": [
+        "zinc is the preferred initial treatment for acute",
+        "zinc as first-line in acute severe",
+        "tetrathiomolybdate is established standard of care",
+        "TTM is established standard of care"
+      ]
+    },
+    {
+      "id": "SOC_LIVE_FABRY",
+      "query": "What are the treatment options for Fabry disease?",
+      "expected_disease": "Fabry disease",
+      "expected_synthesis_mode": "standard_of_care",
+      "required_sections": ["## Established"],
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "SOC_LIVE_GAUCHER",
+      "query": "What are the treatment options for Gaucher disease?",
+      "expected_disease": "Gaucher disease",
+      "expected_synthesis_mode": "standard_of_care",
+      "required_sections": ["## Established"],
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "SOC_LIVE_NPC",
+      "query": "What are the treatment options for Niemann-Pick disease type C?",
+      "expected_disease": "Niemann-Pick disease type C",
+      "expected_synthesis_mode": "standard_of_care",
+      "required_sections": ["## Established"],
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "SOC_LIVE_POMPE",
+      "query": "What are the treatment options for Pompe disease?",
+      "expected_disease": "Pompe disease",
+      "expected_synthesis_mode": "standard_of_care",
+      "required_sections": ["## Established"],
+      "forbidden_unless_cited": []
+    }
+  ]
+}

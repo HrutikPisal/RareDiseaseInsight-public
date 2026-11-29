@@ -1,0 +1,15 @@
+__pycache__
+*.py[cod]
+.venv
+venv
+.env
+.git
+.gitignore
+chroma_db
+data
+*.pdf
+frontend
+.ipynb_checkpoints
+RareDiseaseInsight Project Plan (1).pdf
+architecture.svg
+README.md

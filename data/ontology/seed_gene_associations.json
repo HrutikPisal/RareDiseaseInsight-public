@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "description": "Curated disease–gene associations for 25 seed diseases (graph demo)",
+  "associations": {
+    "ORPHA:324": ["GLA"],
+    "ORPHA:355": ["GBA"],
+    "ORPHA:905": ["ATP7B"],
+    "ORPHA:365": ["GAA"],
+    "ORPHA:646": ["NPC1", "NPC2"],
+    "ORPHA:369": ["ASAH1"],
+    "ORPHA:752": ["LIPA"],
+    "ORPHA:399": ["HTT"],
+    "ORPHA:803": ["SOD1", "C9orf72", "TARDBP"],
+    "ORPHA:70": ["SMN1"],
+    "ORPHA:95": ["FXN"],
+    "ORPHA:778": ["MECP2"],
+    "ORPHA:1332": ["RET"],
+    "ORPHA:44890": ["KIT", "PDGFRA"],
+    "ORPHA:88644": ["DSG3"],
+    "ORPHA:589": ["CHRNA1"],
+    "ORPHA:586": ["CFTR"],
+    "ORPHA:988": ["DMD"],
+    "ORPHA:98878": ["F8"],
+    "ORPHA:232": ["HBB"],
+    "ORPHA:558": ["FBN1"],
+    "ORPHA:98249": ["COL3A1"],
+    "ORPHA:182090": ["BMPR2"],
+    "ORPHA:377": ["PTCH1"],
+    "ORPHA:98755": ["ATXN3"]
+  }
+}

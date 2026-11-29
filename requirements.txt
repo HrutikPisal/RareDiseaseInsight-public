@@ -1,0 +1,52 @@
+# ── Core LangChain / LangGraph ───────────────────────────────────────────────
+langchain
+langchain_community
+langchain-text-splitters
+langchain_openai
+langchain-anthropic
+langchain-google-genai
+langgraph
+
+# ── LLM providers ────────────────────────────────────────────────────────────
+openai
+anthropic
+
+# ── Vector store & cache ───────────────────────────────────────────────────────
+qdrant-client
+redis
+psycopg[binary]>=3.2
+
+# ── Observability ────────────────────────────────────────────────────────────
+langfuse>=4.0
+
+# ── API & async workers ──────────────────────────────────────────────────────
+fastapi
+python-multipart
+uvicorn[standard]
+celery[redis]>=5.3
+flower
+pydantic[email]
+
+# ── Data / PubMed ────────────────────────────────────────────────────────────
+biopython
+pandas
+
+beautifulsoup4>=4.12
+lxml>=5.0
+requests
+httpx>=0.27
+mcp[cli]>=1.2
+
+# ── Disease vector store (Chroma + SapBERT) ───────────────────────────────────
+langchain-chroma
+langchain-huggingface
+chromadb
+sentence-transformers
+
+# ── Legacy / local dev (optional) ─────────────────────────────────────────────
+# torch
+# streamlit
+
+# ── Dev / notebook ───────────────────────────────────────────────────────────
+ipykernel
+pypdf

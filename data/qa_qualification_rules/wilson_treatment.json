@@ -1,0 +1,11 @@
+{
+  "disease": "Wilson disease",
+  "forbidden_unless_cited": [
+    "zinc is the preferred initial treatment for acute",
+    "zinc as first[- ]line in acute severe",
+    "tetrathiomolybdate is (an )?established standard of care",
+    "TTM is (an )?established standard of care",
+    "trientine.{0,40}only investigational"
+  ],
+  "notes": "TTM/tetrathiomolybdate status varies; require investigational or trial context unless tier-1 source supports routine use."
+}

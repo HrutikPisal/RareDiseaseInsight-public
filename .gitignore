@@ -1,0 +1,126 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*_api_key.txt
+*.pem
+*.key
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and debug
+*.log
+debug-*.log
+
+# Generated / large local data (commit seeds, ontology, orphanet cache, QA rules only)
+chroma_db/
+qdrant_storage/
+data/corpus/
+data/pubmed/
+data/html_archive/
+data/validation/
+data/Rare_disease_QA_data.json
+data/dataset_quality_report.json
+
+# Private / personal (keep locally if needed)
+*.pdf
+Profile.pdf
+*_Project Plan*.pdf
+api_design.txt
+project_explanation.txt
+workspace_ai_operating_instructions.md
+suggestions.md
+suggestions2.md
+rare-disease-insight-ui.html
+skills-lock.json
+celerybeat-schedule.*
+data.py
+
+# AI tool / editor local config
+.claude/
+.agents/
+.cursor/
+
+# Demo screenshots / drafts (keep only pictures/system_architecture.png in git)
+pictures/*
+!pictures/system_architecture.png
+
+# Internal working docs (recruiter-facing docs stay tracked: API, Testing, Deployment, Security, architecture, orphanet-scaleout)
+docs/TODO.md
+docs/Progress.md
+docs/ImprovementPlan.md
+docs/KnownIssues.md
+docs/Changelog.md
+docs/Performance.md
+docs/laya-integration-plan.md
+docs/celery-digests.md
+docs/qa-*.md
+docs/query-latency-sla.md
+# Installers and binaries (do not commit)
+*.exe
+*.msi
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / Next.js frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/tsconfig.tsbuildinfo
+frontend/next-env.d.ts
+
+# Cursor agent skills (project-local)
+.cursor/skills/
+
+# Temporary skill clone
+.cursor/langfuse-skills-tmp/
+.cursor/skills/_langfuse_upstream/

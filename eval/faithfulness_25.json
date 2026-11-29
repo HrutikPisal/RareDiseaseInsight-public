@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "description": "Faithfulness checks for 25 seed diseases",
+  "cases": [
+    {
+      "id": "F01",
+      "query": "What is Fabry disease?",
+      "expected_disease": "Fabry disease",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F02",
+      "query": "What are the symptoms of Gaucher disease?",
+      "expected_disease": "Gaucher disease",
+      "expected_route": "needs_symptom_explanation",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F03",
+      "query": "What is Wilson disease?",
+      "expected_disease": "Wilson disease",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": [
+        "heterozygous carrier",
+        "DWI hyper-intensity",
+        "putamen and midbrain"
+      ]
+    },
+    {
+      "id": "F04",
+      "query": "What are the symptoms of Pompe disease?",
+      "expected_disease": "Pompe disease",
+      "expected_route": "needs_symptom_explanation",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F05",
+      "query": "What is Niemann-Pick disease type C?",
+      "expected_disease": "Niemann-Pick disease type C",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F06",
+      "query": "What are the symptoms of Farber lipogranulomatosis?",
+      "expected_disease": "Farber lipogranulomatosis",
+      "expected_route": "needs_symptom_explanation",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F07",
+      "query": "What is Wolman disease?",
+      "expected_disease": "Wolman disease",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F08",
+      "query": "What are the symptoms of Huntington disease?",
+      "expected_disease": "Huntington disease",
+      "expected_route": "needs_symptom_explanation",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F09",
+      "query": "What is amyotrophic lateral sclerosis?",
+      "expected_disease": "amyotrophic lateral sclerosis",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F10",
+      "query": "What are the symptoms of spinal muscular atrophy?",
+      "expected_disease": "spinal muscular atrophy",
+      "expected_route": "needs_symptom_explanation",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F11",
+      "query": "What is Friedreich ataxia?",
+      "expected_disease": "Friedreich ataxia",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F12",
+      "query": "What are the symptoms of Rett syndrome?",
+      "expected_disease": "Rett syndrome",
+      "expected_route": "needs_symptom_explanation",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F13",
+      "query": "What is medullary thyroid carcinoma?",
+      "expected_disease": "medullary thyroid carcinoma",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F14",
+      "query": "What are the symptoms of gastrointestinal stromal tumor?",
+      "expected_disease": "gastrointestinal stromal tumor",
+      "expected_route": "needs_symptom_explanation",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F15",
+      "query": "What is pemphigus vulgaris?",
+      "expected_disease": "pemphigus vulgaris",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F16",
+      "query": "What are the symptoms of myasthenia gravis?",
+      "expected_disease": "myasthenia gravis",
+      "expected_route": "needs_symptom_explanation",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F17",
+      "query": "What is cystic fibrosis?",
+      "expected_disease": "cystic fibrosis",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F18",
+      "query": "What are the symptoms of Duchenne muscular dystrophy?",
+      "expected_disease": "Duchenne muscular dystrophy",
+      "expected_route": "needs_symptom_explanation",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F19",
+      "query": "What is hemophilia A?",
+      "expected_disease": "hemophilia A",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F20",
+      "query": "What are the symptoms of sickle cell disease?",
+      "expected_disease": "sickle cell disease",
+      "expected_route": "needs_symptom_explanation",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F21",
+      "query": "What is Marfan syndrome?",
+      "expected_disease": "Marfan syndrome",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F22",
+      "query": "What are the symptoms of Ehlers-Danlos syndrome?",
+      "expected_disease": "Ehlers-Danlos syndrome",
+      "expected_route": "needs_symptom_explanation",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F23",
+      "query": "What is primary pulmonary hypertension?",
+      "expected_disease": "primary pulmonary hypertension",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F24",
+      "query": "What are the symptoms of Gorlin syndrome?",
+      "expected_disease": "Gorlin syndrome",
+      "expected_route": "needs_symptom_explanation",
+      "forbidden_unless_cited": []
+    },
+    {
+      "id": "F25",
+      "query": "What is spinocerebellar ataxia type 3?",
+      "expected_disease": "spinocerebellar ataxia type 3",
+      "expected_route": "cached_disease_answer",
+      "forbidden_unless_cited": []
+    }
+  ]
+}

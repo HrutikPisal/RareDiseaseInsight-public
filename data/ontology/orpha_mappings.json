@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "description": "Static ORPHA → MONDO/UMLS crosswalk for 25 seed diseases",
+  "mappings": {
+    "ORPHA:324": {"mondo_id": "MONDO:0018158", "umls_cui": "C0002986", "label": "Fabry disease"},
+    "ORPHA:355": {"mondo_id": "MONDO:0009741", "umls_cui": "C0017205", "label": "Gaucher disease"},
+    "ORPHA:905": {"mondo_id": "MONDO:0010200", "umls_cui": "C0019202", "label": "Wilson disease"},
+    "ORPHA:365": {"mondo_id": "MONDO:0009290", "umls_cui": "C0038239", "label": "Pompe disease"},
+    "ORPHA:646": {"mondo_id": "MONDO:0018983", "umls_cui": "C0220730", "label": "Niemann-Pick disease type C"},
+    "ORPHA:369": {"mondo_id": "MONDO:0008823", "umls_cui": "C0268228", "label": "Farber lipogranulomatosis"},
+    "ORPHA:752": {"mondo_id": "MONDO:0010161", "umls_cui": "C0023794", "label": "Wolman disease"},
+    "ORPHA:399": {"mondo_id": "MONDO:0007739", "umls_cui": "C0020179", "label": "Huntington disease"},
+    "ORPHA:803": {"mondo_id": "MONDO:0004976", "umls_cui": "C0002736", "label": "amyotrophic lateral sclerosis"},
+    "ORPHA:70": {"mondo_id": "MONDO:0001516", "umls_cui": "C0026847", "label": "spinal muscular atrophy"},
+    "ORPHA:95": {"mondo_id": "MONDO:0000017", "umls_cui": "C0016719", "label": "Friedreich ataxia"},
+    "ORPHA:778": {"mondo_id": "MONDO:0010726", "umls_cui": "C0035379", "label": "Rett syndrome"},
+    "ORPHA:1332": {"mondo_id": "MONDO:0005098", "umls_cui": "C0025286", "label": "medullary thyroid carcinoma"},
+    "ORPHA:44890": {"mondo_id": "MONDO:0005044", "umls_cui": "C0238198", "label": "gastrointestinal stromal tumor"},
+    "ORPHA:88644": {"mondo_id": "MONDO:0006591", "umls_cui": "C0030809", "label": "pemphigus vulgaris"},
+    "ORPHA:589": {"mondo_id": "MONDO:0009688", "umls_cui": "C0026896", "label": "myasthenia gravis"},
+    "ORPHA:586": {"mondo_id": "MONDO:0009061", "umls_cui": "C0010674", "label": "cystic fibrosis"},
+    "ORPHA:988": {"mondo_id": "MONDO:0009867", "umls_cui": "C0013264", "label": "Duchenne muscular dystrophy"},
+    "ORPHA:98878": {"mondo_id": "MONDO:0010602", "umls_cui": "C0019069", "label": "hemophilia A"},
+    "ORPHA:232": {"mondo_id": "MONDO:0011382", "umls_cui": "C0037039", "label": "sickle cell disease"},
+    "ORPHA:558": {"mondo_id": "MONDO:0007947", "umls_cui": "C0024796", "label": "Marfan syndrome"},
+    "ORPHA:98249": {"mondo_id": "MONDO:0020066", "umls_cui": "C0268338", "label": "Ehlers-Danlos syndrome"},
+    "ORPHA:182090": {"mondo_id": "MONDO:0005146", "umls_cui": "C0152173", "label": "primary pulmonary hypertension"},
+    "ORPHA:377": {"mondo_id": "MONDO:0007265", "umls_cui": "C0004779", "label": "Gorlin syndrome"},
+    "ORPHA:98755": {"mondo_id": "MONDO:0008078", "umls_cui": "C0751839", "label": "spinocerebellar ataxia type 3"}
+  }
+}

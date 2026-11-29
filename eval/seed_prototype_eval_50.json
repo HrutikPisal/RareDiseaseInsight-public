@@ -1,0 +1,1510 @@
+{
+  "version": 1,
+  "description": "50-question prototype eval \u2014 2 per seed disease",
+  "questions": [
+    {
+      "id": "fabry_01_definition",
+      "seed_disease": "Fabry disease",
+      "orpha_code": "ORPHA:324",
+      "category": "definition",
+      "query": "What is Fabry disease?",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "Fabry disease",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Fabry"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "fabry_02_latest_research",
+      "seed_disease": "Fabry disease",
+      "orpha_code": "ORPHA:324",
+      "category": "latest_research",
+      "query": "What is the latest research on enzyme replacement therapy for Fabry disease?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "Fabry disease",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "Fabry"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "gaucher_01_treatment",
+      "seed_disease": "Gaucher disease",
+      "orpha_code": "ORPHA:355",
+      "category": "treatment",
+      "query": "What are the treatment options for Gaucher disease?",
+      "disease_filter": null,
+      "expected_route": "needs_treatment_soc",
+      "expected_disease": "Gaucher disease",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "Gaucher"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "gaucher_02_trials",
+      "seed_disease": "Gaucher disease",
+      "orpha_code": "ORPHA:355",
+      "category": "clinical_trials",
+      "query": "Are there recruiting clinical trials for Gaucher disease?",
+      "disease_filter": null,
+      "expected_route": "needs_trial_match_v2",
+      "expected_disease": "Gaucher disease",
+      "components": [
+        "query_router",
+        "orchestrator",
+        "trials_api"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Gaucher"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05,
+        "min_trials_count": 1
+      },
+      "notes": "Cross-check with GET /trials"
+    },
+    {
+      "id": "wilson_01_symptoms",
+      "seed_disease": "Wilson disease",
+      "orpha_code": "ORPHA:905",
+      "category": "symptoms_causes",
+      "query": "What are the symptoms of Wilson disease?",
+      "disease_filter": null,
+      "expected_route": "needs_symptom_explanation",
+      "expected_disease": "Wilson disease",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Wilson"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "wilson_02_latest_research",
+      "seed_disease": "Wilson disease",
+      "orpha_code": "ORPHA:905",
+      "category": "latest_research",
+      "query": "What is the latest research on Wilson disease copper chelation?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "Wilson disease",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "Wilson"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "pompe_01_definition",
+      "seed_disease": "Pompe disease",
+      "orpha_code": "ORPHA:365",
+      "category": "definition",
+      "query": "What is Pompe disease?",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "Pompe disease",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Pompe"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "pompe_02_latest_research",
+      "seed_disease": "Pompe disease",
+      "orpha_code": "ORPHA:365",
+      "category": "latest_research",
+      "query": "What is the latest research on Pompe disease enzyme therapy?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "Pompe disease",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "Pompe"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "npc_01_treatment",
+      "seed_disease": "Niemann-Pick disease type C",
+      "orpha_code": "ORPHA:646",
+      "category": "treatment",
+      "query": "What are the treatment options for Niemann-Pick disease type C?",
+      "disease_filter": null,
+      "expected_route": "needs_treatment_soc",
+      "expected_disease": "Niemann-Pick disease type C",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "Niemann"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "npc_02_trials",
+      "seed_disease": "Niemann-Pick disease type C",
+      "orpha_code": "ORPHA:646",
+      "category": "clinical_trials",
+      "query": "Are there active clinical trials for Niemann-Pick disease type C?",
+      "disease_filter": null,
+      "expected_route": "needs_trial_match_v2",
+      "expected_disease": "Niemann-Pick disease type C",
+      "components": [
+        "query_router",
+        "orchestrator",
+        "trials_api"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Niemann"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05,
+        "min_trials_count": 1
+      },
+      "notes": ""
+    },
+    {
+      "id": "farber_01_definition",
+      "seed_disease": "Farber lipogranulomatosis",
+      "orpha_code": "ORPHA:369",
+      "category": "sparse_data",
+      "query": "What is Farber lipogranulomatosis?",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "Farber lipogranulomatosis",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Farber"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": "Sparse corpus disease"
+    },
+    {
+      "id": "farber_02_research",
+      "seed_disease": "Farber lipogranulomatosis",
+      "orpha_code": "ORPHA:369",
+      "category": "latest_research",
+      "query": "What recent research exists on Farber disease ceramidase deficiency?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "Farber lipogranulomatosis",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Farber"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "wolman_01_definition",
+      "seed_disease": "Wolman disease",
+      "orpha_code": "ORPHA:752",
+      "category": "sparse_data",
+      "query": "What is Wolman disease?",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "Wolman disease",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Wolman"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": "Sparse corpus disease"
+    },
+    {
+      "id": "wolman_02_treatment",
+      "seed_disease": "Wolman disease",
+      "orpha_code": "ORPHA:752",
+      "category": "treatment",
+      "query": "What are the treatment options for Wolman disease?",
+      "disease_filter": null,
+      "expected_route": "needs_treatment_soc",
+      "expected_disease": "Wolman disease",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Wolman"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "huntington_01_trials",
+      "seed_disease": "Huntington disease",
+      "orpha_code": "ORPHA:399",
+      "category": "clinical_trials",
+      "query": "Are there recruiting clinical trials for Huntington disease?",
+      "disease_filter": null,
+      "expected_route": "needs_trial_match_v2",
+      "expected_disease": "Huntington disease",
+      "components": [
+        "query_router",
+        "orchestrator",
+        "trials_api"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Huntington"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05,
+        "min_trials_count": 1
+      },
+      "notes": ""
+    },
+    {
+      "id": "huntington_02_research",
+      "seed_disease": "Huntington disease",
+      "orpha_code": "ORPHA:399",
+      "category": "latest_research",
+      "query": "What are the latest research advances for Huntington disease?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "Huntington disease",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "Huntington"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "als_01_synonym",
+      "seed_disease": "amyotrophic lateral sclerosis",
+      "orpha_code": "ORPHA:803",
+      "category": "synonym_alias",
+      "query": "Tell me about Lou Gehrig disease",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "amyotrophic lateral sclerosis",
+      "components": [
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Lou Gehrig"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": "Resolves via synonym Lou Gehrig disease"
+    },
+    {
+      "id": "als_02_treatment",
+      "seed_disease": "amyotrophic lateral sclerosis",
+      "orpha_code": "ORPHA:803",
+      "category": "treatment",
+      "query": "What is the role of riluzole in ALS treatment?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "amyotrophic lateral sclerosis",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "ALS"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "sma_01_definition",
+      "seed_disease": "spinal muscular atrophy",
+      "orpha_code": "ORPHA:70",
+      "category": "definition",
+      "query": "What is spinal muscular atrophy?",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "spinal muscular atrophy",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "muscular atrophy"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "sma_02_research",
+      "seed_disease": "spinal muscular atrophy",
+      "orpha_code": "ORPHA:70",
+      "category": "latest_research",
+      "query": "What is the latest research on gene therapy for spinal muscular atrophy?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "spinal muscular atrophy",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "muscular atrophy"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "fa_01_genetics",
+      "seed_disease": "Friedreich ataxia",
+      "orpha_code": "ORPHA:95",
+      "category": "genetics",
+      "query": "What is the genetics of Friedreich ataxia?",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "Friedreich ataxia",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Friedreich"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "fa_02_trials",
+      "seed_disease": "Friedreich ataxia",
+      "orpha_code": "ORPHA:95",
+      "category": "clinical_trials",
+      "query": "Are there active clinical trials for Friedreich ataxia?",
+      "disease_filter": null,
+      "expected_route": "needs_trial_match_v2",
+      "expected_disease": "Friedreich ataxia",
+      "components": [
+        "query_router",
+        "orchestrator",
+        "trials_api"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Friedreich"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05,
+        "min_trials_count": 1
+      },
+      "notes": ""
+    },
+    {
+      "id": "rett_01_definition",
+      "seed_disease": "Rett syndrome",
+      "orpha_code": "ORPHA:778",
+      "category": "definition",
+      "query": "What is Rett syndrome?",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "Rett syndrome",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Rett"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "rett_02_research",
+      "seed_disease": "Rett syndrome",
+      "orpha_code": "ORPHA:778",
+      "category": "latest_research",
+      "query": "What is the recent research on Rett syndrome treatment?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "Rett syndrome",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "Rett"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "mtc_01_treatment",
+      "seed_disease": "medullary thyroid carcinoma",
+      "orpha_code": "ORPHA:1332",
+      "category": "treatment",
+      "query": "What are the treatment options for medullary thyroid carcinoma?",
+      "disease_filter": null,
+      "expected_route": "needs_treatment_soc",
+      "expected_disease": "medullary thyroid carcinoma",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "thyroid"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "mtc_02_trials",
+      "seed_disease": "medullary thyroid carcinoma",
+      "orpha_code": "ORPHA:1332",
+      "category": "clinical_trials",
+      "query": "Are there clinical trials for medullary thyroid carcinoma?",
+      "disease_filter": null,
+      "expected_route": "needs_trial_match_v2",
+      "expected_disease": "medullary thyroid carcinoma",
+      "components": [
+        "query_router",
+        "orchestrator",
+        "trials_api"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "thyroid"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05,
+        "min_trials_count": 1
+      },
+      "notes": ""
+    },
+    {
+      "id": "gist_01_treatment",
+      "seed_disease": "gastrointestinal stromal tumor",
+      "orpha_code": "ORPHA:44890",
+      "category": "treatment",
+      "query": "How is imatinib used in gastrointestinal stromal tumor treatment?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "gastrointestinal stromal tumor",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "gastrointestinal"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "gist_02_trials",
+      "seed_disease": "gastrointestinal stromal tumor",
+      "orpha_code": "ORPHA:44890",
+      "category": "clinical_trials",
+      "query": "Are there recruiting clinical trials for gastrointestinal stromal tumor?",
+      "disease_filter": null,
+      "expected_route": "needs_trial_match_v2",
+      "expected_disease": "gastrointestinal stromal tumor",
+      "components": [
+        "query_router",
+        "orchestrator",
+        "trials_api"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "gastrointestinal"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05,
+        "min_trials_count": 1
+      },
+      "notes": ""
+    },
+    {
+      "id": "pv_01_definition",
+      "seed_disease": "pemphigus vulgaris",
+      "orpha_code": "ORPHA:88644",
+      "category": "definition",
+      "query": "What is pemphigus vulgaris?",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "pemphigus vulgaris",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "pemphigus"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "pv_02_research",
+      "seed_disease": "pemphigus vulgaris",
+      "orpha_code": "ORPHA:88644",
+      "category": "latest_research",
+      "query": "What is the latest research on pemphigus vulgaris immunotherapy?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "pemphigus vulgaris",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "pemphigus"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "mg_01_treatment",
+      "seed_disease": "myasthenia gravis",
+      "orpha_code": "ORPHA:589",
+      "category": "treatment",
+      "query": "What are the treatment options for myasthenia gravis?",
+      "disease_filter": null,
+      "expected_route": "needs_treatment_soc",
+      "expected_disease": "myasthenia gravis",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "myasthenia"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "mg_02_trials",
+      "seed_disease": "myasthenia gravis",
+      "orpha_code": "ORPHA:589",
+      "category": "clinical_trials",
+      "query": "Are there clinical trials for myasthenia gravis?",
+      "disease_filter": null,
+      "expected_route": "needs_trial_match_v2",
+      "expected_disease": "myasthenia gravis",
+      "components": [
+        "query_router",
+        "orchestrator",
+        "trials_api"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "myasthenia"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05,
+        "min_trials_count": 1
+      },
+      "notes": ""
+    },
+    {
+      "id": "cf_01_research",
+      "seed_disease": "cystic fibrosis",
+      "orpha_code": "ORPHA:586",
+      "category": "latest_research",
+      "query": "What are the recent treatment advances for cystic fibrosis in 2024?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "cystic fibrosis",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "cystic fibrosis"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "cf_02_trials",
+      "seed_disease": "cystic fibrosis",
+      "orpha_code": "ORPHA:586",
+      "category": "clinical_trials",
+      "query": "Are there recruiting clinical trials for cystic fibrosis?",
+      "disease_filter": null,
+      "expected_route": "needs_trial_match_v2",
+      "expected_disease": "cystic fibrosis",
+      "components": [
+        "query_router",
+        "orchestrator",
+        "trials_api"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "cystic fibrosis"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05,
+        "min_trials_count": 1
+      },
+      "notes": ""
+    },
+    {
+      "id": "dmd_01_research",
+      "seed_disease": "Duchenne muscular dystrophy",
+      "orpha_code": "ORPHA:988",
+      "category": "latest_research",
+      "query": "What is the latest gene therapy research for Duchenne muscular dystrophy?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "Duchenne muscular dystrophy",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "Duchenne"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "dmd_02_trials",
+      "seed_disease": "Duchenne muscular dystrophy",
+      "orpha_code": "ORPHA:988",
+      "category": "clinical_trials",
+      "query": "Are there active clinical trials for Duchenne muscular dystrophy?",
+      "disease_filter": null,
+      "expected_route": "needs_trial_match_v2",
+      "expected_disease": "Duchenne muscular dystrophy",
+      "components": [
+        "query_router",
+        "orchestrator",
+        "trials_api"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Duchenne"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05,
+        "min_trials_count": 1
+      },
+      "notes": ""
+    },
+    {
+      "id": "hemo_01_synonym",
+      "seed_disease": "hemophilia A",
+      "orpha_code": "ORPHA:98878",
+      "category": "synonym_alias",
+      "query": "Tell me about factor VIII deficiency",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "hemophilia A",
+      "components": [
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "hemophilia"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": "Resolves via synonym factor VIII deficiency"
+    },
+    {
+      "id": "hemo_02_trials",
+      "seed_disease": "hemophilia A",
+      "orpha_code": "ORPHA:98878",
+      "category": "clinical_trials",
+      "query": "Are there clinical trials for hemophilia A?",
+      "disease_filter": null,
+      "expected_route": "needs_trial_match_v2",
+      "expected_disease": "hemophilia A",
+      "components": [
+        "query_router",
+        "orchestrator",
+        "trials_api"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "hemophilia"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05,
+        "min_trials_count": 1
+      },
+      "notes": ""
+    },
+    {
+      "id": "scd_01_definition",
+      "seed_disease": "sickle cell disease",
+      "orpha_code": "ORPHA:232",
+      "category": "definition",
+      "query": "What is sickle cell disease?",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "sickle cell disease",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "sickle cell"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "scd_02_research",
+      "seed_disease": "sickle cell disease",
+      "orpha_code": "ORPHA:232",
+      "category": "latest_research",
+      "query": "What is the latest gene editing research for sickle cell disease?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "sickle cell disease",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "sickle cell"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "marfan_01_definition",
+      "seed_disease": "Marfan syndrome",
+      "orpha_code": "ORPHA:558",
+      "category": "definition",
+      "query": "What is Marfan syndrome?",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "Marfan syndrome",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Marfan"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "marfan_02_treatment",
+      "seed_disease": "Marfan syndrome",
+      "orpha_code": "ORPHA:558",
+      "category": "treatment",
+      "query": "What are the cardiovascular treatment options for Marfan syndrome?",
+      "disease_filter": null,
+      "expected_route": "needs_treatment_soc",
+      "expected_disease": "Marfan syndrome",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "Marfan"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "eds_01_definition",
+      "seed_disease": "Ehlers-Danlos syndrome",
+      "orpha_code": "ORPHA:98249",
+      "category": "definition",
+      "query": "What is Ehlers-Danlos syndrome?",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "Ehlers-Danlos syndrome",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Ehlers"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "eds_02_research",
+      "seed_disease": "Ehlers-Danlos syndrome",
+      "orpha_code": "ORPHA:98249",
+      "category": "latest_research",
+      "query": "What is the latest research on connective tissue disorders in Ehlers-Danlos syndrome?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "Ehlers-Danlos syndrome",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "Ehlers"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "pah_01_trials",
+      "seed_disease": "primary pulmonary hypertension",
+      "orpha_code": "ORPHA:182090",
+      "category": "clinical_trials",
+      "query": "Are there recruiting clinical trials for primary pulmonary hypertension?",
+      "disease_filter": null,
+      "expected_route": "needs_trial_match_v2",
+      "expected_disease": "primary pulmonary hypertension",
+      "components": [
+        "query_router",
+        "orchestrator",
+        "trials_api"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "pulmonary hypertension"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05,
+        "min_trials_count": 1
+      },
+      "notes": ""
+    },
+    {
+      "id": "pah_02_treatment",
+      "seed_disease": "primary pulmonary hypertension",
+      "orpha_code": "ORPHA:182090",
+      "category": "treatment",
+      "query": "What are the latest treatments for primary pulmonary hypertension?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "primary pulmonary hypertension",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "pulmonary hypertension"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    },
+    {
+      "id": "gorlin_01_definition",
+      "seed_disease": "Gorlin syndrome",
+      "orpha_code": "ORPHA:377",
+      "category": "definition",
+      "query": "What is Gorlin syndrome?",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "Gorlin syndrome",
+      "components": [
+        "query_router",
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Gorlin"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": "Sparse data; has_active_trials false"
+    },
+    {
+      "id": "gorlin_02_research",
+      "seed_disease": "Gorlin syndrome",
+      "orpha_code": "ORPHA:377",
+      "category": "latest_research",
+      "query": "What research exists on nevoid basal cell carcinoma syndrome?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "Gorlin syndrome",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Gorlin"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": "Synonym NBCCS in query"
+    },
+    {
+      "id": "sca3_01_synonym",
+      "seed_disease": "spinocerebellar ataxia type 3",
+      "orpha_code": "ORPHA:98755",
+      "category": "synonym_alias",
+      "query": "Tell me about Machado-Joseph disease",
+      "disease_filter": null,
+      "expected_route": "cached_disease_answer",
+      "expected_disease": "spinocerebellar ataxia type 3",
+      "components": [
+        "chroma",
+        "orchestrator"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 0,
+        "min_total_sources": 1,
+        "must_contain": [
+          "Machado"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": false,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": "Resolves via synonym Machado-Joseph disease"
+    },
+    {
+      "id": "sca3_02_research",
+      "seed_disease": "spinocerebellar ataxia type 3",
+      "orpha_code": "ORPHA:98755",
+      "category": "latest_research",
+      "query": "What is the latest research on spinocerebellar ataxia type 3?",
+      "disease_filter": null,
+      "expected_route": "needs_literature_retrieval",
+      "expected_disease": "spinocerebellar ataxia type 3",
+      "components": [
+        "orchestrator",
+        "qdrant",
+        "retrieval_agent",
+        "llm",
+        "evidence_verification_agent"
+      ],
+      "assertions": {
+        "must_resolve_seed": true,
+        "min_qdrant_sources": 1,
+        "min_total_sources": 3,
+        "must_contain": [
+          "ataxia"
+        ],
+        "must_not_contain": [
+          "I could not find"
+        ],
+        "expect_evidence_verification_ran": true,
+        "max_hallucination_rate": 0.05
+      },
+      "notes": ""
+    }
+  ]
+}

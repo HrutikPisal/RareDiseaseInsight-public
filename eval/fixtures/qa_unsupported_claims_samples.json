@@ -1,0 +1,19 @@
+{
+  "note": "Verification samples for QA banner display (typical junk vs real sentences)",
+  "samples": [
+    { "raw": "-", "expected_meaningful": false },
+    { "raw": "…", "expected_meaningful": false },
+    { "raw": " - ", "expected_meaningful": false },
+    { "raw": "## Established therapies - ", "expected_meaningful": false },
+    { "raw": "- Enzyme replacement therapy is standard for Fabry disease [CHUNK:abc123].", "expected_meaningful": true },
+    {
+      "raw": "Patients with Fabry disease may develop progressive renal impairment requiring monitoring.",
+      "expected_meaningful": true
+    }
+  ],
+  "live_fabry_cached_route": {
+    "query_route": "cached_disease_answer",
+    "evidence_verification_skipped": true,
+    "note": "CACHED_ROUTE_SKIP_EVIDENCE_VERIFICATION=true skips verification; banner appears on routes with verification applied"
+  }
+}

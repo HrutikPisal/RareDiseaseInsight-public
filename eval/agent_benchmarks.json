@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "description": "Per-agent benchmark cases for latency, success, and quality metrics",
+  "agents": {
+    "ResearchAgent": [
+      {
+        "id": "RA-01",
+        "disease": "Fabry disease",
+        "query": "Latest Fabry disease enzyme replacement research",
+        "route": "needs_literature_retrieval",
+        "assertions": {
+          "min_merged_chunks": 1,
+          "max_duration_ms": 120000
+        }
+      },
+      {
+        "id": "RA-02",
+        "disease": "Wilson disease",
+        "query": "Wilson disease treatment guidelines",
+        "route": "needs_literature_retrieval",
+        "assertions": {
+          "min_merged_chunks": 0,
+          "max_duration_ms": 120000
+        }
+      }
+    ],
+    "ClinicalAgent": [
+      {
+        "id": "CA-01",
+        "disease": "Gaucher disease",
+        "query": "trials for Gaucher age 35",
+        "patient_context": {"age": 35},
+        "assertions": {
+          "min_trials": 1,
+          "require_fit_fields": true,
+          "max_duration_ms": 60000
+        }
+      },
+      {
+        "id": "CA-02",
+        "disease": "Duchenne muscular dystrophy",
+        "query": "DMD trials pediatric",
+        "patient_context": {"age": 8, "concerns": ["pediatric"]},
+        "assertions": {
+          "min_trials": 0,
+          "require_fit_fields": true,
+          "max_duration_ms": 60000
+        }
+      }
+    ],
+    "EvidenceVerificationAgent": [
+      {
+        "id": "QA-01",
+        "synthesis": "Fabry disease is caused by GLA mutations [CHUNK:fake1].",
+        "chunk_map": {"fake1": "Fabry disease is an X-linked lysosomal disorder."},
+        "assertions": {
+          "max_hallucination_rate": 0.05,
+          "max_duration_ms": 30000
+        }
+      }
+    ]
+  },
+  "pipeline_samples": [
+    {
+      "id": "PL-01",
+      "query": "What is Fabry disease?",
+      "assertions": {
+        "expect_agents": ["Synthesis", "EvidenceVerificationAgent"],
+        "max_hallucination_rate": 0.1,
+        "max_duration_ms": 180000
+      }
+    },
+    {
+      "id": "PL-02",
+      "query": "Are there recruiting clinical trials for Gaucher disease?",
+      "assertions": {
+        "expect_agents": ["ClinicalAgent"],
+        "min_trial_matches": 1,
+        "max_duration_ms": 180000
+      }
+    }
+  ]
+}
