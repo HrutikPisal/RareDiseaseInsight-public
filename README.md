@@ -20,8 +20,8 @@ Full design: [docs/architecture.md](docs/architecture.md). Visual overview: [doc
 ## Quick start
 
 ```bash
-git clone https://github.com/HrutikPisal/RareDiseaseInsight.git
-cd RareDiseaseInsight
+git clone https://github.com/HrutikPisal/RareDiseaseInsight-public.git
+cd RareDiseaseInsight-public
 cp .env.example .env   # fill in values — see .env.example comments
 pip install -r requirements.txt
 ```
